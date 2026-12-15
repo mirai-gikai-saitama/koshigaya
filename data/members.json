@@ -1,0 +1,217 @@
+[
+  {
+    "id": "koshigaya-member-01",
+    "name": "大和田哲",
+    "is_active": true,
+    "official_profile_url": "https://www.city.koshigaya.saitama.jp/gikai/giin/meibo.html",
+    "faction_id": "kyosanto-koshigaya"
+  },
+  {
+    "id": "koshigaya-member-02",
+    "name": "大田ちひろ",
+    "is_active": true,
+    "official_profile_url": "https://www.city.koshigaya.saitama.jp/gikai/giin/meibo.html"
+  },
+  {
+    "id": "koshigaya-member-03",
+    "name": "土屋来夢",
+    "is_active": true,
+    "official_profile_url": "https://www.city.koshigaya.saitama.jp/gikai/giin/meibo.html",
+    "faction_id": "rikken-koshigaya"
+  },
+  {
+    "id": "koshigaya-member-04",
+    "name": "斎藤豪人",
+    "is_active": true,
+    "official_profile_url": "https://www.city.koshigaya.saitama.jp/gikai/giin/meibo.html",
+    "faction_id": "koshigaya-mushozoku-no-kai"
+  },
+  {
+    "id": "koshigaya-member-05",
+    "name": "大野恭子",
+    "is_active": true,
+    "official_profile_url": "https://www.city.koshigaya.saitama.jp/gikai/giin/meibo.html",
+    "faction_id": "koshigaya-mushozoku-no-kai"
+  },
+  {
+    "id": "koshigaya-member-06",
+    "name": "松島孝夫",
+    "is_active": true,
+    "official_profile_url": "https://www.city.koshigaya.saitama.jp/gikai/giin/meibo.html",
+    "faction_id": "next-koshigaya"
+  },
+  {
+    "id": "koshigaya-member-07",
+    "name": "和泉田宏幸",
+    "is_active": true,
+    "official_profile_url": "https://www.city.koshigaya.saitama.jp/gikai/giin/meibo.html",
+    "faction_id": "komeito-koshigaya"
+  },
+  {
+    "id": "koshigaya-member-08",
+    "name": "藤部徳治",
+    "is_active": true,
+    "official_profile_url": "https://www.city.koshigaya.saitama.jp/gikai/giin/meibo.html",
+    "faction_id": "komeito-koshigaya"
+  },
+  {
+    "id": "koshigaya-member-09",
+    "name": "小林成好",
+    "is_active": true,
+    "official_profile_url": "https://www.city.koshigaya.saitama.jp/gikai/giin/meibo.html",
+    "faction_id": "ishin-koshigaya"
+  },
+  {
+    "id": "koshigaya-member-10",
+    "name": "清田巳喜男",
+    "is_active": true,
+    "official_profile_url": "https://www.city.koshigaya.saitama.jp/gikai/giin/meibo.html",
+    "faction_id": "jimin-koshigaya"
+  },
+  {
+    "id": "koshigaya-member-11",
+    "name": "工藤秀次",
+    "is_active": true,
+    "official_profile_url": "https://www.city.koshigaya.saitama.jp/gikai/giin/meibo.html",
+    "faction_id": "kyosanto-koshigaya"
+  },
+  {
+    "id": "koshigaya-member-12",
+    "name": "清水泉",
+    "is_active": true,
+    "official_profile_url": "https://www.city.koshigaya.saitama.jp/gikai/giin/meibo.html"
+  },
+  {
+    "id": "koshigaya-member-13",
+    "name": "小口高寛",
+    "is_active": true,
+    "official_profile_url": "https://www.city.koshigaya.saitama.jp/gikai/giin/meibo.html",
+    "faction_id": "rikken-koshigaya"
+  },
+  {
+    "id": "koshigaya-member-14",
+    "name": "菊地貴光",
+    "is_active": true,
+    "official_profile_url": "https://www.city.koshigaya.saitama.jp/gikai/giin/meibo.html",
+    "faction_id": "koshigaya-mushozoku-no-kai"
+  },
+  {
+    "id": "koshigaya-member-15",
+    "name": "横井聖美",
+    "is_active": true,
+    "official_profile_url": "https://www.city.koshigaya.saitama.jp/gikai/giin/meibo.html",
+    "faction_id": "next-koshigaya"
+  },
+  {
+    "id": "koshigaya-member-16",
+    "name": "立澤貴明",
+    "is_active": true,
+    "official_profile_url": "https://www.city.koshigaya.saitama.jp/gikai/giin/meibo.html",
+    "faction_id": "next-koshigaya"
+  },
+  {
+    "id": "koshigaya-member-17",
+    "name": "野口高明",
+    "is_active": true,
+    "official_profile_url": "https://www.city.koshigaya.saitama.jp/gikai/giin/meibo.html",
+    "faction_id": "next-koshigaya"
+  },
+  {
+    "id": "koshigaya-member-18",
+    "name": "久保田茂",
+    "is_active": true,
+    "official_profile_url": "https://www.city.koshigaya.saitama.jp/gikai/giin/meibo.html",
+    "faction_id": "komeito-koshigaya"
+  },
+  {
+    "id": "koshigaya-member-19",
+    "name": "畑谷茂",
+    "is_active": true,
+    "official_profile_url": "https://www.city.koshigaya.saitama.jp/gikai/giin/meibo.html",
+    "faction_id": "komeito-koshigaya"
+  },
+  {
+    "id": "koshigaya-member-20",
+    "name": "小林豊代子",
+    "is_active": true,
+    "official_profile_url": "https://www.city.koshigaya.saitama.jp/gikai/giin/meibo.html",
+    "faction_id": "jimin-koshigaya"
+  },
+  {
+    "id": "koshigaya-member-21",
+    "name": "島田玲子",
+    "is_active": true,
+    "official_profile_url": "https://www.city.koshigaya.saitama.jp/gikai/giin/meibo.html",
+    "faction_id": "jimin-koshigaya"
+  },
+  {
+    "id": "koshigaya-member-22",
+    "name": "山田大助",
+    "is_active": true,
+    "official_profile_url": "https://www.city.koshigaya.saitama.jp/gikai/giin/meibo.html",
+    "faction_id": "kyosanto-koshigaya"
+  },
+  {
+    "id": "koshigaya-member-24",
+    "name": "後藤孝江",
+    "is_active": true,
+    "official_profile_url": "https://www.city.koshigaya.saitama.jp/gikai/giin/meibo.html",
+    "faction_id": "rikken-koshigaya"
+  },
+  {
+    "id": "koshigaya-member-25",
+    "name": "白川秀嗣",
+    "is_active": true,
+    "official_profile_url": "https://www.city.koshigaya.saitama.jp/gikai/giin/meibo.html",
+    "faction_id": "koshigaya-mushozoku-no-kai"
+  },
+  {
+    "id": "koshigaya-member-26",
+    "name": "浅古高志",
+    "is_active": true,
+    "official_profile_url": "https://www.city.koshigaya.saitama.jp/gikai/giin/meibo.html",
+    "faction_id": "next-koshigaya"
+  },
+  {
+    "id": "koshigaya-member-27",
+    "name": "武藤智",
+    "is_active": true,
+    "official_profile_url": "https://www.city.koshigaya.saitama.jp/gikai/giin/meibo.html",
+    "faction_id": "next-koshigaya"
+  },
+  {
+    "id": "koshigaya-member-28",
+    "name": "金井直樹",
+    "is_active": true,
+    "official_profile_url": "https://www.city.koshigaya.saitama.jp/gikai/giin/meibo.html",
+    "faction_id": "next-koshigaya"
+  },
+  {
+    "id": "koshigaya-member-29",
+    "name": "瀬賀恭子",
+    "is_active": true,
+    "official_profile_url": "https://www.city.koshigaya.saitama.jp/gikai/giin/meibo.html",
+    "faction_id": "komeito-koshigaya"
+  },
+  {
+    "id": "koshigaya-member-30",
+    "name": "竹内栄治",
+    "is_active": true,
+    "official_profile_url": "https://www.city.koshigaya.saitama.jp/gikai/giin/meibo.html",
+    "faction_id": "komeito-koshigaya"
+  },
+  {
+    "id": "koshigaya-member-31",
+    "name": "伊藤治",
+    "is_active": true,
+    "official_profile_url": "https://www.city.koshigaya.saitama.jp/gikai/giin/meibo.html",
+    "faction_id": "jimin-koshigaya"
+  },
+  {
+    "id": "koshigaya-member-32",
+    "name": "野口佳司",
+    "is_active": true,
+    "official_profile_url": "https://www.city.koshigaya.saitama.jp/gikai/giin/meibo.html",
+    "faction_id": "jimin-koshigaya"
+  }
+]
