@@ -1,0 +1,86 @@
+name: Watch official sources
+
+# 公式資料（議決結果・委員会審査結果・議員/委員会提出議案）の掲載を見張り、変化があったらIssueを立てる。
+# 中身の作成は担当者（人またはエージェント）が行い、このワークフローは検知だけを担う。
+# 対象は令和8年12月定例会。会期が終わったら対象を更新するか、このファイルを削除する。
+
+on:
+  schedule:
+    - cron: "30 0 * * *" # 毎日 09:30 JST
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  watch:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check official publications
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          python3 - <<'PY'
+          import subprocess, urllib.request, urllib.error
+
+          BASE = "https://www.city.koshigaya.saitama.jp/gikai/singi/gian"
+
+          def open_issue(title, body):
+              existing = subprocess.run(
+                  ["gh", "issue", "list", "--state", "open", "--search", title, "--json", "title"],
+                  capture_output=True, text=True)
+              if title in existing.stdout:
+                  print(f"already open: {title}")
+                  return
+              subprocess.run(["gh", "issue", "create", "--title", title, "--body", body], check=True)
+              print(f"created: {title}")
+
+          def fetch(url):
+              req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
+              try:
+                  with urllib.request.urlopen(req, timeout=30) as res:
+                      return res.status, res.read().decode("utf-8", errors="replace")
+              except urllib.error.HTTPError as e:
+                  return e.code, ""
+
+          # 議決結果（会議の結果）: 令和8年12月定例会分が掲載されたら検知
+          url = f"{BASE}/giketsu/gikaikekka812.html"
+          try:
+              status, _ = fetch(url)
+              if status == 200:
+                  open_issue(
+                      "議決結果掲載: 令和8年12月定例会",
+                      "議決結果（会議の結果）が掲載されました。"
+                      "data/sessions/2026-12.json の議案statusを公式結果に合わせて更新してください。"
+                      "手順は docs/sources.md を参照。\n\n" + url)
+              else:
+                  print(f"result not yet published: HTTP {status}")
+          except Exception as e:
+              print(f"result check failed: {e}")
+
+          # 委員会審査結果・議員提出議案・委員会提出議案: 一覧に12月定例会分が現れたら検知
+          for label, path in [
+              ("委員会審査結果", "sinsakekka/index.html"),
+              ("議員提出議案", "giin/index.html"),
+              ("委員会提出議案", "iinkai/index.html"),
+          ]:
+              url = f"{BASE}/{path}"
+              try:
+                  status, html = fetch(url)
+                  if status == 200 and ("812" in html or "12月定例会" in html and "令和8年" in html):
+                      # 12月分のリンクらしき文字列がある場合のみ。誤検知時はIssueを閉じてよい
+                      if "812" in html:
+                          open_issue(
+                              f"{label}掲載の可能性: 令和8年12月定例会",
+                              f"{label}の一覧に令和8年12月定例会分らしき掲載があります。"
+                              "公式ページで確認し、必要なら data/sessions/2026-12.json へ反映してください。"
+                              "手順は docs/sources.md を参照。\n\n" + url)
+                      else:
+                          print(f"{label}: no 812 link yet")
+                  else:
+                      print(f"{label}: not yet (HTTP {status})")
+              except Exception as e:
+                  print(f"{label} check failed: {e}")
+          PY
