@@ -2,7 +2,8 @@
   "name": "みらい議会＠越谷市",
   "cityName": "越谷市",
   "home": {
-    "region": "埼玉県"
+    "region": "埼玉県",
+    "caption": "元荒川とシラコバトのイメージ"
   },
   "preparing": true,
   "councilUrl": "https://www.city.koshigaya.saitama.jp/gikai/index.html",
