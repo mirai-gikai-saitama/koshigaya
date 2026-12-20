@@ -1,0 +1,89 @@
+{
+  "session": {
+    "id": "koshigaya-2026-04-rinji2",
+    "slug": "koshigaya-2026-04-rinji2",
+    "name": "令和8年4月臨時会",
+    "start_date": "2026-04-22",
+    "end_date": "2026-04-22",
+    "scheduleUrl": "https://www.city.koshigaya.saitama.jp/gikai/singi/kaiki/kaiki/kaikinittei804.html",
+    "schedule": [
+      {
+        "start": "2026-04-22",
+        "label": "開会・市長提出議案の上程・質疑・討論・採決、閉会（委員会付託省略）"
+      }
+    ],
+    "council_url": "https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian804.html"
+  },
+  "bills": [
+    {
+      "id": "koshigaya-2026-04-rinji2-bill-34",
+      "council_session_id": "koshigaya-2026-04-rinji2",
+      "bill_number": "第34号議案",
+      "name": "専決処分事項の承認を求めることについて（越谷市税条例の一部を改正する条例）",
+      "status": "ratified",
+      "publish_status": "published",
+      "pdf_url": "https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/files/shichougian804.pdf"
+    },
+    {
+      "id": "koshigaya-2026-04-rinji2-bill-35",
+      "council_session_id": "koshigaya-2026-04-rinji2",
+      "bill_number": "第35号議案",
+      "name": "越谷市税条例の一部を改正する条例制定について",
+      "status": "approved",
+      "publish_status": "published",
+      "pdf_url": "https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/files/shichougian804.pdf"
+    },
+    {
+      "id": "koshigaya-2026-04-rinji2-bill-36",
+      "council_session_id": "koshigaya-2026-04-rinji2",
+      "bill_number": "第36号議案",
+      "name": "越谷市都市計画税条例の一部を改正する条例制定について",
+      "status": "approved",
+      "publish_status": "published",
+      "pdf_url": "https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/files/shichougian804.pdf"
+    },
+    {
+      "id": "koshigaya-2026-04-rinji2-bill-37",
+      "council_session_id": "koshigaya-2026-04-rinji2",
+      "bill_number": "第37号議案",
+      "name": "越谷市国民健康保険税条例の一部を改正する条例制定について",
+      "status": "approved",
+      "publish_status": "published",
+      "pdf_url": "https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/files/shichougian804.pdf"
+    }
+  ],
+  "bill_contents": [
+    {
+      "id": "koshigaya-2026-04-rinji2-bill-34-normal",
+      "bill_id": "koshigaya-2026-04-rinji2-bill-34",
+      "difficulty_level": "normal",
+      "title": "市税条例の改正を専決処分したことへの承認案",
+      "summary": "地方税法の改正に伴う市税条例の改正を、議会招集の時間的余裕がないとして専決処分したことへの承認を求める議案です。",
+      "content": "地方税法の一部改正に伴い越谷市税条例の一部を改正する必要が生じたものの、特に緊急を要し議会を招集する時間的余裕がなかったため、市長が専決処分したものです。その承認を議会に求めました。改正の具体的な内容は公式の議案概要には掲載されていません。公式の審議結果では「原案可決」とされています。\n\n議決結果は原案可決（全員一致）でした。\n\n出典：[越谷市議会「令和8年4月臨時会 市長提出議案」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian804.html)／[同「令和8年4月臨時会 会議の結果」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/giketsu/gikaikekka0804.html)（2026年12月20日確認）"
+    },
+    {
+      "id": "koshigaya-2026-04-rinji2-bill-35-normal",
+      "bill_id": "koshigaya-2026-04-rinji2-bill-35",
+      "difficulty_level": "normal",
+      "title": "地方税法改正に伴う市税条例の改正案",
+      "summary": "地方税法の一部改正に伴い、市税条例について所要の改正を行う条例改正案です。",
+      "content": "地方税法の一部が改正されたことに伴い、越谷市税条例について所要の改正を行うものです。具体的な改正内容は公式の議案概要には掲載されていません。\n\n議決結果は原案可決（全員一致）でした。\n\n出典：[越谷市議会「令和8年4月臨時会 市長提出議案」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian804.html)／[同「令和8年4月臨時会 会議の結果」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/giketsu/gikaikekka0804.html)（2026年12月20日確認）"
+    },
+    {
+      "id": "koshigaya-2026-04-rinji2-bill-36-normal",
+      "bill_id": "koshigaya-2026-04-rinji2-bill-36",
+      "difficulty_level": "normal",
+      "title": "地方税法改正に伴う都市計画税条例の改正案",
+      "summary": "地方税法の一部改正に伴い、都市計画税条例について所要の改正を行う条例改正案です。",
+      "content": "地方税法の一部が改正されたことに伴い、越谷市都市計画税条例について所要の改正を行うものです。具体的な改正内容は公式の議案概要には掲載されていません。\n\n議決結果は原案可決（全員一致）でした。\n\n出典：[越谷市議会「令和8年4月臨時会 市長提出議案」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian804.html)／[同「令和8年4月臨時会 会議の結果」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/giketsu/gikaikekka0804.html)（2026年12月20日確認）"
+    },
+    {
+      "id": "koshigaya-2026-04-rinji2-bill-37-normal",
+      "bill_id": "koshigaya-2026-04-rinji2-bill-37",
+      "difficulty_level": "normal",
+      "title": "地方税法改正に伴う国民健康保険税条例の改正案（4月臨時会）",
+      "summary": "地方税法の一部改正に伴い、国民健康保険税条例について所要の改正を行う条例改正案です。",
+      "content": "地方税法の一部が改正されたことに伴い、越谷市国民健康保険税条例について所要の改正を行うものです。具体的な改正内容は公式の議案概要には掲載されていません。\n\n議決結果は原案可決（全員一致）でした。\n\n出典：[越谷市議会「令和8年4月臨時会 市長提出議案」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian804.html)／[同「令和8年4月臨時会 会議の結果」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/giketsu/gikaikekka0804.html)（2026年12月20日確認）"
+    }
+  ]
+}

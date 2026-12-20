@@ -1,0 +1,864 @@
+{
+  "session": {
+    "id": "koshigaya-2026-09",
+    "slug": "koshigaya-2026-09",
+    "name": "令和8年9月定例会",
+    "start_date": "2026-09-01",
+    "end_date": "2026-09-28",
+    "scheduleUrl": "https://www.city.koshigaya.saitama.jp/gikai/singi/kaiki/kaiki/kaikiyoteian809.html",
+    "schedule": [
+      {
+        "start": "2026-09-01",
+        "label": "開会・市長提出議案の上程"
+      },
+      {
+        "start": "2026-09-07",
+        "end": "2026-09-10",
+        "label": "一般質問"
+      },
+      {
+        "start": "2026-09-11",
+        "label": "議案質疑・予算決算常任委員会（全体会）"
+      },
+      {
+        "start": "2026-09-14",
+        "end": "2026-09-17",
+        "label": "常任委員会・予算決算常任委員会（分科会）"
+      },
+      {
+        "start": "2026-09-18",
+        "label": "常任委員会（予備日）"
+      },
+      {
+        "start": "2026-09-24",
+        "end": "2026-09-25",
+        "label": "常任委員会（予備日）"
+      },
+      {
+        "start": "2026-09-28",
+        "label": "審査結果報告・質疑・討論・採決、閉会"
+      }
+    ],
+    "council_url": "https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian809.html"
+  },
+  "bills": [
+    {
+      "id": "koshigaya-2026-09-bill-56",
+      "council_session_id": "koshigaya-2026-09",
+      "bill_number": "第56号議案",
+      "name": "人権擁護委員候補者の推薦につき意見を求めることについて",
+      "status": "consented",
+      "publish_status": "published",
+      "pdf_url": "https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/files/shichougian809.pdf"
+    },
+    {
+      "id": "koshigaya-2026-09-bill-57",
+      "council_session_id": "koshigaya-2026-09",
+      "bill_number": "第57号議案",
+      "name": "人権擁護委員候補者の推薦につき意見を求めることについて",
+      "status": "consented",
+      "publish_status": "published",
+      "pdf_url": "https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/files/shichougian809.pdf"
+    },
+    {
+      "id": "koshigaya-2026-09-bill-58",
+      "council_session_id": "koshigaya-2026-09",
+      "bill_number": "第58号議案",
+      "name": "人権擁護委員候補者の推薦につき意見を求めることについて",
+      "status": "consented",
+      "publish_status": "published",
+      "pdf_url": "https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/files/shichougian809.pdf"
+    },
+    {
+      "id": "koshigaya-2026-09-bill-59",
+      "council_session_id": "koshigaya-2026-09",
+      "bill_number": "第59号議案",
+      "name": "人権擁護委員候補者の推薦につき意見を求めることについて",
+      "status": "consented",
+      "publish_status": "published",
+      "pdf_url": "https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/files/shichougian809.pdf"
+    },
+    {
+      "id": "koshigaya-2026-09-bill-60",
+      "council_session_id": "koshigaya-2026-09",
+      "bill_number": "第60号議案",
+      "name": "越谷市男女共同参画支援センター設置及び管理条例の一部を改正する条例制定について",
+      "status": "approved",
+      "publish_status": "published",
+      "pdf_url": "https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/files/shichougian809.pdf"
+    },
+    {
+      "id": "koshigaya-2026-09-bill-61",
+      "council_session_id": "koshigaya-2026-09",
+      "bill_number": "第61号議案",
+      "name": "越谷市自転車等の駐車秩序に関する条例の一部を改正する条例制定について",
+      "status": "approved",
+      "publish_status": "published",
+      "pdf_url": "https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/files/shichougian809.pdf"
+    },
+    {
+      "id": "koshigaya-2026-09-bill-62",
+      "council_session_id": "koshigaya-2026-09",
+      "bill_number": "第62号議案",
+      "name": "越谷市職員の特殊勤務手当に関する条例の一部を改正する条例制定について",
+      "status": "approved",
+      "publish_status": "published",
+      "pdf_url": "https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/files/shichougian809.pdf"
+    },
+    {
+      "id": "koshigaya-2026-09-bill-63",
+      "council_session_id": "koshigaya-2026-09",
+      "bill_number": "第63号議案",
+      "name": "越谷市火災予防条例の一部を改正する条例制定について",
+      "status": "approved",
+      "publish_status": "published",
+      "pdf_url": "https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/files/shichougian809.pdf"
+    },
+    {
+      "id": "koshigaya-2026-09-bill-64",
+      "council_session_id": "koshigaya-2026-09",
+      "bill_number": "第64号議案",
+      "name": "越谷市地区センター設置及び管理条例の一部を改正する条例制定について",
+      "status": "approved",
+      "publish_status": "published",
+      "pdf_url": "https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/files/shichougian809.pdf"
+    },
+    {
+      "id": "koshigaya-2026-09-bill-65",
+      "council_session_id": "koshigaya-2026-09",
+      "bill_number": "第65号議案",
+      "name": "越谷市市民会館設置及び管理条例の一部を改正する条例制定について",
+      "status": "approved",
+      "publish_status": "published",
+      "pdf_url": "https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/files/shichougian809.pdf"
+    },
+    {
+      "id": "koshigaya-2026-09-bill-66",
+      "council_session_id": "koshigaya-2026-09",
+      "bill_number": "第66号議案",
+      "name": "越谷市交流館設置及び管理条例の一部を改正する条例制定について",
+      "status": "approved",
+      "publish_status": "published",
+      "pdf_url": "https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/files/shichougian809.pdf"
+    },
+    {
+      "id": "koshigaya-2026-09-bill-67",
+      "council_session_id": "koshigaya-2026-09",
+      "bill_number": "第67号議案",
+      "name": "越谷市市民活動支援センター設置及び管理条例の一部を改正する条例制定について",
+      "status": "approved",
+      "publish_status": "published",
+      "pdf_url": "https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/files/shichougian809.pdf"
+    },
+    {
+      "id": "koshigaya-2026-09-bill-68",
+      "council_session_id": "koshigaya-2026-09",
+      "bill_number": "第68号議案",
+      "name": "越谷市立体育館条例の一部を改正する条例制定について",
+      "status": "approved",
+      "publish_status": "published",
+      "pdf_url": "https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/files/shichougian809.pdf"
+    },
+    {
+      "id": "koshigaya-2026-09-bill-69",
+      "council_session_id": "koshigaya-2026-09",
+      "bill_number": "第69号議案",
+      "name": "越谷市立屋外体育施設条例の一部を改正する条例制定について",
+      "status": "approved",
+      "publish_status": "published",
+      "pdf_url": "https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/files/shichougian809.pdf"
+    },
+    {
+      "id": "koshigaya-2026-09-bill-70",
+      "council_session_id": "koshigaya-2026-09",
+      "bill_number": "第70号議案",
+      "name": "越谷市民プール設置及び管理条例の一部を改正する条例制定について",
+      "status": "approved",
+      "publish_status": "published",
+      "pdf_url": "https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/files/shichougian809.pdf"
+    },
+    {
+      "id": "koshigaya-2026-09-bill-71",
+      "council_session_id": "koshigaya-2026-09",
+      "bill_number": "第71号議案",
+      "name": "越谷市立老人福祉センター設置及び管理条例の一部を改正する条例制定について",
+      "status": "approved",
+      "publish_status": "published",
+      "pdf_url": "https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/files/shichougian809.pdf"
+    },
+    {
+      "id": "koshigaya-2026-09-bill-72",
+      "council_session_id": "koshigaya-2026-09",
+      "bill_number": "第72号議案",
+      "name": "越谷市斎場設置及び管理条例の一部を改正する条例制定について",
+      "status": "approved",
+      "publish_status": "published",
+      "pdf_url": "https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/files/shichougian809.pdf"
+    },
+    {
+      "id": "koshigaya-2026-09-bill-73",
+      "council_session_id": "koshigaya-2026-09",
+      "bill_number": "第73号議案",
+      "name": "越谷市廃棄物の処理及び再利用に関する条例の一部を改正する条例制定について",
+      "status": "approved",
+      "publish_status": "published",
+      "pdf_url": "https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/files/shichougian809.pdf"
+    },
+    {
+      "id": "koshigaya-2026-09-bill-74",
+      "council_session_id": "koshigaya-2026-09",
+      "bill_number": "第74号議案",
+      "name": "市道路線の廃止について",
+      "status": "approved",
+      "publish_status": "published",
+      "pdf_url": "https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/files/shichougian809.pdf"
+    },
+    {
+      "id": "koshigaya-2026-09-bill-75",
+      "council_session_id": "koshigaya-2026-09",
+      "bill_number": "第75号議案",
+      "name": "市道路線の認定について",
+      "status": "approved",
+      "publish_status": "published",
+      "pdf_url": "https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/files/shichougian809.pdf"
+    },
+    {
+      "id": "koshigaya-2026-09-bill-76",
+      "council_session_id": "koshigaya-2026-09",
+      "bill_number": "第76号議案",
+      "name": "越谷市公民館設置及び管理条例の一部を改正する条例制定について",
+      "status": "approved",
+      "publish_status": "published",
+      "pdf_url": "https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/files/shichougian809.pdf"
+    },
+    {
+      "id": "koshigaya-2026-09-bill-77",
+      "council_session_id": "koshigaya-2026-09",
+      "bill_number": "第77号議案",
+      "name": "越谷市日本文化伝承の館設置及び管理条例の一部を改正する条例制定について",
+      "status": "approved",
+      "publish_status": "published",
+      "pdf_url": "https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/files/shichougian809.pdf"
+    },
+    {
+      "id": "koshigaya-2026-09-bill-78",
+      "council_session_id": "koshigaya-2026-09",
+      "bill_number": "第78号議案",
+      "name": "越谷市児童福祉施設の設備及び運営に関する基準を定める条例等の一部を改正する条例制定について",
+      "status": "approved",
+      "publish_status": "published",
+      "pdf_url": "https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/files/shichougian809.pdf"
+    },
+    {
+      "id": "koshigaya-2026-09-bill-79",
+      "council_session_id": "koshigaya-2026-09",
+      "bill_number": "第79号議案",
+      "name": "財産の取得について（学習者用タブレット端末等）",
+      "status": "approved",
+      "publish_status": "published",
+      "pdf_url": "https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/files/shichougian809.pdf"
+    },
+    {
+      "id": "koshigaya-2026-09-bill-80",
+      "council_session_id": "koshigaya-2026-09",
+      "bill_number": "第80号議案",
+      "name": "財産の取得について（越谷市立川柳中学校音楽用備品）",
+      "status": "approved",
+      "publish_status": "published",
+      "pdf_url": "https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/files/shichougian809.pdf"
+    },
+    {
+      "id": "koshigaya-2026-09-bill-81",
+      "council_session_id": "koshigaya-2026-09",
+      "bill_number": "第81号議案",
+      "name": "財産の取得について（越谷市立川柳中学校備品）",
+      "status": "approved",
+      "publish_status": "published",
+      "pdf_url": "https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/files/shichougian809.pdf"
+    },
+    {
+      "id": "koshigaya-2026-09-bill-82",
+      "council_session_id": "koshigaya-2026-09",
+      "bill_number": "第82号議案",
+      "name": "財産の取得について（越谷市立川柳中学校消耗品）",
+      "status": "approved",
+      "publish_status": "published",
+      "pdf_url": "https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/files/shichougian809.pdf"
+    },
+    {
+      "id": "koshigaya-2026-09-bill-83",
+      "council_session_id": "koshigaya-2026-09",
+      "bill_number": "第83号議案",
+      "name": "財産の取得について（越谷市立川柳中学校図書）",
+      "status": "approved",
+      "publish_status": "published",
+      "pdf_url": "https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/files/shichougian809.pdf"
+    },
+    {
+      "id": "koshigaya-2026-09-bill-84",
+      "council_session_id": "koshigaya-2026-09",
+      "bill_number": "第84号議案",
+      "name": "越谷市手数料条例の一部を改正する条例制定について",
+      "status": "approved",
+      "publish_status": "published",
+      "pdf_url": "https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/files/shichougian809.pdf"
+    },
+    {
+      "id": "koshigaya-2026-09-bill-85",
+      "council_session_id": "koshigaya-2026-09",
+      "bill_number": "第85号議案",
+      "name": "令和8年度越谷市一般会計補正予算（第2号）について",
+      "status": "approved",
+      "publish_status": "published",
+      "pdf_url": "https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/files/shichougian809.pdf"
+    },
+    {
+      "id": "koshigaya-2026-09-bill-86",
+      "council_session_id": "koshigaya-2026-09",
+      "bill_number": "第86号議案",
+      "name": "令和8年度越谷市国民健康保険特別会計補正予算（第1号）について",
+      "status": "approved",
+      "publish_status": "published",
+      "pdf_url": "https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/files/shichougian809.pdf"
+    },
+    {
+      "id": "koshigaya-2026-09-bill-87",
+      "council_session_id": "koshigaya-2026-09",
+      "bill_number": "第87号議案",
+      "name": "令和8年度越谷市後期高齢者医療特別会計補正予算（第1号）について",
+      "status": "approved",
+      "publish_status": "published",
+      "pdf_url": "https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/files/shichougian809.pdf"
+    },
+    {
+      "id": "koshigaya-2026-09-bill-88",
+      "council_session_id": "koshigaya-2026-09",
+      "bill_number": "第88号議案",
+      "name": "令和8年度越谷市介護保険特別会計補正予算（第1号）について",
+      "status": "approved",
+      "publish_status": "published",
+      "pdf_url": "https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/files/shichougian809.pdf"
+    },
+    {
+      "id": "koshigaya-2026-09-bill-89",
+      "council_session_id": "koshigaya-2026-09",
+      "bill_number": "第89号議案",
+      "name": "令和8年度越谷市母子父子寡婦福祉資金貸付金特別会計補正予算（第1号）について",
+      "status": "approved",
+      "publish_status": "published",
+      "pdf_url": "https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/files/shichougian809.pdf"
+    },
+    {
+      "id": "koshigaya-2026-09-bill-90",
+      "council_session_id": "koshigaya-2026-09",
+      "bill_number": "第90号議案",
+      "name": "令和8年度越谷都市計画事業東越谷土地区画整理事業費特別会計補正予算（第1号）について",
+      "status": "approved",
+      "publish_status": "published",
+      "pdf_url": "https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/files/shichougian809.pdf"
+    },
+    {
+      "id": "koshigaya-2026-09-bill-91",
+      "council_session_id": "koshigaya-2026-09",
+      "bill_number": "第91号議案",
+      "name": "令和8年度越谷都市計画事業西大袋土地区画整理事業費特別会計補正予算（第1号）について",
+      "status": "approved",
+      "publish_status": "published",
+      "pdf_url": "https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/files/shichougian809.pdf"
+    },
+    {
+      "id": "koshigaya-2026-09-bill-92",
+      "council_session_id": "koshigaya-2026-09",
+      "bill_number": "第92号議案",
+      "name": "令和7年度越谷市一般会計歳入歳出決算認定について",
+      "status": "certified",
+      "publish_status": "published",
+      "pdf_url": "https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/files/shichougian809.pdf"
+    },
+    {
+      "id": "koshigaya-2026-09-bill-93",
+      "council_session_id": "koshigaya-2026-09",
+      "bill_number": "第93号議案",
+      "name": "令和7年度越谷市国民健康保険特別会計歳入歳出決算認定について",
+      "status": "certified",
+      "publish_status": "published",
+      "pdf_url": "https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/files/shichougian809.pdf"
+    },
+    {
+      "id": "koshigaya-2026-09-bill-94",
+      "council_session_id": "koshigaya-2026-09",
+      "bill_number": "第94号議案",
+      "name": "令和7年度越谷市後期高齢者医療特別会計歳入歳出決算認定について",
+      "status": "certified",
+      "publish_status": "published",
+      "pdf_url": "https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/files/shichougian809.pdf"
+    },
+    {
+      "id": "koshigaya-2026-09-bill-95",
+      "council_session_id": "koshigaya-2026-09",
+      "bill_number": "第95号議案",
+      "name": "令和7年度越谷市介護保険特別会計歳入歳出決算認定について",
+      "status": "certified",
+      "publish_status": "published",
+      "pdf_url": "https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/files/shichougian809.pdf"
+    },
+    {
+      "id": "koshigaya-2026-09-bill-96",
+      "council_session_id": "koshigaya-2026-09",
+      "bill_number": "第96号議案",
+      "name": "令和7年度越谷市母子父子寡婦福祉資金貸付金特別会計歳入歳出決算認定について",
+      "status": "certified",
+      "publish_status": "published",
+      "pdf_url": "https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/files/shichougian809.pdf"
+    },
+    {
+      "id": "koshigaya-2026-09-bill-97",
+      "council_session_id": "koshigaya-2026-09",
+      "bill_number": "第97号議案",
+      "name": "令和7年度越谷都市計画事業東越谷土地区画整理事業費特別会計歳入歳出決算認定について",
+      "status": "certified",
+      "publish_status": "published",
+      "pdf_url": "https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/files/shichougian809.pdf"
+    },
+    {
+      "id": "koshigaya-2026-09-bill-98",
+      "council_session_id": "koshigaya-2026-09",
+      "bill_number": "第98号議案",
+      "name": "令和7年度越谷都市計画事業西大袋土地区画整理事業費特別会計歳入歳出決算認定について",
+      "status": "certified",
+      "publish_status": "published",
+      "pdf_url": "https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/files/shichougian809.pdf"
+    },
+    {
+      "id": "koshigaya-2026-09-bill-99",
+      "council_session_id": "koshigaya-2026-09",
+      "bill_number": "第99号議案",
+      "name": "令和7年度越谷市公共用地先行取得事業費特別会計歳入歳出決算認定について",
+      "status": "certified",
+      "publish_status": "published",
+      "pdf_url": "https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/files/shichougian809.pdf"
+    },
+    {
+      "id": "koshigaya-2026-09-bill-100",
+      "council_session_id": "koshigaya-2026-09",
+      "bill_number": "第100号議案",
+      "name": "令和7年度越谷市病院事業会計決算認定について",
+      "status": "certified",
+      "publish_status": "published",
+      "pdf_url": "https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/files/shichougian809.pdf"
+    },
+    {
+      "id": "koshigaya-2026-09-bill-101",
+      "council_session_id": "koshigaya-2026-09",
+      "bill_number": "第101号議案",
+      "name": "令和7年度越谷市公共下水道事業会計利益処分及び決算認定について",
+      "status": "certified",
+      "publish_status": "published",
+      "pdf_url": "https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/files/shichougian809.pdf"
+    },
+    {
+      "id": "koshigaya-2026-09-bill-gi2",
+      "council_session_id": "koshigaya-2026-09",
+      "bill_number": "議第2号議案",
+      "name": "国際刑事裁判所への制裁の撤回を働きかけることを求める意見書について",
+      "status": "approved",
+      "publish_status": "published",
+      "pdf_url": "https://www.city.koshigaya.saitama.jp/gikai/singi/gian/giin/files/giingian809-1.pdf"
+    },
+    {
+      "id": "koshigaya-2026-09-bill-gi3",
+      "council_session_id": "koshigaya-2026-09",
+      "bill_number": "議第3号議案",
+      "name": "非核三原則の堅持を求める意見書について",
+      "status": "approved",
+      "publish_status": "published",
+      "pdf_url": "https://www.city.koshigaya.saitama.jp/gikai/singi/gian/giin/files/giingian809-2.pdf"
+    }
+  ],
+  "bill_contents": [
+    {
+      "id": "koshigaya-2026-09-bill-56-normal",
+      "bill_id": "koshigaya-2026-09-bill-56",
+      "difficulty_level": "normal",
+      "title": "人権擁護委員候補者に駒場伸子氏を再任推薦する意見案",
+      "summary": "任期満了となる駒場伸子委員について、再任として候補者に推薦することへの意見を求める議案です。",
+      "content": "人権擁護委員の駒場伸子氏の任期が令和8年（2026年）12月31日に満了することに伴い、再任として後任委員候補者を推薦することについて、議会の意見を求めるものです。人権擁護委員は法務大臣が委嘱しますが、推薦にあたって議会の意見を聴く手続きが取られます。公式の審議結果では「同意可決」とされています。\n\n議決結果は同意可決（全員一致）でした。\n\n出典：[越谷市議会「令和8年9月定例会 市長提出議案」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian809.html)／[同「令和8年9月定例会 会議の結果」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/giketsu/gikaikekka0809.html)（2026年12月20日確認）"
+    },
+    {
+      "id": "koshigaya-2026-09-bill-57-normal",
+      "bill_id": "koshigaya-2026-09-bill-57",
+      "difficulty_level": "normal",
+      "title": "人権擁護委員候補者に小林中子氏を推薦する意見案",
+      "summary": "任期満了となる市川美砂子委員の後任候補として、民生委員・児童委員の小林中子氏を推薦することへの意見を求める議案です。",
+      "content": "人権擁護委員の市川美砂子氏の任期が令和8年（2026年）12月31日に満了することに伴い、小林中子氏（民生委員・児童委員）を候補者として推薦することについて、議会の意見を求めるものです。公式の審議結果では「同意可決」とされています。\n\n議決結果は同意可決（全員一致）でした。\n\n出典：[越谷市議会「令和8年9月定例会 市長提出議案」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian809.html)／[同「令和8年9月定例会 会議の結果」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/giketsu/gikaikekka0809.html)（2026年12月20日確認）"
+    },
+    {
+      "id": "koshigaya-2026-09-bill-58-normal",
+      "bill_id": "koshigaya-2026-09-bill-58",
+      "difficulty_level": "normal",
+      "title": "人権擁護委員候補者に麻王秀一郎氏を推薦する意見案",
+      "summary": "任期満了となる吉村総一委員の後任候補として、弁護士の麻王秀一郎氏を推薦することへの意見を求める議案です。",
+      "content": "人権擁護委員の吉村総一氏の任期が令和8年（2026年）12月31日に満了することに伴い、麻王秀一郎氏（弁護士、元越谷市自殺対策連絡協議会委員）を候補者として推薦することについて、議会の意見を求めるものです。公式の審議結果では「同意可決」とされています。\n\n議決結果は同意可決（全員一致）でした。\n\n出典：[越谷市議会「令和8年9月定例会 市長提出議案」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian809.html)／[同「令和8年9月定例会 会議の結果」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/giketsu/gikaikekka0809.html)（2026年12月20日確認）"
+    },
+    {
+      "id": "koshigaya-2026-09-bill-59-normal",
+      "bill_id": "koshigaya-2026-09-bill-59",
+      "difficulty_level": "normal",
+      "title": "人権擁護委員候補者に髙橋孝雄氏を推薦する意見案",
+      "summary": "任期満了となる高橋護委員の後任候補として、司法書士の髙橋孝雄氏を推薦することへの意見を求める議案です。",
+      "content": "人権擁護委員の高橋護氏の任期が令和8年（2026年）12月31日に満了することに伴い、髙橋孝雄氏（司法書士）を候補者として推薦することについて、議会の意見を求めるものです。公式の審議結果では「同意可決」とされています。\n\n議決結果は同意可決（全員一致）でした。\n\n出典：[越谷市議会「令和8年9月定例会 市長提出議案」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian809.html)／[同「令和8年9月定例会 会議の結果」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/giketsu/gikaikekka0809.html)（2026年12月20日確認）"
+    },
+    {
+      "id": "koshigaya-2026-09-bill-60-normal",
+      "bill_id": "koshigaya-2026-09-bill-60",
+      "difficulty_level": "normal",
+      "title": "越谷市男女共同参画支援センターの使用料見直しに伴う条例改正案",
+      "summary": "越谷市男女共同参画支援センターの使用料の見直しに伴い、関係条例の所要の改正を行う議案です。",
+      "content": "越谷市男女共同参画支援センターの使用料の見直しに伴い、所要の改正を行うものです。改定後の使用料の額や適用時期は公式の議案概要には掲載されていません。\n\n議決結果は原案可決（賛成多数（賛成27・反対3））でした。\n\n出典：[越谷市議会「令和8年9月定例会 市長提出議案」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian809.html)／[同「令和8年9月定例会 会議の結果」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/giketsu/gikaikekka0809.html)（2026年12月20日確認）"
+    },
+    {
+      "id": "koshigaya-2026-09-bill-61-normal",
+      "bill_id": "koshigaya-2026-09-bill-61",
+      "difficulty_level": "normal",
+      "title": "自転車等の撤去の手数料見直しに伴う条例改正案",
+      "summary": "自転車等の撤去の手数料の見直しに伴い、関係条例の所要の改正を行う議案です。",
+      "content": "自転車等の撤去の手数料の見直しに伴い、所要の改正を行うものです。改定後の手数料の額や適用時期は公式の議案概要には掲載されていません。\n\n議決結果は原案可決（賛成多数（賛成27・反対3））でした。\n\n出典：[越谷市議会「令和8年9月定例会 市長提出議案」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian809.html)／[同「令和8年9月定例会 会議の結果」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/giketsu/gikaikekka0809.html)（2026年12月20日確認）"
+    },
+    {
+      "id": "koshigaya-2026-09-bill-62-normal",
+      "bill_id": "koshigaya-2026-09-bill-62",
+      "difficulty_level": "normal",
+      "title": "大規模災害時に消防応援等に出動した職員の特殊勤務手当を定める案",
+      "summary": "国家公務員の取扱いに準じ、大規模災害時に消防の応援等を任務として出動した職員に係る特殊勤務手当を定める条例改正案です。",
+      "content": "国家公務員の取扱いに準じ、大規模災害時に消防の応援等を任務として出動した職員に係る特殊勤務手当を定めるものです。手当の額は公式の議案概要には掲載されていません。\n\n議決結果は原案可決（全員一致）でした。\n\n出典：[越谷市議会「令和8年9月定例会 市長提出議案」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian809.html)／[同「令和8年9月定例会 会議の結果」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/giketsu/gikaikekka0809.html)（2026年12月20日確認）"
+    },
+    {
+      "id": "koshigaya-2026-09-bill-63-normal",
+      "bill_id": "koshigaya-2026-09-bill-63",
+      "difficulty_level": "normal",
+      "title": "調理器具周辺の排気ダクト等の油脂付着防止管理を義務付ける案",
+      "summary": "調理器具の周囲で使用する排気ダクトやグリス除去装置等に油脂等が付着しないよう適切に管理することを新たに義務付ける火災予防条例の改正案です。",
+      "content": "調理器具の周囲で使用する排気ダクト等について、火災予防のための管理基準として、国から示された基準に基づき、調理に用いる器具の周囲で使用する排気ダクト、グリス除去装置等に油脂等が付着しないように適切に管理することを新たに義務付けるものです。\n\n議決結果は原案可決（全員一致）でした。\n\n出典：[越谷市議会「令和8年9月定例会 市長提出議案」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian809.html)／[同「令和8年9月定例会 会議の結果」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/giketsu/gikaikekka0809.html)（2026年12月20日確認）"
+    },
+    {
+      "id": "koshigaya-2026-09-bill-64-normal",
+      "bill_id": "koshigaya-2026-09-bill-64",
+      "difficulty_level": "normal",
+      "title": "越谷市地区センターの使用料見直しに伴う条例改正案",
+      "summary": "越谷市地区センターの使用料の見直しに伴い、関係条例の所要の改正を行う議案です。",
+      "content": "越谷市地区センターの使用料の見直しに伴い、所要の改正を行うものです。改定後の使用料の額や適用時期は公式の議案概要には掲載されていません。\n\n議決結果は原案可決（賛成多数（賛成27・反対3））でした。\n\n出典：[越谷市議会「令和8年9月定例会 市長提出議案」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian809.html)／[同「令和8年9月定例会 会議の結果」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/giketsu/gikaikekka0809.html)（2026年12月20日確認）"
+    },
+    {
+      "id": "koshigaya-2026-09-bill-65-normal",
+      "bill_id": "koshigaya-2026-09-bill-65",
+      "difficulty_level": "normal",
+      "title": "越谷市市民会館の使用料見直しに伴う条例改正案",
+      "summary": "越谷市市民会館の使用料の見直しに伴い、関係条例の所要の改正を行う議案です。",
+      "content": "越谷市市民会館の使用料の見直しに伴い、所要の改正を行うものです。改定後の使用料の額や適用時期は公式の議案概要には掲載されていません。\n\n議決結果は原案可決（賛成多数（賛成27・反対3））でした。\n\n出典：[越谷市議会「令和8年9月定例会 市長提出議案」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian809.html)／[同「令和8年9月定例会 会議の結果」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/giketsu/gikaikekka0809.html)（2026年12月20日確認）"
+    },
+    {
+      "id": "koshigaya-2026-09-bill-66-normal",
+      "bill_id": "koshigaya-2026-09-bill-66",
+      "difficulty_level": "normal",
+      "title": "越谷市交流館の使用料見直しに伴う条例改正案",
+      "summary": "越谷市交流館の使用料の見直しに伴い、関係条例の所要の改正を行う議案です。",
+      "content": "越谷市交流館の使用料の見直しに伴い、所要の改正を行うものです。改定後の使用料の額や適用時期は公式の議案概要には掲載されていません。\n\n議決結果は原案可決（賛成多数（賛成27・反対3））でした。\n\n出典：[越谷市議会「令和8年9月定例会 市長提出議案」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian809.html)／[同「令和8年9月定例会 会議の結果」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/giketsu/gikaikekka0809.html)（2026年12月20日確認）"
+    },
+    {
+      "id": "koshigaya-2026-09-bill-67-normal",
+      "bill_id": "koshigaya-2026-09-bill-67",
+      "difficulty_level": "normal",
+      "title": "越谷市市民活動支援センターの使用料見直しに伴う条例改正案",
+      "summary": "越谷市市民活動支援センターの使用料の見直しに伴い、関係条例の所要の改正を行う議案です。",
+      "content": "越谷市市民活動支援センターの使用料の見直しに伴い、所要の改正を行うものです。改定後の使用料の額や適用時期は公式の議案概要には掲載されていません。\n\n議決結果は原案可決（賛成多数（賛成27・反対3））でした。\n\n出典：[越谷市議会「令和8年9月定例会 市長提出議案」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian809.html)／[同「令和8年9月定例会 会議の結果」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/giketsu/gikaikekka0809.html)（2026年12月20日確認）"
+    },
+    {
+      "id": "koshigaya-2026-09-bill-68-normal",
+      "bill_id": "koshigaya-2026-09-bill-68",
+      "difficulty_level": "normal",
+      "title": "越谷市立体育館の使用料見直しに伴う条例改正案",
+      "summary": "越谷市立体育館の使用料の見直しに伴い、関係条例の所要の改正を行う議案です。",
+      "content": "越谷市立体育館の使用料の見直しに伴い、所要の改正を行うものです。改定後の使用料の額や適用時期は公式の議案概要には掲載されていません。\n\n議決結果は原案可決（賛成多数（賛成27・反対3））でした。\n\n出典：[越谷市議会「令和8年9月定例会 市長提出議案」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian809.html)／[同「令和8年9月定例会 会議の結果」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/giketsu/gikaikekka0809.html)（2026年12月20日確認）"
+    },
+    {
+      "id": "koshigaya-2026-09-bill-69-normal",
+      "bill_id": "koshigaya-2026-09-bill-69",
+      "difficulty_level": "normal",
+      "title": "越谷市立屋外体育施設の使用料見直しに伴う条例改正案",
+      "summary": "越谷市立屋外体育施設の使用料の見直しに伴い、関係条例の所要の改正を行う議案です。",
+      "content": "越谷市立屋外体育施設の使用料の見直しに伴い、所要の改正を行うものです。改定後の使用料の額や適用時期は公式の議案概要には掲載されていません。\n\n議決結果は原案可決（賛成多数（賛成27・反対3））でした。\n\n出典：[越谷市議会「令和8年9月定例会 市長提出議案」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian809.html)／[同「令和8年9月定例会 会議の結果」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/giketsu/gikaikekka0809.html)（2026年12月20日確認）"
+    },
+    {
+      "id": "koshigaya-2026-09-bill-70-normal",
+      "bill_id": "koshigaya-2026-09-bill-70",
+      "difficulty_level": "normal",
+      "title": "越谷市民プールの使用料見直しに伴う条例改正案",
+      "summary": "越谷市民プールの使用料の見直しに伴い、関係条例の所要の改正を行う議案です。",
+      "content": "越谷市民プールの使用料の見直しに伴い、所要の改正を行うものです。改定後の使用料の額や適用時期は公式の議案概要には掲載されていません。\n\n議決結果は原案可決（賛成多数（賛成27・反対3））でした。\n\n出典：[越谷市議会「令和8年9月定例会 市長提出議案」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian809.html)／[同「令和8年9月定例会 会議の結果」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/giketsu/gikaikekka0809.html)（2026年12月20日確認）"
+    },
+    {
+      "id": "koshigaya-2026-09-bill-71-normal",
+      "bill_id": "koshigaya-2026-09-bill-71",
+      "difficulty_level": "normal",
+      "title": "越谷市立老人福祉センターの使用料見直しに伴う条例改正案",
+      "summary": "越谷市立老人福祉センターの使用料の見直しに伴い、関係条例の所要の改正を行う議案です。",
+      "content": "越谷市立老人福祉センターの使用料の見直しに伴い、所要の改正を行うものです。改定後の使用料の額や適用時期は公式の議案概要には掲載されていません。\n\n議決結果は原案可決（賛成多数（賛成27・反対3））でした。\n\n出典：[越谷市議会「令和8年9月定例会 市長提出議案」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian809.html)／[同「令和8年9月定例会 会議の結果」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/giketsu/gikaikekka0809.html)（2026年12月20日確認）"
+    },
+    {
+      "id": "koshigaya-2026-09-bill-72-normal",
+      "bill_id": "koshigaya-2026-09-bill-72",
+      "difficulty_level": "normal",
+      "title": "越谷市斎場の使用料見直しに伴う条例改正案",
+      "summary": "越谷市斎場の使用料の見直しに伴い、関係条例の所要の改正を行う議案です。",
+      "content": "越谷市斎場の使用料の見直しに伴い、所要の改正を行うものです。改定後の使用料の額や適用時期は公式の議案概要には掲載されていません。\n\n議決結果は原案可決（賛成多数（賛成27・反対3））でした。\n\n出典：[越谷市議会「令和8年9月定例会 市長提出議案」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian809.html)／[同「令和8年9月定例会 会議の結果」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/giketsu/gikaikekka0809.html)（2026年12月20日確認）"
+    },
+    {
+      "id": "koshigaya-2026-09-bill-73-normal",
+      "bill_id": "koshigaya-2026-09-bill-73",
+      "difficulty_level": "normal",
+      "title": "廃棄物の処理の手数料見直しに伴う条例改正案",
+      "summary": "廃棄物の処理の手数料の見直しに伴い、関係条例の所要の改正を行う議案です。",
+      "content": "廃棄物の処理の手数料の見直しに伴い、所要の改正を行うものです。改定後の手数料の額や適用時期は公式の議案概要には掲載されていません。\n\n議決結果は原案可決（賛成多数（賛成27・反対3））でした。\n\n出典：[越谷市議会「令和8年9月定例会 市長提出議案」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian809.html)／[同「令和8年9月定例会 会議の結果」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/giketsu/gikaikekka0809.html)（2026年12月20日確認）"
+    },
+    {
+      "id": "koshigaya-2026-09-bill-74-normal",
+      "bill_id": "koshigaya-2026-09-bill-74",
+      "difficulty_level": "normal",
+      "title": "市道路線28路線（延長11,052.60m）を廃止する案",
+      "summary": "中川河川改修に伴う25路線など、合計28路線・延長11,052.60mの市道路線を廃止する議案です。",
+      "content": "中川河川改修に伴うもの25路線、終点変更1路線、一部払下げ2路線、合計28路線、延長11,052.60mの市道路線を廃止するものです。\n\n議決結果は原案可決（全員一致）でした。\n\n出典：[越谷市議会「令和8年9月定例会 市長提出議案」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian809.html)／[同「令和8年9月定例会 会議の結果」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/giketsu/gikaikekka0809.html)（2026年12月20日確認）"
+    },
+    {
+      "id": "koshigaya-2026-09-bill-75-normal",
+      "bill_id": "koshigaya-2026-09-bill-75",
+      "difficulty_level": "normal",
+      "title": "市道路線24路線（延長8,818.00m）を認定する案",
+      "summary": "起点変更9路線、宅地造成に伴い帰属した8路線、終点変更7路線、合計24路線・延長8,818.00mを市道路線として認定する議案です。",
+      "content": "起点変更9路線、宅地造成に伴い帰属したもの8路線、終点変更7路線、合計24路線、延長8,818.00mを市道路線として認定するものです。\n\n議決結果は原案可決（全員一致）でした。\n\n出典：[越谷市議会「令和8年9月定例会 市長提出議案」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian809.html)／[同「令和8年9月定例会 会議の結果」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/giketsu/gikaikekka0809.html)（2026年12月20日確認）"
+    },
+    {
+      "id": "koshigaya-2026-09-bill-76-normal",
+      "bill_id": "koshigaya-2026-09-bill-76",
+      "difficulty_level": "normal",
+      "title": "越谷市公民館の使用料見直しに伴う条例改正案",
+      "summary": "越谷市公民館の使用料の見直しに伴い、関係条例の所要の改正を行う議案です。",
+      "content": "越谷市公民館の使用料の見直しに伴い、所要の改正を行うものです。改定後の使用料の額や適用時期は公式の議案概要には掲載されていません。\n\n議決結果は原案可決（賛成多数（賛成27・反対3））でした。\n\n出典：[越谷市議会「令和8年9月定例会 市長提出議案」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian809.html)／[同「令和8年9月定例会 会議の結果」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/giketsu/gikaikekka0809.html)（2026年12月20日確認）"
+    },
+    {
+      "id": "koshigaya-2026-09-bill-77-normal",
+      "bill_id": "koshigaya-2026-09-bill-77",
+      "difficulty_level": "normal",
+      "title": "越谷市日本文化伝承の館の使用料見直しに伴う条例改正案",
+      "summary": "越谷市日本文化伝承の館の使用料の見直しに伴い、関係条例の所要の改正を行う議案です。",
+      "content": "越谷市日本文化伝承の館の使用料の見直しに伴い、所要の改正を行うものです。改定後の使用料の額や適用時期は公式の議案概要には掲載されていません。\n\n議決結果は原案可決（賛成多数（賛成27・反対3））でした。\n\n出典：[越谷市議会「令和8年9月定例会 市長提出議案」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian809.html)／[同「令和8年9月定例会 会議の結果」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/giketsu/gikaikekka0809.html)（2026年12月20日確認）"
+    },
+    {
+      "id": "koshigaya-2026-09-bill-78-normal",
+      "bill_id": "koshigaya-2026-09-bill-78",
+      "difficulty_level": "normal",
+      "title": "児童福祉施設等に性暴力防止のための犯罪事実確認等を義務付ける案",
+      "summary": "省令等の改正に従い、関係6条例について、児童等と接する業務に従事する者に係る犯罪事実確認などの措置を設置者等に義務付ける議案です。",
+      "content": "児童福祉施設の設備及び運営に関する基準等（省令等）の一部改正に伴い、省令等に従い、関係6条例について、児童対象性暴力等を防止し、児童対象性暴力等が行われた場合に児童等を適切に保護するため、児童福祉施設の設置者等に、児童等と接する業務に従事する者に係る犯罪事実確認その他の必要な措置を講じることを義務付けるものです。\n\n議決結果は原案可決（全員一致）でした。\n\n出典：[越谷市議会「令和8年9月定例会 市長提出議案」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian809.html)／[同「令和8年9月定例会 会議の結果」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/giketsu/gikaikekka0809.html)（2026年12月20日確認）"
+    },
+    {
+      "id": "koshigaya-2026-09-bill-79-normal",
+      "bill_id": "koshigaya-2026-09-bill-79",
+      "difficulty_level": "normal",
+      "title": "学習者用タブレット端末26,217台等を約17億9,377万円で取得する案",
+      "summary": "学習者用タブレット端末26,217台等を17億9,376万7,140円で富士電機ITソリューション株式会社から取得する議案です。",
+      "content": "学習者用タブレット端末26,217台等を取得するものです。取得価格は17億9,376万7,140円、契約の相手方は富士電機ITソリューション株式会社です。\n\n議決結果は原案可決（全員一致）でした。\n\n出典：[越谷市議会「令和8年9月定例会 市長提出議案」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian809.html)／[同「令和8年9月定例会 会議の結果」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/giketsu/gikaikekka0809.html)（2026年12月20日確認）"
+    },
+    {
+      "id": "koshigaya-2026-09-bill-80-normal",
+      "bill_id": "koshigaya-2026-09-bill-80",
+      "difficulty_level": "normal",
+      "title": "川柳中学校の音楽用備品を3,353万6,800円で取得する案",
+      "summary": "越谷市立川柳中学校の音楽用備品を3,353万6,800円で株式会社下倉楽器大宮店から取得する議案です。",
+      "content": "越谷市立川柳中学校音楽用備品を取得するものです。取得価格は3,353万6,800円、契約の相手方は株式会社下倉楽器大宮店です。\n\n議決結果は原案可決（全員一致）でした。\n\n出典：[越谷市議会「令和8年9月定例会 市長提出議案」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian809.html)／[同「令和8年9月定例会 会議の結果」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/giketsu/gikaikekka0809.html)（2026年12月20日確認）"
+    },
+    {
+      "id": "koshigaya-2026-09-bill-81-normal",
+      "bill_id": "koshigaya-2026-09-bill-81",
+      "difficulty_level": "normal",
+      "title": "川柳中学校の備品を5,472万7,068円で取得する案",
+      "summary": "越谷市立川柳中学校の備品を5,472万7,068円で株式会社まつうらから取得する議案です。",
+      "content": "越谷市立川柳中学校備品を取得するものです。取得価格は5,472万7,068円、契約の相手方は株式会社まつうらです。\n\n議決結果は原案可決（全員一致）でした。\n\n出典：[越谷市議会「令和8年9月定例会 市長提出議案」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian809.html)／[同「令和8年9月定例会 会議の結果」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/giketsu/gikaikekka0809.html)（2026年12月20日確認）"
+    },
+    {
+      "id": "koshigaya-2026-09-bill-82-normal",
+      "bill_id": "koshigaya-2026-09-bill-82",
+      "difficulty_level": "normal",
+      "title": "川柳中学校の消耗品を6,408万7,593円で取得する案",
+      "summary": "越谷市立川柳中学校の消耗品を6,408万7,593円で株式会社まつうらから取得する議案です。",
+      "content": "越谷市立川柳中学校消耗品を取得するものです。取得価格は6,408万7,593円、契約の相手方は株式会社まつうらです。\n\n議決結果は原案可決（全員一致）でした。\n\n出典：[越谷市議会「令和8年9月定例会 市長提出議案」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian809.html)／[同「令和8年9月定例会 会議の結果」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/giketsu/gikaikekka0809.html)（2026年12月20日確認）"
+    },
+    {
+      "id": "koshigaya-2026-09-bill-83-normal",
+      "bill_id": "koshigaya-2026-09-bill-83",
+      "difficulty_level": "normal",
+      "title": "川柳中学校の図書を2,565万2,570円で取得する案",
+      "summary": "越谷市立川柳中学校の図書を2,565万2,570円で株式会社図書館流通センターから取得する議案です。",
+      "content": "越谷市立川柳中学校図書を取得するものです。取得価格は2,565万2,570円、契約の相手方は株式会社図書館流通センターです。\n\n議決結果は原案可決（全員一致）でした。\n\n出典：[越谷市議会「令和8年9月定例会 市長提出議案」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian809.html)／[同「令和8年9月定例会 会議の結果」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/giketsu/gikaikekka0809.html)（2026年12月20日確認）"
+    },
+    {
+      "id": "koshigaya-2026-09-bill-84-normal",
+      "bill_id": "koshigaya-2026-09-bill-84",
+      "difficulty_level": "normal",
+      "title": "納税証明書等の交付の手数料見直しに伴う条例改正案",
+      "summary": "納税証明書等の交付の手数料の見直しに伴い、関係条例の所要の改正を行う議案です。",
+      "content": "納税証明書等の交付の手数料の見直しに伴い、所要の改正を行うものです。改定後の手数料の額や適用時期は公式の議案概要には掲載されていません。\n\n議決結果は原案可決（賛成多数（賛成27・反対3））でした。\n\n出典：[越谷市議会「令和8年9月定例会 市長提出議案」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian809.html)／[同「令和8年9月定例会 会議の結果」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/giketsu/gikaikekka0809.html)（2026年12月20日確認）"
+    },
+    {
+      "id": "koshigaya-2026-09-bill-85-normal",
+      "bill_id": "koshigaya-2026-09-bill-85",
+      "difficulty_level": "normal",
+      "title": "一般会計に141億2,000万円を追加する令和8年度補正予算（第2号）案",
+      "summary": "令和8年度一般会計補正予算（第2号）で、補正予算額は141億2,000万円です。",
+      "content": "令和8年度越谷市一般会計補正予算（第2号）です。公式の議案概要では、補正予算7件をまとめて、一般会計141億2,000万円、特別会計（6会計）29億9,659万8,000円と示されています。使途の内訳は公式の議案概要には掲載されていません。\n\n議決結果は原案可決（全員一致）でした。\n\n出典：[越谷市議会「令和8年9月定例会 市長提出議案」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian809.html)／[同「令和8年9月定例会 会議の結果」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/giketsu/gikaikekka0809.html)（2026年12月20日確認）"
+    },
+    {
+      "id": "koshigaya-2026-09-bill-86-normal",
+      "bill_id": "koshigaya-2026-09-bill-86",
+      "difficulty_level": "normal",
+      "title": "国民健康保険特別会計の令和8年度補正予算（第1号）案",
+      "summary": "令和8年度国民健康保険特別会計補正予算（第1号）です。特別会計6会計合わせた補正額は29億9,659万8,000円と示されています。",
+      "content": "令和8年度越谷市国民健康保険特別会計補正予算（第1号）にです。公式の議案概要では、特別会計6会計合わせた補正予算額が29億9,659万8,000円と示されており、この会計単独の額は公式の議案概要には掲載されていません。\n\n議決結果は原案可決（全員一致）でした。\n\n出典：[越谷市議会「令和8年9月定例会 市長提出議案」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian809.html)／[同「令和8年9月定例会 会議の結果」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/giketsu/gikaikekka0809.html)（2026年12月20日確認）"
+    },
+    {
+      "id": "koshigaya-2026-09-bill-87-normal",
+      "bill_id": "koshigaya-2026-09-bill-87",
+      "difficulty_level": "normal",
+      "title": "後期高齢者医療特別会計の令和8年度補正予算（第1号）案",
+      "summary": "令和8年度後期高齢者医療特別会計補正予算（第1号）です。特別会計6会計合わせた補正額は29億9,659万8,000円と示されています。",
+      "content": "令和8年度越谷市後期高齢者医療特別会計補正予算（第1号）にです。公式の議案概要では、特別会計6会計合わせた補正予算額が29億9,659万8,000円と示されており、この会計単独の額は公式の議案概要には掲載されていません。\n\n議決結果は原案可決（全員一致）でした。\n\n出典：[越谷市議会「令和8年9月定例会 市長提出議案」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian809.html)／[同「令和8年9月定例会 会議の結果」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/giketsu/gikaikekka0809.html)（2026年12月20日確認）"
+    },
+    {
+      "id": "koshigaya-2026-09-bill-88-normal",
+      "bill_id": "koshigaya-2026-09-bill-88",
+      "difficulty_level": "normal",
+      "title": "介護保険特別会計の令和8年度補正予算（第1号）案",
+      "summary": "令和8年度介護保険特別会計補正予算（第1号）です。特別会計6会計合わせた補正額は29億9,659万8,000円と示されています。",
+      "content": "令和8年度越谷市介護保険特別会計補正予算（第1号）にです。公式の議案概要では、特別会計6会計合わせた補正予算額が29億9,659万8,000円と示されており、この会計単独の額は公式の議案概要には掲載されていません。\n\n議決結果は原案可決（全員一致）でした。\n\n出典：[越谷市議会「令和8年9月定例会 市長提出議案」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian809.html)／[同「令和8年9月定例会 会議の結果」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/giketsu/gikaikekka0809.html)（2026年12月20日確認）"
+    },
+    {
+      "id": "koshigaya-2026-09-bill-89-normal",
+      "bill_id": "koshigaya-2026-09-bill-89",
+      "difficulty_level": "normal",
+      "title": "母子父子寡婦福祉資金貸付金特別会計の令和8年度補正予算（第1号）案",
+      "summary": "令和8年度母子父子寡婦福祉資金貸付金特別会計補正予算（第1号）です。特別会計6会計合わせた補正額は29億9,659万8,000円と示されています。",
+      "content": "令和8年度越谷市母子父子寡婦福祉資金貸付金特別会計補正予算（第1号）にです。公式の議案概要では、特別会計6会計合わせた補正予算額が29億9,659万8,000円と示されており、この会計単独の額は公式の議案概要には掲載されていません。\n\n議決結果は原案可決（全員一致）でした。\n\n出典：[越谷市議会「令和8年9月定例会 市長提出議案」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian809.html)／[同「令和8年9月定例会 会議の結果」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/giketsu/gikaikekka0809.html)（2026年12月20日確認）"
+    },
+    {
+      "id": "koshigaya-2026-09-bill-90-normal",
+      "bill_id": "koshigaya-2026-09-bill-90",
+      "difficulty_level": "normal",
+      "title": "東越谷土地区画整理事業費特別会計の令和8年度補正予算（第1号）案",
+      "summary": "令和8年度東越谷土地区画整理事業費特別会計補正予算（第1号）です。特別会計6会計合わせた補正額は29億9,659万8,000円と示されています。",
+      "content": "令和8年度越谷都市計画事業東越谷土地区画整理事業費特別会計補正予算（第1号）にです。公式の議案概要では、特別会計6会計合わせた補正予算額が29億9,659万8,000円と示されており、この会計単独の額は公式の議案概要には掲載されていません。\n\n議決結果は原案可決（全員一致）でした。\n\n出典：[越谷市議会「令和8年9月定例会 市長提出議案」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian809.html)／[同「令和8年9月定例会 会議の結果」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/giketsu/gikaikekka0809.html)（2026年12月20日確認）"
+    },
+    {
+      "id": "koshigaya-2026-09-bill-91-normal",
+      "bill_id": "koshigaya-2026-09-bill-91",
+      "difficulty_level": "normal",
+      "title": "西大袋土地区画整理事業費特別会計の令和8年度補正予算（第1号）案",
+      "summary": "令和8年度西大袋土地区画整理事業費特別会計補正予算（第1号）です。特別会計6会計合わせた補正額は29億9,659万8,000円と示されています。",
+      "content": "令和8年度越谷都市計画事業西大袋土地区画整理事業費特別会計補正予算（第1号）にです。公式の議案概要では、特別会計6会計合わせた補正予算額が29億9,659万8,000円と示されており、この会計単独の額は公式の議案概要には掲載されていません。\n\n議決結果は原案可決（全員一致）でした。\n\n出典：[越谷市議会「令和8年9月定例会 市長提出議案」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian809.html)／[同「令和8年9月定例会 会議の結果」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/giketsu/gikaikekka0809.html)（2026年12月20日確認）"
+    },
+    {
+      "id": "koshigaya-2026-09-bill-92-normal",
+      "bill_id": "koshigaya-2026-09-bill-92",
+      "difficulty_level": "normal",
+      "title": "歳入約1,546億円・歳出約1,449億円の令和7年度一般会計決算認定案",
+      "summary": "令和7年度一般会計決算の認定案で、歳入は1,545億6,827万905円、歳出は1,449億2,237万9,423円です。",
+      "content": "令和7年度越谷市一般会計歳入歳出決算の認定案です。決算額は歳入1,545億6,827万905円、歳出1,449億2,237万9,423円です。公式の議案概要ではあわせて、特別会計（7会計）の歳入683億7,456万680円・歳出648億9,074万1,737円、病院事業会計と公共下水道事業会計の収益的・資本的収支も示されています。\n\n議決結果は認定可決（全員一致）でした。\n\n出典：[越谷市議会「令和8年9月定例会 市長提出議案」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian809.html)／[同「令和8年9月定例会 会議の結果」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/giketsu/gikaikekka0809.html)（2026年12月20日確認）"
+    },
+    {
+      "id": "koshigaya-2026-09-bill-93-normal",
+      "bill_id": "koshigaya-2026-09-bill-93",
+      "difficulty_level": "normal",
+      "title": "国民健康保険特別会計の令和7年度決算認定案",
+      "summary": "令和7年度国民健康保険特別会計歳入歳出決算の認定案です。特別会計7会計合わせた歳入は683億7,456万680円、歳出は648億9,074万1,737円と示されています。",
+      "content": "令和7年度越谷市国民健康保険特別会計歳入歳出決算認定にです。公式の議案概要では、特別会計7会計合わせた決算額が歳入683億7,456万680円、歳出648億9,074万1,737円と示されており、この会計単独の額は公式の議案概要には掲載されていません。\n\n議決結果は認定可決（全員一致）でした。\n\n出典：[越谷市議会「令和8年9月定例会 市長提出議案」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian809.html)／[同「令和8年9月定例会 会議の結果」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/giketsu/gikaikekka0809.html)（2026年12月20日確認）"
+    },
+    {
+      "id": "koshigaya-2026-09-bill-94-normal",
+      "bill_id": "koshigaya-2026-09-bill-94",
+      "difficulty_level": "normal",
+      "title": "後期高齢者医療特別会計の令和7年度決算認定案",
+      "summary": "令和7年度後期高齢者医療特別会計歳入歳出決算の認定案です。特別会計7会計合わせた歳入は683億7,456万680円、歳出は648億9,074万1,737円と示されています。",
+      "content": "令和7年度越谷市後期高齢者医療特別会計歳入歳出決算認定にです。公式の議案概要では、特別会計7会計合わせた決算額が歳入683億7,456万680円、歳出648億9,074万1,737円と示されており、この会計単独の額は公式の議案概要には掲載されていません。\n\n議決結果は認定可決（全員一致）でした。\n\n出典：[越谷市議会「令和8年9月定例会 市長提出議案」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian809.html)／[同「令和8年9月定例会 会議の結果」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/giketsu/gikaikekka0809.html)（2026年12月20日確認）"
+    },
+    {
+      "id": "koshigaya-2026-09-bill-95-normal",
+      "bill_id": "koshigaya-2026-09-bill-95",
+      "difficulty_level": "normal",
+      "title": "介護保険特別会計の令和7年度決算認定案",
+      "summary": "令和7年度介護保険特別会計歳入歳出決算の認定案です。特別会計7会計合わせた歳入は683億7,456万680円、歳出は648億9,074万1,737円と示されています。",
+      "content": "令和7年度越谷市介護保険特別会計歳入歳出決算認定にです。公式の議案概要では、特別会計7会計合わせた決算額が歳入683億7,456万680円、歳出648億9,074万1,737円と示されており、この会計単独の額は公式の議案概要には掲載されていません。\n\n議決結果は認定可決（全員一致）でした。\n\n出典：[越谷市議会「令和8年9月定例会 市長提出議案」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian809.html)／[同「令和8年9月定例会 会議の結果」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/giketsu/gikaikekka0809.html)（2026年12月20日確認）"
+    },
+    {
+      "id": "koshigaya-2026-09-bill-96-normal",
+      "bill_id": "koshigaya-2026-09-bill-96",
+      "difficulty_level": "normal",
+      "title": "母子父子寡婦福祉資金貸付金特別会計の令和7年度決算認定案",
+      "summary": "令和7年度母子父子寡婦福祉資金貸付金特別会計歳入歳出決算の認定案です。特別会計7会計合わせた歳入は683億7,456万680円、歳出は648億9,074万1,737円と示されています。",
+      "content": "令和7年度越谷市母子父子寡婦福祉資金貸付金特別会計歳入歳出決算認定にです。公式の議案概要では、特別会計7会計合わせた決算額が歳入683億7,456万680円、歳出648億9,074万1,737円と示されており、この会計単独の額は公式の議案概要には掲載されていません。\n\n議決結果は認定可決（全員一致）でした。\n\n出典：[越谷市議会「令和8年9月定例会 市長提出議案」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian809.html)／[同「令和8年9月定例会 会議の結果」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/giketsu/gikaikekka0809.html)（2026年12月20日確認）"
+    },
+    {
+      "id": "koshigaya-2026-09-bill-97-normal",
+      "bill_id": "koshigaya-2026-09-bill-97",
+      "difficulty_level": "normal",
+      "title": "東越谷土地区画整理事業費特別会計の令和7年度決算認定案",
+      "summary": "令和7年度東越谷土地区画整理事業費特別会計歳入歳出決算の認定案です。特別会計7会計合わせた歳入は683億7,456万680円、歳出は648億9,074万1,737円と示されています。",
+      "content": "令和7年度越谷都市計画事業東越谷土地区画整理事業費特別会計歳入歳出決算認定にです。公式の議案概要では、特別会計7会計合わせた決算額が歳入683億7,456万680円、歳出648億9,074万1,737円と示されており、この会計単独の額は公式の議案概要には掲載されていません。\n\n議決結果は認定可決（全員一致）でした。\n\n出典：[越谷市議会「令和8年9月定例会 市長提出議案」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian809.html)／[同「令和8年9月定例会 会議の結果」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/giketsu/gikaikekka0809.html)（2026年12月20日確認）"
+    },
+    {
+      "id": "koshigaya-2026-09-bill-98-normal",
+      "bill_id": "koshigaya-2026-09-bill-98",
+      "difficulty_level": "normal",
+      "title": "西大袋土地区画整理事業費特別会計の令和7年度決算認定案",
+      "summary": "令和7年度西大袋土地区画整理事業費特別会計歳入歳出決算の認定案です。特別会計7会計合わせた歳入は683億7,456万680円、歳出は648億9,074万1,737円と示されています。",
+      "content": "令和7年度越谷都市計画事業西大袋土地区画整理事業費特別会計歳入歳出決算認定にです。公式の議案概要では、特別会計7会計合わせた決算額が歳入683億7,456万680円、歳出648億9,074万1,737円と示されており、この会計単独の額は公式の議案概要には掲載されていません。\n\n議決結果は認定可決（全員一致）でした。\n\n出典：[越谷市議会「令和8年9月定例会 市長提出議案」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian809.html)／[同「令和8年9月定例会 会議の結果」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/giketsu/gikaikekka0809.html)（2026年12月20日確認）"
+    },
+    {
+      "id": "koshigaya-2026-09-bill-99-normal",
+      "bill_id": "koshigaya-2026-09-bill-99",
+      "difficulty_level": "normal",
+      "title": "公共用地先行取得事業費特別会計の令和7年度決算認定案",
+      "summary": "令和7年度公共用地先行取得事業費特別会計歳入歳出決算の認定案です。特別会計7会計合わせた歳入は683億7,456万680円、歳出は648億9,074万1,737円と示されています。",
+      "content": "令和7年度越谷市公共用地先行取得事業費特別会計歳入歳出決算認定にです。公式の議案概要では、特別会計7会計合わせた決算額が歳入683億7,456万680円、歳出648億9,074万1,737円と示されており、この会計単独の額は公式の議案概要には掲載されていません。\n\n議決結果は認定可決（全員一致）でした。\n\n出典：[越谷市議会「令和8年9月定例会 市長提出議案」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian809.html)／[同「令和8年9月定例会 会議の結果」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/giketsu/gikaikekka0809.html)（2026年12月20日確認）"
+    },
+    {
+      "id": "koshigaya-2026-09-bill-100-normal",
+      "bill_id": "koshigaya-2026-09-bill-100",
+      "difficulty_level": "normal",
+      "title": "収益的収入約120億円・支出約132億円の令和7年度病院事業会計決算認定案",
+      "summary": "令和7年度病院事業会計決算の認定案で、収益的収入は119億6,072万9,228円、収益的支出は131億8,727万9,359円です。",
+      "content": "令和7年度越谷市病院事業会計決算の認定案です。決算額は、収益的収入及び支出（消費税込）が収入119億6,072万9,228円・支出131億8,727万9,359円、資本的収入及び支出（消費税込）が収入6億7,764万円・支出10億8,494万1,018円です。\n\n議決結果は認定可決（全員一致）でした。\n\n出典：[越谷市議会「令和8年9月定例会 市長提出議案」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian809.html)／[同「令和8年9月定例会 会議の結果」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/giketsu/gikaikekka0809.html)（2026年12月20日確認）"
+    },
+    {
+      "id": "koshigaya-2026-09-bill-101-normal",
+      "bill_id": "koshigaya-2026-09-bill-101",
+      "difficulty_level": "normal",
+      "title": "令和7年度公共下水道事業会計の利益処分と決算認定案",
+      "summary": "令和7年度公共下水道事業会計の利益処分及び決算認定案で、収益的収入は66億1,385万9,607円、収益的支出は58億9,273万5,725円です。",
+      "content": "令和7年度越谷市公共下水道事業会計の利益処分及び決算認定案です。決算額は、収益的収入及び支出（消費税込）が収入66億1,385万9,607円・支出58億9,273万5,725円、資本的収入及び支出（消費税込）が収入18億1,305万9,581円・支出43億4,463万1,648円です。公式の審議結果は「原案可決及び認定可決」で、利益処分が原案可決、決算が認定可決となりました。\n\n議決結果は原案可決及び認定可決（全員一致）でした。\n\n出典：[越谷市議会「令和8年9月定例会 市長提出議案」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian809.html)／[同「令和8年9月定例会 会議の結果」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/giketsu/gikaikekka0809.html)（2026年12月20日確認）"
+    },
+    {
+      "id": "koshigaya-2026-09-bill-gi2-normal",
+      "bill_id": "koshigaya-2026-09-bill-gi2",
+      "difficulty_level": "normal",
+      "title": "国際刑事裁判所への制裁撤回を働きかけるよう国に求める意見書案",
+      "summary": "ICC所長らへの制裁が裁判所の独立性や活動を阻害しているとして、制裁措置の撤回を働きかけるよう日本政府に求める議員提出の意見書案です。",
+      "content": "国際刑事裁判所（ICC）は、国際法を維持し、戦争犯罪やジェノサイド、人道に対する罪、侵略犯罪などの加害者を追及するために重要な役割を担っているとしています。しかしトランプ政権がICC検察官や裁判官に対する制裁を発動し、2026年8月18日には赤根智子所長を対象に加えたことは、ICCの独立性や活動そのものを阻害する行為だとして、日本政府に制裁措置を撤回するよう働きかけることを求める意見書です。地方自治法第99条の規定により、内閣総理大臣、外務大臣宛てに提出されます。\n\n議決結果は原案可決（全員一致）でした。\n\n出典：[越谷市議会「令和8年9月定例会 議員提出議案」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/giin/giingian809.html)／[同「令和8年9月定例会 会議の結果」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/giketsu/gikaikekka0809.html)（2026年12月20日確認）"
+    },
+    {
+      "id": "koshigaya-2026-09-bill-gi3-normal",
+      "bill_id": "koshigaya-2026-09-bill-gi3",
+      "difficulty_level": "normal",
+      "title": "非核三原則の堅持を国に強く要請する意見書案",
+      "summary": "「持たず、作らず、持ち込ませず」の非核三原則を国が堅持し、核兵器のない平和な世界の実現に取り組むよう強く要請する議員提出の意見書案です。",
+      "content": "日本は世界で唯一の戦争被爆国として核兵器の非人道性を訴えてきており、「持たず、作らず、持ち込ませず」という非核三原則は国是として長年にわたり堅持されてきたとしています。越谷市が平成20年11月3日に「平和都市宣言」を制定したことにも触れ、国において非核三原則を堅持し、核兵器のない平和な世界の実現に向けて積極的に取り組むよう強く要請する意見書です。地方自治法第99条の規定により、衆議院議長、参議院議長、内閣総理大臣、外務大臣、防衛大臣宛てに提出されます。\n\n議決結果は原案可決（全員一致）でした。\n\n出典：[越谷市議会「令和8年9月定例会 議員提出議案」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/giin/giingian809.html)／[同「令和8年9月定例会 会議の結果」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/giketsu/gikaikekka0809.html)（2026年12月20日確認）"
+    }
+  ]
+}

@@ -1,0 +1,366 @@
+{
+  "session": {
+    "id": "koshigaya-2023-06",
+    "slug": "koshigaya-2023-06",
+    "name": "令和5年6月定例会",
+    "start_date": "2023-06-08",
+    "end_date": "2023-06-27",
+    "scheduleUrl": "https://www.city.koshigaya.saitama.jp/gikai/singi/kaiki/kaiki/kaikinittei506.html",
+    "schedule": [
+      {
+        "start": "2023-06-08",
+        "label": "開会・市長提出議案の一括上程・提案理由の説明"
+      },
+      {
+        "start": "2023-06-15",
+        "end": "2023-06-20",
+        "label": "一般質問"
+      },
+      {
+        "start": "2023-06-21",
+        "label": "市長提出議案の質疑・予算決算常任委員会（全体会）"
+      },
+      {
+        "start": "2023-06-22",
+        "end": "2023-06-23",
+        "label": "各常任委員会・予算決算常任委員会（分科会）"
+      },
+      {
+        "start": "2023-06-26",
+        "label": "常任委員会（予備日）"
+      },
+      {
+        "start": "2023-06-27",
+        "label": "審査結果報告・質疑・討論・採決、閉会"
+      }
+    ],
+    "council_url": "https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian506.html"
+  },
+  "bills": [
+    {
+      "id": "koshigaya-2023-06-bill-42",
+      "council_session_id": "koshigaya-2023-06",
+      "bill_number": "第42号議案",
+      "name": "越谷市監査委員の選任につき同意を求めることについて",
+      "status": "consented",
+      "publish_status": "published",
+      "pdf_url": "https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian506.html"
+    },
+    {
+      "id": "koshigaya-2023-06-bill-43",
+      "council_session_id": "koshigaya-2023-06",
+      "bill_number": "第43号議案",
+      "name": "越谷市公平委員会委員の選任につき同意を求めることについて",
+      "status": "consented",
+      "publish_status": "published",
+      "pdf_url": "https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian506.html"
+    },
+    {
+      "id": "koshigaya-2023-06-bill-44",
+      "council_session_id": "koshigaya-2023-06",
+      "bill_number": "第44号議案",
+      "name": "越谷市税条例の一部を改正する条例制定について",
+      "status": "approved",
+      "publish_status": "published",
+      "pdf_url": "https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian506.html"
+    },
+    {
+      "id": "koshigaya-2023-06-bill-45",
+      "council_session_id": "koshigaya-2023-06",
+      "bill_number": "第45号議案",
+      "name": "越谷市都市計画税条例の一部を改正する条例制定について",
+      "status": "approved",
+      "publish_status": "published",
+      "pdf_url": "https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian506.html"
+    },
+    {
+      "id": "koshigaya-2023-06-bill-46",
+      "council_session_id": "koshigaya-2023-06",
+      "bill_number": "第46号議案",
+      "name": "越谷市火災予防条例の一部を改正する条例制定について",
+      "status": "approved",
+      "publish_status": "published",
+      "pdf_url": "https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian506.html"
+    },
+    {
+      "id": "koshigaya-2023-06-bill-47",
+      "council_session_id": "koshigaya-2023-06",
+      "bill_number": "第47号議案",
+      "name": "議決事項の一部変更について（越谷市役所新庁舎建設工事（建築）請負契約の締結）",
+      "status": "approved",
+      "publish_status": "published",
+      "pdf_url": "https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian506.html"
+    },
+    {
+      "id": "koshigaya-2023-06-bill-48",
+      "council_session_id": "koshigaya-2023-06",
+      "bill_number": "第48号議案",
+      "name": "財産の無償譲渡について（赤山町五丁目自治会・エシール越谷自治会集会所）",
+      "status": "approved",
+      "publish_status": "published",
+      "pdf_url": "https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian506.html"
+    },
+    {
+      "id": "koshigaya-2023-06-bill-49",
+      "council_session_id": "koshigaya-2023-06",
+      "bill_number": "第49号議案",
+      "name": "越谷市指定障害福祉サービスの事業等の人員、設備及び運営等に関する基準を定める条例及び越谷市指定障害者支援施設の人員、設備及び運営等に関する基準を定める条例の一部を改正する条例制定について",
+      "status": "approved",
+      "publish_status": "published",
+      "pdf_url": "https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian506.html"
+    },
+    {
+      "id": "koshigaya-2023-06-bill-50",
+      "council_session_id": "koshigaya-2023-06",
+      "bill_number": "第50号議案",
+      "name": "越谷市都市公園条例の一部を改正する条例制定について",
+      "status": "approved",
+      "publish_status": "published",
+      "pdf_url": "https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian506.html"
+    },
+    {
+      "id": "koshigaya-2023-06-bill-51",
+      "council_session_id": "koshigaya-2023-06",
+      "bill_number": "第51号議案",
+      "name": "橋梁耐震整備工事（千代田橋）請負契約の締結について",
+      "status": "approved",
+      "publish_status": "published",
+      "pdf_url": "https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian506.html"
+    },
+    {
+      "id": "koshigaya-2023-06-bill-52",
+      "council_session_id": "koshigaya-2023-06",
+      "bill_number": "第52号議案",
+      "name": "公園整備工事（（仮称）西大袋第1号公園）二期工事請負契約の締結について",
+      "status": "approved",
+      "publish_status": "published",
+      "pdf_url": "https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian506.html"
+    },
+    {
+      "id": "koshigaya-2023-06-bill-53",
+      "council_session_id": "koshigaya-2023-06",
+      "bill_number": "第53号議案",
+      "name": "越谷市児童福祉施設の設備及び運営に関する基準を定める条例等の一部を改正する条例制定について",
+      "status": "approved",
+      "publish_status": "published",
+      "pdf_url": "https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian506.html"
+    },
+    {
+      "id": "koshigaya-2023-06-bill-54",
+      "council_session_id": "koshigaya-2023-06",
+      "bill_number": "第54号議案",
+      "name": "越谷市立大袋小学校外構等改修工事請負契約の締結について",
+      "status": "approved",
+      "publish_status": "published",
+      "pdf_url": "https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian506.html"
+    },
+    {
+      "id": "koshigaya-2023-06-bill-55",
+      "council_session_id": "koshigaya-2023-06",
+      "bill_number": "第55号議案",
+      "name": "財産の取得について（学校給食配送車）",
+      "status": "approved",
+      "publish_status": "published",
+      "pdf_url": "https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian506.html"
+    },
+    {
+      "id": "koshigaya-2023-06-bill-56",
+      "council_session_id": "koshigaya-2023-06",
+      "bill_number": "第56号議案",
+      "name": "令和5年度越谷市一般会計補正予算（第2号）について",
+      "status": "approved",
+      "publish_status": "published",
+      "pdf_url": "https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian506.html"
+    },
+    {
+      "id": "koshigaya-2023-06-bill-57",
+      "council_session_id": "koshigaya-2023-06",
+      "bill_number": "第57号議案",
+      "name": "越谷市災害見舞金等支給条例の一部を改正する条例制定について",
+      "status": "approved",
+      "publish_status": "published",
+      "pdf_url": "https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian506.html"
+    },
+    {
+      "id": "koshigaya-2023-06-bill-58",
+      "council_session_id": "koshigaya-2023-06",
+      "bill_number": "第58号議案",
+      "name": "令和5年度越谷市一般会計補正予算（第3号）について",
+      "status": "approved",
+      "publish_status": "published",
+      "pdf_url": "https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian506.html"
+    },
+    {
+      "id": "koshigaya-2023-06-bill-59",
+      "council_session_id": "koshigaya-2023-06",
+      "bill_number": "第59号議案",
+      "name": "越谷市監査委員の選任につき同意を求めることについて",
+      "status": "consented",
+      "publish_status": "published",
+      "pdf_url": "https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian506.html"
+    },
+    {
+      "id": "koshigaya-2023-06-bill-60",
+      "council_session_id": "koshigaya-2023-06",
+      "bill_number": "第60号議案",
+      "name": "越谷市監査委員の選任につき同意を求めることについて",
+      "status": "consented",
+      "publish_status": "published",
+      "pdf_url": "https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian506.html"
+    }
+  ],
+  "bill_contents": [
+    {
+      "id": "koshigaya-2023-06-bill-42-normal",
+      "bill_id": "koshigaya-2023-06-bill-42",
+      "difficulty_level": "normal",
+      "title": "監査委員に井上茂平氏を選任する同意案",
+      "summary": "任期満了となる井上茂平委員の後任として、税理士で越谷市代表監査委員の井上茂平氏を選任することへの同意を求める議案です。",
+      "content": "越谷市監査委員井上茂平氏の任期満了（令和5年（2023年）6月29日）に伴い、後任委員として井上茂平氏（税理士、越谷市代表監査委員）を選任することについて、議会の同意を求めるものです。\n\n本議案は全員一致により同意されました。\n\n出典：[越谷市議会「令和5年6月定例会 市長提出議案」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian506.html)、[「令和5年6月定例会 会議の結果」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/giketsu/gikaikekka506.html)、[「議会だより221号2ページから3ページ」](https://www.city.koshigaya.saitama.jp/gikai/dayori/2023/221-2-3.html)（2026年12月20日確認）"
+    },
+    {
+      "id": "koshigaya-2023-06-bill-43-normal",
+      "bill_id": "koshigaya-2023-06-bill-43",
+      "difficulty_level": "normal",
+      "title": "公平委員会委員に澤田裕二氏を選任する同意案",
+      "summary": "任期満了となる澤田裕二委員の後任として、社会保険労務士で越谷市公平委員会委員長の澤田裕二氏を選任することへの同意を求める議案です。",
+      "content": "越谷市公平委員会委員澤田裕二氏の任期満了（令和5年（2023年）7月6日）に伴い、後任委員として澤田裕二氏（社会保険労務士、越谷市公平委員会委員長）を選任することについて、議会の同意を求めるものです。\n\n本議案は全員一致により同意されました。\n\n出典：[越谷市議会「令和5年6月定例会 市長提出議案」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian506.html)、[「令和5年6月定例会 会議の結果」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/giketsu/gikaikekka506.html)、[「議会だより221号2ページから3ページ」](https://www.city.koshigaya.saitama.jp/gikai/dayori/2023/221-2-3.html)（2026年12月20日確認）"
+    },
+    {
+      "id": "koshigaya-2023-06-bill-44-normal",
+      "bill_id": "koshigaya-2023-06-bill-44",
+      "difficulty_level": "normal",
+      "title": "個人市民税・軽自動車税の特例延長などを定める市税条例改正案",
+      "summary": "肉用牛売却や優良住宅地造成の課税特例の期限延長、森林環境税の賦課徴収、軽自動車税のグリーン化特例の延長などを行う案です。",
+      "content": "地方税法の一部改正に伴い、所要の改正を行うものです。個人市民税関係では、肉用牛の売却による事業所得に係る課税の特例の適用期限を3年間延長して令和9年度分までとし、優良住宅地の造成等のために土地等を譲渡した場合の長期譲渡所得に係る課税の特例の適用期限を3年間延長して令和8年度分までとします。また、均等割の賦課徴収と併せて森林環境税（国税）の賦課徴収を行うことに伴い、賦課徴収の方法等を定め、令和6年（2024年）1月1日から施行します。\n\n軽自動車税関係では、種別割のグリーン化特例（軽課）制度の適用期限を延長して令和5年度以後の新規取得車両に適用するほか、自動車製作者等の不正認定による軽自動車税の軽減税額分の納付不足額を徴収する際に加算する割合を10％から35％に引き上げ、令和6年1月1日から施行します。\n\n本議案は全員一致により可決されました。\n\n出典：[越谷市議会「令和5年6月定例会 市長提出議案」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian506.html)、[「令和5年6月定例会 会議の結果」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/giketsu/gikaikekka506.html)、[「議会だより221号2ページから3ページ」](https://www.city.koshigaya.saitama.jp/gikai/dayori/2023/221-2-3.html)（2026年12月20日確認）"
+    },
+    {
+      "id": "koshigaya-2023-06-bill-45-normal",
+      "bill_id": "koshigaya-2023-06-bill-45",
+      "difficulty_level": "normal",
+      "title": "都市計画税の課税標準特例の見直しに伴う条文整備案",
+      "summary": "地方税法の一部改正に伴い、都市計画税の課税標準特例措置の見直しに係る条文整備を行う案です。",
+      "content": "地方税法の一部改正に伴い、都市計画税の課税標準特例措置の見直しに係る条文整備を行うものです。地域公共交通の活性化及び再生に関する法律等の一部を改正する法律附則第1条第2号に掲げる規定の施行の日又は公布の日のいずれか遅い日から施行されます。\n\n本議案は全員一致により可決されました。\n\n出典：[越谷市議会「令和5年6月定例会 市長提出議案」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian506.html)、[「令和5年6月定例会 会議の結果」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/giketsu/gikaikekka506.html)、[「議会だより221号2ページから3ページ」](https://www.city.koshigaya.saitama.jp/gikai/dayori/2023/221-2-3.html)（2026年12月20日確認）"
+    },
+    {
+      "id": "koshigaya-2023-06-bill-46-normal",
+      "bill_id": "koshigaya-2023-06-bill-46",
+      "difficulty_level": "normal",
+      "title": "急速充電設備の対象拡大と喫煙所標識の統一案",
+      "summary": "急速充電設備の充電対象に船舶・航空機等を加えて全出力の上限を撤廃し、喫煙所の標識等を法令の標識等に統一する案です。",
+      "content": "対象火気設備等の位置、構造及び管理並びに対象火気器具等の取扱いに関する条例の制定に関する基準を定める省令の一部改正等に伴い、所要の改正を行うものです。急速充電設備については、充電対象として自動車又は原動機付自転車に加えて船舶、航空機その他これらに類するものを追加し、全出力の上限（現行200kW以下）を撤廃するもので、令和5年（2023年）10月1日から施行されます。また、喫煙所の標識等については法令等の標識等に統一を図るもので、公布の日から施行されます。\n\n本議案は全員一致により可決されました。\n\n出典：[越谷市議会「令和5年6月定例会 市長提出議案」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian506.html)、[「令和5年6月定例会 会議の結果」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/giketsu/gikaikekka506.html)、[「議会だより221号2ページから3ページ」](https://www.city.koshigaya.saitama.jp/gikai/dayori/2023/221-2-3.html)（2026年12月20日確認）"
+    },
+    {
+      "id": "koshigaya-2023-06-bill-47-normal",
+      "bill_id": "koshigaya-2023-06-bill-47",
+      "difficulty_level": "normal",
+      "title": "市役所新庁舎建設工事の契約金額を約3,671万円増額する案",
+      "summary": "鋼材類の著しい価格高騰に伴い、市役所新庁舎建設工事（建築）の契約金額を56億2,948万円から56億6,618万7千円に変更する案です。",
+      "content": "令和4年4月臨時会において議決を経た越谷市役所新庁舎建設工事（建築）請負契約の締結について、鋼材類の著しい価格高騰に伴い、契約金額を変更するものです。変更前は56億2,948万円、変更後は56億6,618万7,000円で、3,670万7,000円の増額です。\n\n本議案は全員一致により可決されました。\n\n出典：[越谷市議会「令和5年6月定例会 市長提出議案」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian506.html)、[「令和5年6月定例会 会議の結果」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/giketsu/gikaikekka506.html)、[「議会だより221号2ページから3ページ」](https://www.city.koshigaya.saitama.jp/gikai/dayori/2023/221-2-3.html)（2026年12月20日確認）"
+    },
+    {
+      "id": "koshigaya-2023-06-bill-48-normal",
+      "bill_id": "koshigaya-2023-06-bill-48",
+      "difficulty_level": "normal",
+      "title": "赤山町五丁目・エシール越谷自治会集会所の無償譲渡を追認する案",
+      "summary": "開発者から寄附を受け集会所として利用されてきた建物について、無償譲渡の追認の議決を求める案です。",
+      "content": "赤山町五丁目自治会・エシール越谷自治会集会所は、昭和61年3月に開発者から寄附を受け、集会所として利用されてきましたが、平成22年2月に管理組合から譲与の申し出があったことから無償で譲渡したため、議決事項であることから追認の議決を求めるものです。\n\n本議案は全員一致により可決されました。\n\n出典：[越谷市議会「令和5年6月定例会 市長提出議案」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian506.html)、[「令和5年6月定例会 会議の結果」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/giketsu/gikaikekka506.html)、[「議会だより221号2ページから3ページ」](https://www.city.koshigaya.saitama.jp/gikai/dayori/2023/221-2-3.html)（2026年12月20日確認）"
+    },
+    {
+      "id": "koshigaya-2023-06-bill-49-normal",
+      "bill_id": "koshigaya-2023-06-bill-49",
+      "difficulty_level": "normal",
+      "title": "障害福祉サービス等の基準条例で「主務大臣」に改める案",
+      "summary": "障がい児に関する事項の一部が厚生労働省とこども家庭庁の共管とされたことに伴い、条例中の「厚生労働大臣」を「主務大臣」に改める案です。公布の日から施行されます。",
+      "content": "障害者の日常生活及び社会生活を総合的に支援するための法律に基づく指定障害福祉サービスの事業等の人員、設備及び運営に関する基準等（厚生労働省令）の一部改正に伴い、省令を参酌等し、関係条例について同様の改正を行うものです。厚生労働省が所管していた障がい児に関する事項の一部について厚生労働省及びこども家庭庁の共管とされたことに伴い、条例中「厚生労働大臣」を「主務大臣」に改めるほか、条文整備を行います。公布の日から施行されます。\n\n本議案は全員一致により可決されました。\n\n出典：[越谷市議会「令和5年6月定例会 市長提出議案」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian506.html)、[「令和5年6月定例会 会議の結果」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/giketsu/gikaikekka506.html)、[「議会だより221号2ページから3ページ」](https://www.city.koshigaya.saitama.jp/gikai/dayori/2023/221-2-3.html)（2026年12月20日確認）"
+    },
+    {
+      "id": "koshigaya-2023-06-bill-50-normal",
+      "bill_id": "koshigaya-2023-06-bill-50",
+      "difficulty_level": "normal",
+      "title": "都市公園に指定管理者制度を導入する案",
+      "summary": "都市公園の管理を指定管理者に行わせることができる旨を定め、指定管理者が行う維持管理・許可業務を規定する案です。令和6年4月1日から施行されます。",
+      "content": "都市公園の管理を指定管理者に行わせることができる旨を定めるとともに、指定管理者が行う業務（維持管理・許可業務）を規定するものです。令和6年（2024年）4月1日から施行されます。\n\n本議案は全員一致により可決されました。\n\n出典：[越谷市議会「令和5年6月定例会 市長提出議案」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian506.html)、[「令和5年6月定例会 会議の結果」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/giketsu/gikaikekka506.html)、[「議会だより221号2ページから3ページ」](https://www.city.koshigaya.saitama.jp/gikai/dayori/2023/221-2-3.html)（2026年12月20日確認）"
+    },
+    {
+      "id": "koshigaya-2023-06-bill-51-normal",
+      "bill_id": "koshigaya-2023-06-bill-51",
+      "difficulty_level": "normal",
+      "title": "千代田橋の橋梁耐震整備工事（2億8,820万円）の契約案",
+      "summary": "橋梁耐震整備工事（千代田橋）を契約金額2億8,820万円、履行期限令和6年7月16日で池中建設株式会社と契約する案です。",
+      "content": "橋梁耐震整備工事（千代田橋）の請負契約を締結するものです。契約の方法は総合評価一般競争入札による契約、契約金額は2億8,820万円、履行期限は令和6年（2024年）7月16日、契約の相手方は池中建設株式会社で、工事の内容はフーチング部拡幅工一式です。\n\n本議案は全員一致により可決されました。\n\n出典：[越谷市議会「令和5年6月定例会 市長提出議案」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian506.html)、[「令和5年6月定例会 会議の結果」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/giketsu/gikaikekka506.html)、[「議会だより221号2ページから3ページ」](https://www.city.koshigaya.saitama.jp/gikai/dayori/2023/221-2-3.html)（2026年12月20日確認）"
+    },
+    {
+      "id": "koshigaya-2023-06-bill-52-normal",
+      "bill_id": "koshigaya-2023-06-bill-52",
+      "difficulty_level": "normal",
+      "title": "（仮称）西大袋第1号公園二期工事（2億8,600万円）の契約案",
+      "summary": "公園整備工事（（仮称）西大袋第1号公園）二期工事を契約金額2億8,600万円、履行期限令和6年3月15日で株式会社鈴木組と契約する案です。",
+      "content": "公園整備工事（（仮称）西大袋第1号公園）二期工事の請負契約を締結するものです。契約の方法は総合評価一般競争入札による契約、契約金額は2億8,600万円、履行期限は令和6年（2024年）3月15日、契約の相手方は株式会社鈴木組で、工事概要は園路広場整備工、サービス施設整備工、建築施設組立設置工、駐車場整備工、雨水排水設備工、電気設備工です。\n\n本議案は全員一致により可決されました。\n\n出典：[越谷市議会「令和5年6月定例会 市長提出議案」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian506.html)、[「令和5年6月定例会 会議の結果」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/giketsu/gikaikekka506.html)、[「議会だより221号2ページから3ページ」](https://www.city.koshigaya.saitama.jp/gikai/dayori/2023/221-2-3.html)（2026年12月20日確認）"
+    },
+    {
+      "id": "koshigaya-2023-06-bill-53-normal",
+      "bill_id": "koshigaya-2023-06-bill-53",
+      "difficulty_level": "normal",
+      "title": "児童福祉施設等の基準条例で大臣名を改める案",
+      "summary": "こどもの福祉・保健等に関する事項の一部がこども家庭庁等に移管されたことに伴い、関係する5条例で「厚生労働大臣」を「内閣総理大臣」又は「こども家庭庁長官」に改める案です。",
+      "content": "児童福祉施設の設備及び運営に関する基準等（厚生労働省令等）の一部改正に伴い、省令等を参酌等し、乳幼児・障がい児を対象とした施設・サービス関係の基準に係る5条例について同様の改正を行うものです。厚生労働省が所管していたこどもの福祉・保健等に関する事項の一部がこども家庭庁等に移管されたことに伴い、条例中「厚生労働大臣」を「内閣総理大臣」又は「こども家庭庁長官」に改めるほか、条文整備を行います。公布の日から施行されます。\n\n本議案は全員一致により可決されました。\n\n出典：[越谷市議会「令和5年6月定例会 市長提出議案」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian506.html)、[「令和5年6月定例会 会議の結果」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/giketsu/gikaikekka506.html)、[「議会だより221号2ページから3ページ」](https://www.city.koshigaya.saitama.jp/gikai/dayori/2023/221-2-3.html)（2026年12月20日確認）"
+    },
+    {
+      "id": "koshigaya-2023-06-bill-54-normal",
+      "bill_id": "koshigaya-2023-06-bill-54",
+      "difficulty_level": "normal",
+      "title": "大袋小学校外構等改修工事（2億3,298万円）の契約案",
+      "summary": "越谷市立大袋小学校外構等改修工事を契約金額2億3,298万円、履行期限令和6年3月15日で高元建設株式会社と契約する案です。",
+      "content": "越谷市立大袋小学校外構等改修工事の請負契約を締結するものです。契約の方法は総合評価一般競争入札による契約、契約金額は2億3,298万円、履行期限は令和6年（2024年）3月15日、契約の相手方は高元建設株式会社です。工事概要にはプール及び付属棟解体工事、既存外構等解体工事、既存樹木伐採伐根工事、囲障等外構工事、舗装・造成工事、防球ネット設置工事、防火水槽設置工事、ゴミ置場設置工事、外構等改修附帯工事が含まれます。\n\n本議案は賛成多数により可決されました。\n\n出典：[越谷市議会「令和5年6月定例会 市長提出議案」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian506.html)、[「令和5年6月定例会 会議の結果」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/giketsu/gikaikekka506.html)、[「議会だより221号2ページから3ページ」](https://www.city.koshigaya.saitama.jp/gikai/dayori/2023/221-2-3.html)（2026年12月20日確認）"
+    },
+    {
+      "id": "koshigaya-2023-06-bill-55-normal",
+      "bill_id": "koshigaya-2023-06-bill-55",
+      "difficulty_level": "normal",
+      "title": "学校給食配送車2台（1,868万9千円）を取得する案",
+      "summary": "学校給食配送車2台を取得価格1,868万9千円で有限会社オガワから取得する案です。",
+      "content": "学校給食配送車2台を取得するものです。取得価格は1,868万9,000円、契約の相手方は有限会社オガワです。\n\n本議案は全員一致により可決されました。\n\n出典：[越谷市議会「令和5年6月定例会 市長提出議案」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian506.html)、[「令和5年6月定例会 会議の結果」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/giketsu/gikaikekka506.html)、[「議会だより221号2ページから3ページ」](https://www.city.koshigaya.saitama.jp/gikai/dayori/2023/221-2-3.html)（2026年12月20日確認）"
+    },
+    {
+      "id": "koshigaya-2023-06-bill-56-normal",
+      "bill_id": "koshigaya-2023-06-bill-56",
+      "difficulty_level": "normal",
+      "title": "一般会計に7億6,200万円を追加する補正予算案",
+      "summary": "令和5年度一般会計補正予算（第2号）で、補正予算額は7億6,200万円です。物価高騰対策や子育て支援などの経費が追加されます。",
+      "content": "令和5年度越谷市一般会計補正予算（第2号）で、補正予算額は7億6,200万円です。議会だよりでは、歳入では新型コロナウイルス感染症対応地方創生臨時交付金などの国庫支出金や財政調整基金繰入金を追加し、歳出では備蓄資機材の購入費、障がい者施設や高齢者施設等への光熱費等高騰対策支援金、私立保育所等への給食費や光熱費の臨時支援金、子育てファミリー応援給付金、新型コロナウイルスワクチン接種に係る個別接種促進支援金、省エネ家電買換促進補助金、農業用燃油・肥料高騰対策支援金、物価高騰対策中小企業設備導入等支援補助金、特別支援学級への大型提示装置や小中学校への空気清浄機の設置に係る経費などを追加すると説明されています。\n\n本議案は全員一致により可決されました。\n\n出典：[越谷市議会「令和5年6月定例会 市長提出議案」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian506.html)、[「令和5年6月定例会 会議の結果」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/giketsu/gikaikekka506.html)、[「議会だより221号2ページから3ページ」](https://www.city.koshigaya.saitama.jp/gikai/dayori/2023/221-2-3.html)（2026年12月20日確認）"
+    },
+    {
+      "id": "koshigaya-2023-06-bill-57-normal",
+      "bill_id": "koshigaya-2023-06-bill-57",
+      "difficulty_level": "normal",
+      "title": "台風2号の床上浸水被災者への見舞金を4万円に増額する案",
+      "summary": "台風2号による床上浸水の被災者に対する見舞金を、1世帯につき3万円から4万円に増額する案です。公布の日から施行されます。",
+      "content": "台風2号による床上浸水の被災者に対し支給する見舞金の額を増額するため、住家の床上浸水の場合における見舞金の支給額を現行の1世帯につき3万円から4万円に改めるものです。公布の日から施行されます。\n\n本議案は全員一致により可決されました。\n\n出典：[越谷市議会「令和5年6月定例会 市長提出議案」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian506.html)、[「令和5年6月定例会 会議の結果」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/giketsu/gikaikekka506.html)、[「議会だより221号2ページから3ページ」](https://www.city.koshigaya.saitama.jp/gikai/dayori/2023/221-2-3.html)（2026年12月20日確認）"
+    },
+    {
+      "id": "koshigaya-2023-06-bill-58-normal",
+      "bill_id": "koshigaya-2023-06-bill-58",
+      "difficulty_level": "normal",
+      "title": "一般会計に2,400万円を追加する補正予算案",
+      "summary": "令和5年度一般会計補正予算（第3号）で、補正予算額は2,400万円です。災害見舞金の増額に伴う追加議案として提出されました。",
+      "content": "令和5年度越谷市一般会計補正予算（第3号）で、補正予算額は2,400万円です。台風2号による床上浸水の被災者への災害見舞金の増額（第57号議案）とあわせて、追加議案として提出されました。公式の議案概要には内訳は掲載されていません。\n\n本議案は全員一致により可決されました。\n\n出典：[越谷市議会「令和5年6月定例会 市長提出議案」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian506.html)、[「令和5年6月定例会 会議の結果」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/giketsu/gikaikekka506.html)、[「議会だより221号2ページから3ページ」](https://www.city.koshigaya.saitama.jp/gikai/dayori/2023/221-2-3.html)（2026年12月20日確認）"
+    },
+    {
+      "id": "koshigaya-2023-06-bill-59-normal",
+      "bill_id": "koshigaya-2023-06-bill-59",
+      "difficulty_level": "normal",
+      "title": "議員のうちから監査委員に畑谷茂氏を選任する同意案",
+      "summary": "監査委員に欠員が生じているため、新たに議員のうちから畑谷茂氏を監査委員に選任することへの同意を求める議案です。",
+      "content": "越谷市監査委員に欠員が生じているので、新たに議員のうちから監査委員を選任する必要があるため提案されたもので、議会だよりでは畑谷茂氏が議員選出の監査委員として紹介されています。\n\n本議案は賛成多数により同意されました（賛成16人、反対14人）。\n\n出典：[越谷市議会「令和5年6月定例会 市長提出議案」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian506.html)、[「令和5年6月定例会 会議の結果」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/giketsu/gikaikekka506.html)、[「議会だより221号2ページから3ページ」](https://www.city.koshigaya.saitama.jp/gikai/dayori/2023/221-2-3.html)（2026年12月20日確認）"
+    },
+    {
+      "id": "koshigaya-2023-06-bill-60-normal",
+      "bill_id": "koshigaya-2023-06-bill-60",
+      "difficulty_level": "normal",
+      "title": "議員のうちから監査委員に清田巳喜男氏を選任する同意案",
+      "summary": "監査委員に欠員が生じているため、新たに議員のうちから清田巳喜男氏を監査委員に選任することへの同意を求める議案です。",
+      "content": "越谷市監査委員に欠員が生じているので、新たに議員のうちから監査委員を選任する必要があるため提案されたもので、議会だよりでは清田巳喜男氏が議員選出の監査委員として紹介されています。\n\n本議案は賛成多数により同意されました（賛成16人、反対14人）。\n\n出典：[越谷市議会「令和5年6月定例会 市長提出議案」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian506.html)、[「令和5年6月定例会 会議の結果」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/giketsu/gikaikekka506.html)、[「議会だより221号2ページから3ページ」](https://www.city.koshigaya.saitama.jp/gikai/dayori/2023/221-2-3.html)（2026年12月20日確認）"
+    }
+  ]
+}

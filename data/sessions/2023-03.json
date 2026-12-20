@@ -1,0 +1,657 @@
+{
+  "session": {
+    "id": "koshigaya-2023-03",
+    "slug": "koshigaya-2023-03",
+    "name": "令和5年3月定例会",
+    "start_date": "2023-02-24",
+    "end_date": "2023-03-16",
+    "schedule": [
+      {
+        "start": "2023-02-24",
+        "label": "開会・施政方針および教育行政方針の説明、市長提出議案の説明"
+      },
+      {
+        "start": "2023-03-06",
+        "label": "市長提出議案の質疑・予算決算常任委員会（全体会）"
+      },
+      {
+        "start": "2023-03-16",
+        "label": "予算決算常任委員会（全体会）・市長提出議案の討論・採決、閉会"
+      }
+    ],
+    "council_url": "https://www.city.koshigaya.saitama.jp/gikai/dayori/2023/219-2-3.html"
+  },
+  "bills": [
+    {
+      "id": "koshigaya-2023-03-bill-2",
+      "council_session_id": "koshigaya-2023-03",
+      "bill_number": "第2号議案",
+      "name": "越谷市教育委員会委員の任命につき同意を求めることについて",
+      "status": "consented",
+      "publish_status": "published",
+      "pdf_url": "https://www.city.koshigaya.saitama.jp/gikai/dayori/2023/219-2-3.html"
+    },
+    {
+      "id": "koshigaya-2023-03-bill-3",
+      "council_session_id": "koshigaya-2023-03",
+      "bill_number": "第3号議案",
+      "name": "越谷市固定資産評価審査委員会委員の選任につき同意を求めることについて",
+      "status": "consented",
+      "publish_status": "published",
+      "pdf_url": "https://www.city.koshigaya.saitama.jp/gikai/dayori/2023/219-2-3.html"
+    },
+    {
+      "id": "koshigaya-2023-03-bill-4",
+      "council_session_id": "koshigaya-2023-03",
+      "bill_number": "第4号議案",
+      "name": "越谷市特別職の職員で非常勤のものの報酬及び費用弁償に関する条例の一部を改正する条例制定について",
+      "status": "approved",
+      "publish_status": "published",
+      "pdf_url": "https://www.city.koshigaya.saitama.jp/gikai/dayori/2023/219-2-3.html"
+    },
+    {
+      "id": "koshigaya-2023-03-bill-5",
+      "council_session_id": "koshigaya-2023-03",
+      "bill_number": "第5号議案",
+      "name": "越谷市職員の給与に関する条例の一部を改正する条例制定について",
+      "status": "approved",
+      "publish_status": "published",
+      "pdf_url": "https://www.city.koshigaya.saitama.jp/gikai/dayori/2023/219-2-3.html"
+    },
+    {
+      "id": "koshigaya-2023-03-bill-6",
+      "council_session_id": "koshigaya-2023-03",
+      "bill_number": "第6号議案",
+      "name": "越谷市特別会計条例の一部を改正する条例制定について",
+      "status": "approved",
+      "publish_status": "published",
+      "pdf_url": "https://www.city.koshigaya.saitama.jp/gikai/dayori/2023/219-2-3.html"
+    },
+    {
+      "id": "koshigaya-2023-03-bill-7",
+      "council_session_id": "koshigaya-2023-03",
+      "bill_number": "第7号議案",
+      "name": "越谷市役所外構整備工事請負契約の締結について",
+      "status": "approved",
+      "publish_status": "published",
+      "pdf_url": "https://www.city.koshigaya.saitama.jp/gikai/dayori/2023/219-2-3.html"
+    },
+    {
+      "id": "koshigaya-2023-03-bill-8",
+      "council_session_id": "koshigaya-2023-03",
+      "bill_number": "第8号議案",
+      "name": "財産の無償譲渡について（越谷スカイマンション集会室）",
+      "status": "approved",
+      "publish_status": "published",
+      "pdf_url": "https://www.city.koshigaya.saitama.jp/gikai/dayori/2023/219-2-3.html"
+    },
+    {
+      "id": "koshigaya-2023-03-bill-9",
+      "council_session_id": "koshigaya-2023-03",
+      "bill_number": "第9号議案",
+      "name": "東埼玉消防指令業務共同運用協議会の設置について",
+      "status": "approved",
+      "publish_status": "published",
+      "pdf_url": "https://www.city.koshigaya.saitama.jp/gikai/dayori/2023/219-2-3.html"
+    },
+    {
+      "id": "koshigaya-2023-03-bill-10",
+      "council_session_id": "koshigaya-2023-03",
+      "bill_number": "第10号議案",
+      "name": "包括外部監査契約の締結について",
+      "status": "approved",
+      "publish_status": "published",
+      "pdf_url": "https://www.city.koshigaya.saitama.jp/gikai/dayori/2023/219-2-3.html"
+    },
+    {
+      "id": "koshigaya-2023-03-bill-11",
+      "council_session_id": "koshigaya-2023-03",
+      "bill_number": "第11号議案",
+      "name": "越谷市特定不妊治療実施医療機関指定審査会条例を廃止する条例制定について",
+      "status": "approved",
+      "publish_status": "published",
+      "pdf_url": "https://www.city.koshigaya.saitama.jp/gikai/dayori/2023/219-2-3.html"
+    },
+    {
+      "id": "koshigaya-2023-03-bill-12",
+      "council_session_id": "koshigaya-2023-03",
+      "bill_number": "第12号議案",
+      "name": "越谷市社会福祉審議会条例の一部を改正する条例制定について",
+      "status": "approved",
+      "publish_status": "published",
+      "pdf_url": "https://www.city.koshigaya.saitama.jp/gikai/dayori/2023/219-2-3.html"
+    },
+    {
+      "id": "koshigaya-2023-03-bill-13",
+      "council_session_id": "koshigaya-2023-03",
+      "bill_number": "第13号議案",
+      "name": "越谷市旅館業法施行条例の一部を改正する条例制定について",
+      "status": "approved",
+      "publish_status": "published",
+      "pdf_url": "https://www.city.koshigaya.saitama.jp/gikai/dayori/2023/219-2-3.html"
+    },
+    {
+      "id": "koshigaya-2023-03-bill-14",
+      "council_session_id": "koshigaya-2023-03",
+      "bill_number": "第14号議案",
+      "name": "越谷市国民健康保険条例の一部を改正する条例制定について",
+      "status": "approved",
+      "publish_status": "published",
+      "pdf_url": "https://www.city.koshigaya.saitama.jp/gikai/dayori/2023/219-2-3.html"
+    },
+    {
+      "id": "koshigaya-2023-03-bill-15",
+      "council_session_id": "koshigaya-2023-03",
+      "bill_number": "第15号議案",
+      "name": "越谷都市計画事業七左第一土地区画整理事業施行規程を廃止する条例制定について",
+      "status": "approved",
+      "publish_status": "published",
+      "pdf_url": "https://www.city.koshigaya.saitama.jp/gikai/dayori/2023/219-2-3.html"
+    },
+    {
+      "id": "koshigaya-2023-03-bill-16",
+      "council_session_id": "koshigaya-2023-03",
+      "bill_number": "第16号議案",
+      "name": "越谷市空き家等の適正管理に関する条例の一部を改正する条例制定について",
+      "status": "approved",
+      "publish_status": "published",
+      "pdf_url": "https://www.city.koshigaya.saitama.jp/gikai/dayori/2023/219-2-3.html"
+    },
+    {
+      "id": "koshigaya-2023-03-bill-17",
+      "council_session_id": "koshigaya-2023-03",
+      "bill_number": "第17号議案",
+      "name": "越谷市立体育館条例及び越谷市立屋外体育施設条例の一部を改正する条例制定について",
+      "status": "approved",
+      "publish_status": "published",
+      "pdf_url": "https://www.city.koshigaya.saitama.jp/gikai/dayori/2023/219-2-3.html"
+    },
+    {
+      "id": "koshigaya-2023-03-bill-18",
+      "council_session_id": "koshigaya-2023-03",
+      "bill_number": "第18号議案",
+      "name": "越谷市子ども・子育て支援法施行条例及び越谷市立保育所設置及び管理条例の一部を改正する条例制定について",
+      "status": "approved",
+      "publish_status": "published",
+      "pdf_url": "https://www.city.koshigaya.saitama.jp/gikai/dayori/2023/219-2-3.html"
+    },
+    {
+      "id": "koshigaya-2023-03-bill-19",
+      "council_session_id": "koshigaya-2023-03",
+      "bill_number": "第19号議案",
+      "name": "越谷市児童福祉施設の設備及び運営に関する基準を定める条例等の一部を改正する条例制定について",
+      "status": "approved",
+      "publish_status": "published",
+      "pdf_url": "https://www.city.koshigaya.saitama.jp/gikai/dayori/2023/219-2-3.html"
+    },
+    {
+      "id": "koshigaya-2023-03-bill-20",
+      "council_session_id": "koshigaya-2023-03",
+      "bill_number": "第20号議案",
+      "name": "越谷市手数料条例の一部を改正する条例制定について",
+      "status": "approved",
+      "publish_status": "published",
+      "pdf_url": "https://www.city.koshigaya.saitama.jp/gikai/dayori/2023/219-2-3.html"
+    },
+    {
+      "id": "koshigaya-2023-03-bill-21",
+      "council_session_id": "koshigaya-2023-03",
+      "bill_number": "第21号議案",
+      "name": "令和4年度越谷市一般会計補正予算（第10号）について",
+      "status": "approved",
+      "publish_status": "published",
+      "pdf_url": "https://www.city.koshigaya.saitama.jp/gikai/dayori/2023/219-2-3.html"
+    },
+    {
+      "id": "koshigaya-2023-03-bill-22",
+      "council_session_id": "koshigaya-2023-03",
+      "bill_number": "第22号議案",
+      "name": "令和4年度越谷市国民健康保険特別会計補正予算（第3号）について",
+      "status": "approved",
+      "publish_status": "published",
+      "pdf_url": "https://www.city.koshigaya.saitama.jp/gikai/dayori/2023/219-2-3.html"
+    },
+    {
+      "id": "koshigaya-2023-03-bill-23",
+      "council_session_id": "koshigaya-2023-03",
+      "bill_number": "第23号議案",
+      "name": "令和4年度越谷市介護保険特別会計補正予算（第3号）について",
+      "status": "approved",
+      "publish_status": "published",
+      "pdf_url": "https://www.city.koshigaya.saitama.jp/gikai/dayori/2023/219-2-3.html"
+    },
+    {
+      "id": "koshigaya-2023-03-bill-24",
+      "council_session_id": "koshigaya-2023-03",
+      "bill_number": "第24号議案",
+      "name": "令和4年度越谷都市計画事業七左第一土地区画整理事業費特別会計補正予算（第2号）について",
+      "status": "approved",
+      "publish_status": "published",
+      "pdf_url": "https://www.city.koshigaya.saitama.jp/gikai/dayori/2023/219-2-3.html"
+    },
+    {
+      "id": "koshigaya-2023-03-bill-25",
+      "council_session_id": "koshigaya-2023-03",
+      "bill_number": "第25号議案",
+      "name": "令和4年度越谷都市計画事業西大袋土地区画整理事業費特別会計補正予算（第3号）について",
+      "status": "approved",
+      "publish_status": "published",
+      "pdf_url": "https://www.city.koshigaya.saitama.jp/gikai/dayori/2023/219-2-3.html"
+    },
+    {
+      "id": "koshigaya-2023-03-bill-26",
+      "council_session_id": "koshigaya-2023-03",
+      "bill_number": "第26号議案",
+      "name": "令和4年度越谷市病院事業会計補正予算（第2号）について",
+      "status": "approved",
+      "publish_status": "published",
+      "pdf_url": "https://www.city.koshigaya.saitama.jp/gikai/dayori/2023/219-2-3.html"
+    },
+    {
+      "id": "koshigaya-2023-03-bill-27",
+      "council_session_id": "koshigaya-2023-03",
+      "bill_number": "第27号議案",
+      "name": "令和4年度越谷市公共下水道事業会計補正予算（第1号）について",
+      "status": "approved",
+      "publish_status": "published",
+      "pdf_url": "https://www.city.koshigaya.saitama.jp/gikai/dayori/2023/219-2-3.html"
+    },
+    {
+      "id": "koshigaya-2023-03-bill-28",
+      "council_session_id": "koshigaya-2023-03",
+      "bill_number": "第28号議案",
+      "name": "令和5年度越谷市一般会計予算について",
+      "status": "approved",
+      "publish_status": "published",
+      "pdf_url": "https://www.city.koshigaya.saitama.jp/gikai/dayori/2023/219-2-3.html"
+    },
+    {
+      "id": "koshigaya-2023-03-bill-29",
+      "council_session_id": "koshigaya-2023-03",
+      "bill_number": "第29号議案",
+      "name": "令和5年度越谷市国民健康保険特別会計予算について",
+      "status": "approved",
+      "publish_status": "published",
+      "pdf_url": "https://www.city.koshigaya.saitama.jp/gikai/dayori/2023/219-2-3.html"
+    },
+    {
+      "id": "koshigaya-2023-03-bill-30",
+      "council_session_id": "koshigaya-2023-03",
+      "bill_number": "第30号議案",
+      "name": "令和5年度越谷市後期高齢者医療特別会計予算について",
+      "status": "approved",
+      "publish_status": "published",
+      "pdf_url": "https://www.city.koshigaya.saitama.jp/gikai/dayori/2023/219-2-3.html"
+    },
+    {
+      "id": "koshigaya-2023-03-bill-31",
+      "council_session_id": "koshigaya-2023-03",
+      "bill_number": "第31号議案",
+      "name": "令和5年度越谷市介護保険特別会計予算について",
+      "status": "approved",
+      "publish_status": "published",
+      "pdf_url": "https://www.city.koshigaya.saitama.jp/gikai/dayori/2023/219-2-3.html"
+    },
+    {
+      "id": "koshigaya-2023-03-bill-32",
+      "council_session_id": "koshigaya-2023-03",
+      "bill_number": "第32号議案",
+      "name": "令和5年度越谷市母子父子寡婦福祉資金貸付金特別会計予算について",
+      "status": "approved",
+      "publish_status": "published",
+      "pdf_url": "https://www.city.koshigaya.saitama.jp/gikai/dayori/2023/219-2-3.html"
+    },
+    {
+      "id": "koshigaya-2023-03-bill-33",
+      "council_session_id": "koshigaya-2023-03",
+      "bill_number": "第33号議案",
+      "name": "令和5年度越谷都市計画事業東越谷土地区画整理事業費特別会計予算について",
+      "status": "approved",
+      "publish_status": "published",
+      "pdf_url": "https://www.city.koshigaya.saitama.jp/gikai/dayori/2023/219-2-3.html"
+    },
+    {
+      "id": "koshigaya-2023-03-bill-34",
+      "council_session_id": "koshigaya-2023-03",
+      "bill_number": "第34号議案",
+      "name": "令和5年度越谷都市計画事業西大袋土地区画整理事業費特別会計予算について",
+      "status": "approved",
+      "publish_status": "published",
+      "pdf_url": "https://www.city.koshigaya.saitama.jp/gikai/dayori/2023/219-2-3.html"
+    },
+    {
+      "id": "koshigaya-2023-03-bill-35",
+      "council_session_id": "koshigaya-2023-03",
+      "bill_number": "第35号議案",
+      "name": "令和5年度越谷市公共用地先行取得事業費特別会計予算について",
+      "status": "approved",
+      "publish_status": "published",
+      "pdf_url": "https://www.city.koshigaya.saitama.jp/gikai/dayori/2023/219-2-3.html"
+    },
+    {
+      "id": "koshigaya-2023-03-bill-36",
+      "council_session_id": "koshigaya-2023-03",
+      "bill_number": "第36号議案",
+      "name": "令和5年度越谷市病院事業会計予算について",
+      "status": "approved",
+      "publish_status": "published",
+      "pdf_url": "https://www.city.koshigaya.saitama.jp/gikai/dayori/2023/219-2-3.html"
+    },
+    {
+      "id": "koshigaya-2023-03-bill-37",
+      "council_session_id": "koshigaya-2023-03",
+      "bill_number": "第37号議案",
+      "name": "令和5年度越谷市公共下水道事業会計予算について",
+      "status": "approved",
+      "publish_status": "published",
+      "pdf_url": "https://www.city.koshigaya.saitama.jp/gikai/dayori/2023/219-2-3.html"
+    },
+    {
+      "id": "koshigaya-2023-03-bill-iin1",
+      "council_session_id": "koshigaya-2023-03",
+      "bill_number": "委第1号議案",
+      "name": "越谷市議会会議規則の一部を改正する規則制定について",
+      "status": "approved",
+      "publish_status": "published",
+      "pdf_url": "https://www.city.koshigaya.saitama.jp/gikai/dayori/2023/219-2-3.html"
+    }
+  ],
+  "bill_contents": [
+    {
+      "id": "koshigaya-2023-03-bill-2-normal",
+      "bill_id": "koshigaya-2023-03-bill-2",
+      "difficulty_level": "normal",
+      "title": "教育委員会委員の任命に同意を求める案",
+      "summary": "越谷市教育委員会委員の任命について、議会の同意を求める議案です。候補者名は議会だより審議結果には掲載されていません。",
+      "content": "越谷市教育委員会委員を任命することについて、議会の同意を求めるものです。公式の議会だより審議結果には議案名と付託委員会が掲載されていますが、改正内容や金額などの詳細は掲載されておらず、未確認です。\n\n本議案はすべての議員が賛成し（議長・欠席者を除く）、同意されました。\n\n出典：[越谷市議会「議会だより219号2ページから3ページ（令和5年3月定例会審議結果）」](https://www.city.koshigaya.saitama.jp/gikai/dayori/2023/219-2-3.html)（2026年12月20日確認）"
+    },
+    {
+      "id": "koshigaya-2023-03-bill-3-normal",
+      "bill_id": "koshigaya-2023-03-bill-3",
+      "difficulty_level": "normal",
+      "title": "固定資産評価審査委員会委員の選任に同意を求める案",
+      "summary": "越谷市固定資産評価審査委員会委員の選任について、議会の同意を求める議案です。候補者名は議会だより審議結果には掲載されていません。",
+      "content": "越谷市固定資産評価審査委員会委員を選任することについて、議会の同意を求めるものです。公式の議会だより審議結果には議案名と付託委員会が掲載されていますが、改正内容や金額などの詳細は掲載されておらず、未確認です。\n\n本議案はすべての議員が賛成し（議長・欠席者を除く）、同意されました。\n\n出典：[越谷市議会「議会だより219号2ページから3ページ（令和5年3月定例会審議結果）」](https://www.city.koshigaya.saitama.jp/gikai/dayori/2023/219-2-3.html)（2026年12月20日確認）"
+    },
+    {
+      "id": "koshigaya-2023-03-bill-4-normal",
+      "bill_id": "koshigaya-2023-03-bill-4",
+      "difficulty_level": "normal",
+      "title": "最高デジタル責任者の報酬を日額7万円と定める案",
+      "summary": "最高デジタル責任者の設置に伴い、その報酬を日額7万円と定める条例改正案です。令和5年4月1日から施行されます。",
+      "content": "本市のDXの推進等を担う最高デジタル責任者を設置することに伴い、新たに報酬を定めるものです。改正の内容は、最高デジタル責任者の報酬を日額7万円と定めるもので、令和5年（2023年）4月1日から施行されます。\n\n本議案はすべての議員が賛成し（議長・欠席者を除く）、可決されました。\n\n出典：[越谷市議会「議会だより219号2ページから3ページ（令和5年3月定例会審議結果）」](https://www.city.koshigaya.saitama.jp/gikai/dayori/2023/219-2-3.html)（2026年12月20日確認）"
+    },
+    {
+      "id": "koshigaya-2023-03-bill-5-normal",
+      "bill_id": "koshigaya-2023-03-bill-5",
+      "difficulty_level": "normal",
+      "title": "市職員の住居手当を見直す条例改正案",
+      "summary": "賃貸に係る住居手当の対象家賃の下限を1万6千円、上限を2万8千円に改め、自宅に係る住居手当は段階的に引き下げて廃止する案です。",
+      "content": "職員の住居手当について所要の改正を行うものです。賃貸に係る住居手当の支給対象となる家賃額の下限額を「1万2,000円」から「1万6,000円」に、支給額の上限額を「2万7,000円」から「2万8,000円」に改め、令和5年（2023年）4月1日から施行します。また、自宅に係る住居手当は令和6年度から令和8年度まで段階的に引き下げ、同年度末で廃止するもので、令和6年（2024年）4月1日から施行します。\n\n本議案は賛成多数で可決されました（賛成24人、反対5人）。\n\n出典：[越谷市議会「議会だより219号2ページから3ページ（令和5年3月定例会審議結果）」](https://www.city.koshigaya.saitama.jp/gikai/dayori/2023/219-2-3.html)（2026年12月20日確認）"
+    },
+    {
+      "id": "koshigaya-2023-03-bill-6-normal",
+      "bill_id": "koshigaya-2023-03-bill-6",
+      "difficulty_level": "normal",
+      "title": "特別会計条例を改正する案",
+      "summary": "越谷市特別会計条例の一部を改正する議案です。改正内容の詳細は議会だより審議結果には掲載されていません。",
+      "content": "越谷市特別会計条例の一部を改正するものです。公式の議会だより審議結果には議案名と付託委員会が掲載されていますが、改正内容や金額などの詳細は掲載されておらず、未確認です。\n\n本議案はすべての議員が賛成し（議長・欠席者を除く）、可決されました。\n\n出典：[越谷市議会「議会だより219号2ページから3ページ（令和5年3月定例会審議結果）」](https://www.city.koshigaya.saitama.jp/gikai/dayori/2023/219-2-3.html)（2026年12月20日確認）"
+    },
+    {
+      "id": "koshigaya-2023-03-bill-7-normal",
+      "bill_id": "koshigaya-2023-03-bill-7",
+      "difficulty_level": "normal",
+      "title": "市役所外構整備工事の請負契約を締結する案",
+      "summary": "越谷市役所外構整備工事の請負契約を締結する議案です。契約金額や相手方は議会だより審議結果には掲載されていません。",
+      "content": "越谷市役所外構整備工事の請負契約を締結するものです。公式の議会だより審議結果には議案名と付託委員会が掲載されていますが、改正内容や金額などの詳細は掲載されておらず、未確認です。\n\n本議案はすべての議員が賛成し（議長・欠席者を除く）、可決されました。\n\n出典：[越谷市議会「議会だより219号2ページから3ページ（令和5年3月定例会審議結果）」](https://www.city.koshigaya.saitama.jp/gikai/dayori/2023/219-2-3.html)（2026年12月20日確認）"
+    },
+    {
+      "id": "koshigaya-2023-03-bill-8-normal",
+      "bill_id": "koshigaya-2023-03-bill-8",
+      "difficulty_level": "normal",
+      "title": "越谷スカイマンション集会室を無償譲渡する案",
+      "summary": "財産の無償譲渡として、越谷スカイマンション集会室を譲渡する議案です。譲渡先などの詳細は議会だより審議結果には掲載されていません。",
+      "content": "越谷スカイマンション集会室について、財産の無償譲渡を行うものです。公式の議会だより審議結果には議案名と付託委員会が掲載されていますが、改正内容や金額などの詳細は掲載されておらず、未確認です。\n\n本議案はすべての議員が賛成し（議長・欠席者を除く）、可決されました。\n\n出典：[越谷市議会「議会だより219号2ページから3ページ（令和5年3月定例会審議結果）」](https://www.city.koshigaya.saitama.jp/gikai/dayori/2023/219-2-3.html)（2026年12月20日確認）"
+    },
+    {
+      "id": "koshigaya-2023-03-bill-9-normal",
+      "bill_id": "koshigaya-2023-03-bill-9",
+      "difficulty_level": "normal",
+      "title": "東埼玉消防指令業務共同運用協議会を設置する案",
+      "summary": "越谷市など5団体で東埼玉消防指令業務共同運用協議会を令和5年5月1日から設置し、令和8年度からの共同運用を目指す案です。",
+      "content": "越谷市、三郷市、吉川松伏消防組合、春日部市および草加八潮消防組合において東埼玉消防指令業務共同運用協議会を設置することについて協議するため、地方自治法の規定により提案されたものです。複雑多様化する消防需要に広域的に対応し、さらに質の高い消防指令業務を展開するとともに、消防行財政の合理化および効率化を図るため規約を定め、令和5年（2023年）5月1日から協議会を設置し、令和8年度から消防指令業務の共同運用を目指します。\n\n本議案はすべての議員が賛成し（議長・欠席者を除く）、可決されました。\n\n出典：[越谷市議会「議会だより219号2ページから3ページ（令和5年3月定例会審議結果）」](https://www.city.koshigaya.saitama.jp/gikai/dayori/2023/219-2-3.html)（2026年12月20日確認）"
+    },
+    {
+      "id": "koshigaya-2023-03-bill-10-normal",
+      "bill_id": "koshigaya-2023-03-bill-10",
+      "difficulty_level": "normal",
+      "title": "包括外部監査契約を締結する案",
+      "summary": "包括外部監査契約を締結する議案です。契約の相手方や金額は議会だより審議結果には掲載されていません。",
+      "content": "包括外部監査契約を締結するものです。公式の議会だより審議結果には議案名と付託委員会が掲載されていますが、改正内容や金額などの詳細は掲載されておらず、未確認です。\n\n本議案はすべての議員が賛成し（議長・欠席者を除く）、可決されました。\n\n出典：[越谷市議会「議会だより219号2ページから3ページ（令和5年3月定例会審議結果）」](https://www.city.koshigaya.saitama.jp/gikai/dayori/2023/219-2-3.html)（2026年12月20日確認）"
+    },
+    {
+      "id": "koshigaya-2023-03-bill-11-normal",
+      "bill_id": "koshigaya-2023-03-bill-11",
+      "difficulty_level": "normal",
+      "title": "特定不妊治療実施医療機関指定審査会条例を廃止する案",
+      "summary": "越谷市特定不妊治療実施医療機関指定審査会条例を廃止する議案です。廃止の理由や施行日は議会だより審議結果には掲載されていません。",
+      "content": "越谷市特定不妊治療実施医療機関指定審査会条例を廃止するものです。公式の議会だより審議結果には議案名と付託委員会が掲載されていますが、改正内容や金額などの詳細は掲載されておらず、未確認です。\n\n本議案はすべての議員が賛成し（議長・欠席者を除く）、可決されました。\n\n出典：[越谷市議会「議会だより219号2ページから3ページ（令和5年3月定例会審議結果）」](https://www.city.koshigaya.saitama.jp/gikai/dayori/2023/219-2-3.html)（2026年12月20日確認）"
+    },
+    {
+      "id": "koshigaya-2023-03-bill-12-normal",
+      "bill_id": "koshigaya-2023-03-bill-12",
+      "difficulty_level": "normal",
+      "title": "社会福祉審議会条例を改正する案",
+      "summary": "越谷市社会福祉審議会条例の一部を改正する議案です。改正内容の詳細は議会だより審議結果には掲載されていません。",
+      "content": "越谷市社会福祉審議会条例の一部を改正するものです。公式の議会だより審議結果には議案名と付託委員会が掲載されていますが、改正内容や金額などの詳細は掲載されておらず、未確認です。\n\n本議案はすべての議員が賛成し（議長・欠席者を除く）、可決されました。\n\n出典：[越谷市議会「議会だより219号2ページから3ページ（令和5年3月定例会審議結果）」](https://www.city.koshigaya.saitama.jp/gikai/dayori/2023/219-2-3.html)（2026年12月20日確認）"
+    },
+    {
+      "id": "koshigaya-2023-03-bill-13-normal",
+      "bill_id": "koshigaya-2023-03-bill-13",
+      "difficulty_level": "normal",
+      "title": "旅館業法施行条例を改正する案",
+      "summary": "越谷市旅館業法施行条例の一部を改正する議案です。改正内容の詳細は議会だより審議結果には掲載されていません。",
+      "content": "越谷市旅館業法施行条例の一部を改正するものです。公式の議会だより審議結果には議案名と付託委員会が掲載されていますが、改正内容や金額などの詳細は掲載されておらず、未確認です。\n\n本議案はすべての議員が賛成し（議長・欠席者を除く）、可決されました。\n\n出典：[越谷市議会「議会だより219号2ページから3ページ（令和5年3月定例会審議結果）」](https://www.city.koshigaya.saitama.jp/gikai/dayori/2023/219-2-3.html)（2026年12月20日確認）"
+    },
+    {
+      "id": "koshigaya-2023-03-bill-14-normal",
+      "bill_id": "koshigaya-2023-03-bill-14",
+      "difficulty_level": "normal",
+      "title": "出産育児一時金を48万8千円に引き上げる案",
+      "summary": "国民健康保険の出産育児一時金の支給額を40万8千円から48万8千円に引き上げる条例改正案です。令和5年4月1日から施行されます。",
+      "content": "出産育児一時金の支給額を引き上げるため、現行の支給額「40万8,000円」を「48万8,000円」に改めるものです。令和5年（2023年）4月1日から施行されます。\n\n本議案はすべての議員が賛成し（議長・欠席者を除く）、可決されました。\n\n出典：[越谷市議会「議会だより219号2ページから3ページ（令和5年3月定例会審議結果）」](https://www.city.koshigaya.saitama.jp/gikai/dayori/2023/219-2-3.html)（2026年12月20日確認）"
+    },
+    {
+      "id": "koshigaya-2023-03-bill-15-normal",
+      "bill_id": "koshigaya-2023-03-bill-15",
+      "difficulty_level": "normal",
+      "title": "七左第一土地区画整理事業施行規程を廃止する案",
+      "summary": "越谷都市計画事業七左第一土地区画整理事業施行規程を廃止する議案です。廃止の理由や施行日は議会だより審議結果には掲載されていません。",
+      "content": "越谷都市計画事業七左第一土地区画整理事業施行規程を廃止するものです。公式の議会だより審議結果には議案名と付託委員会が掲載されていますが、改正内容や金額などの詳細は掲載されておらず、未確認です。\n\n本議案はすべての議員が賛成し（議長・欠席者を除く）、可決されました。\n\n出典：[越谷市議会「議会だより219号2ページから3ページ（令和5年3月定例会審議結果）」](https://www.city.koshigaya.saitama.jp/gikai/dayori/2023/219-2-3.html)（2026年12月20日確認）"
+    },
+    {
+      "id": "koshigaya-2023-03-bill-16-normal",
+      "bill_id": "koshigaya-2023-03-bill-16",
+      "difficulty_level": "normal",
+      "title": "空き家等の「軽微な措置」「緊急安全措置」を定める案",
+      "summary": "管理不全な空き家等への窓や門扉の閉鎖等を可能とする「軽微な措置」を新設し、緊急措置の対象を拡大して「緊急安全措置」とする案です。",
+      "content": "空き家等の適正管理を促進するため、空き家等の管理不全な状態が周辺の生活環境に悪影響を与えるときは、窓や門扉などの閉鎖等を可能とする「軽微な措置」の規定を新設するものです。また、所有者等が判明しない場合にのみ可能とされている危害を避けるための必要最小限の措置の対象範囲を拡大するとともに、その名称を「緊急安全措置」とするほか、条文整備を行います。令和5年（2023年）4月1日から施行されます。\n\n本議案はすべての議員が賛成し（議長・欠席者を除く）、可決されました。\n\n出典：[越谷市議会「議会だより219号2ページから3ページ（令和5年3月定例会審議結果）」](https://www.city.koshigaya.saitama.jp/gikai/dayori/2023/219-2-3.html)（2026年12月20日確認）"
+    },
+    {
+      "id": "koshigaya-2023-03-bill-17-normal",
+      "bill_id": "koshigaya-2023-03-bill-17",
+      "difficulty_level": "normal",
+      "title": "市立体育館等の増使用料の算定方法を見直す案",
+      "summary": "入場料金等を徴収する場合の増使用料を、販売予定数の最も多い価格区分の入場料金等を基に算定するよう見直す案です。",
+      "content": "越谷市立体育館等の増使用料の見直しに伴い、関係する2条例を改正するものです。入場料金等を徴収する場合における興行の主催者などに対する使用料について、増使用料の額を「最高の入場料金等に70ないし100を乗じて得た額」から「販売予定数の最も多い価格区分の入場料金等に70ないし100を乗じて得た額」に改めます。令和5年（2023年）4月1日から施行し、同年9月1日以後の使用に係る使用料について適用されます。\n\n本議案はすべての議員が賛成し（議長・欠席者を除く）、可決されました。\n\n出典：[越谷市議会「議会だより219号2ページから3ページ（令和5年3月定例会審議結果）」](https://www.city.koshigaya.saitama.jp/gikai/dayori/2023/219-2-3.html)（2026年12月20日確認）"
+    },
+    {
+      "id": "koshigaya-2023-03-bill-18-normal",
+      "bill_id": "koshigaya-2023-03-bill-18",
+      "difficulty_level": "normal",
+      "title": "子ども・子育て支援法施行条例等を改正する案",
+      "summary": "越谷市子ども・子育て支援法施行条例及び越谷市立保育所設置及び管理条例の一部を改正する議案です。詳細は議会だより審議結果には掲載されていません。",
+      "content": "越谷市子ども・子育て支援法施行条例及び越谷市立保育所設置及び管理条例の一部を改正するものです。公式の議会だより審議結果には議案名と付託委員会が掲載されていますが、改正内容や金額などの詳細は掲載されておらず、未確認です。\n\n本議案はすべての議員が賛成し（議長・欠席者を除く）、可決されました。\n\n出典：[越谷市議会「議会だより219号2ページから3ページ（令和5年3月定例会審議結果）」](https://www.city.koshigaya.saitama.jp/gikai/dayori/2023/219-2-3.html)（2026年12月20日確認）"
+    },
+    {
+      "id": "koshigaya-2023-03-bill-19-normal",
+      "bill_id": "koshigaya-2023-03-bill-19",
+      "difficulty_level": "normal",
+      "title": "児童福祉施設等の安全対策・人員配置基準を改正する案",
+      "summary": "関係する7条例で、児童の安全確保に関する計画策定等の義務や、保育所等の人員配置基準の緩和などを定める案です。",
+      "content": "児童福祉施設の設備及び運営に関する基準等の一部改正に伴い、関係する7条例について改正を行うものです。児童福祉施設等における安全対策等として、児童の安全確保に関する計画策定等の義務、自動車運行時における園児の所在確認等の義務および業務継続計画策定等の努力義務を定め、令和5年（2023年）4月1日から施行します。また、保育所等における人員配置基準等として、インクルーシブ保育のための人員配置基準等の緩和および看護師等の配置特例の緩和に係る改正を行い、同じく令和5年4月1日から施行します。さらに、民法の一部改正で親権者の懲戒権の規定が削除されたことに伴い関係規定を削除し、公布の日から施行します。\n\n本議案はすべての議員が賛成し（議長・欠席者を除く）、可決されました。\n\n出典：[越谷市議会「議会だより219号2ページから3ページ（令和5年3月定例会審議結果）」](https://www.city.koshigaya.saitama.jp/gikai/dayori/2023/219-2-3.html)（2026年12月20日確認）"
+    },
+    {
+      "id": "koshigaya-2023-03-bill-20-normal",
+      "bill_id": "koshigaya-2023-03-bill-20",
+      "difficulty_level": "normal",
+      "title": "手数料条例を改正する案",
+      "summary": "越谷市手数料条例の一部を改正する議案です。手数料の種類や金額の変更内容は議会だより審議結果には掲載されていません。",
+      "content": "越谷市手数料条例の一部を改正するものです。公式の議会だより審議結果には議案名と付託委員会が掲載されていますが、改正内容や金額などの詳細は掲載されておらず、未確認です。\n\n本議案はすべての議員が賛成し（議長・欠席者を除く）、可決されました。\n\n出典：[越谷市議会「議会だより219号2ページから3ページ（令和5年3月定例会審議結果）」](https://www.city.koshigaya.saitama.jp/gikai/dayori/2023/219-2-3.html)（2026年12月20日確認）"
+    },
+    {
+      "id": "koshigaya-2023-03-bill-21-normal",
+      "bill_id": "koshigaya-2023-03-bill-21",
+      "difficulty_level": "normal",
+      "title": "一般会計に3億6千万円を追加する補正予算案",
+      "summary": "令和4年度一般会計補正予算（第10号）で、補正予算額は一般会計で3億6千万円の追加、補正後の一般会計総額は1,283億4,300万円です。",
+      "content": "令和4年度越谷市一般会計補正予算（第10号）です。歳入では、補助金や事業費の確定等に伴う国県支出金および市債の整理のほか、再算定に伴う普通交付税の追加が主なものです。歳出では、補助金や事業費の確定等による整理のほか、国の補正予算の活用による事業費の追加や、財政調整基金および公共施設等整備基金への積立金の追加が主なものです。\n\n補正予算額は一般会計で3億6,000万円、特別会計全体で110万円の追加となり、補正後の予算総額は一般会計で1,283億4,300万円、特別会計で626億9,123万3,000円、事業会計を含めた全会計で2,149億6,063万3,000円となります。\n\n本議案はすべての議員が賛成し（議長・欠席者を除く）、可決されました。\n\n出典：[越谷市議会「議会だより219号2ページから3ページ（令和5年3月定例会審議結果）」](https://www.city.koshigaya.saitama.jp/gikai/dayori/2023/219-2-3.html)（2026年12月20日確認）"
+    },
+    {
+      "id": "koshigaya-2023-03-bill-22-normal",
+      "bill_id": "koshigaya-2023-03-bill-22",
+      "difficulty_level": "normal",
+      "title": "国民健康保険特別会計の補正予算案",
+      "summary": "令和4年度国民健康保険特別会計の補正予算案です。会計ごとの補正額は議会だより審議結果には掲載されていません。",
+      "content": "令和4年度越谷市国民健康保険特別会計の補正予算です。議会だよりでは、一般会計補正予算（第10号）とあわせて特別会計全体で110万円の追加となることが紹介されていますが、この会計単独の補正額は掲載されておらず、未確認です。\n\n本議案はすべての議員が賛成し（議長・欠席者を除く）、可決されました。\n\n出典：[越谷市議会「議会だより219号2ページから3ページ（令和5年3月定例会審議結果）」](https://www.city.koshigaya.saitama.jp/gikai/dayori/2023/219-2-3.html)（2026年12月20日確認）"
+    },
+    {
+      "id": "koshigaya-2023-03-bill-23-normal",
+      "bill_id": "koshigaya-2023-03-bill-23",
+      "difficulty_level": "normal",
+      "title": "介護保険特別会計の補正予算案",
+      "summary": "令和4年度介護保険特別会計の補正予算案です。会計ごとの補正額は議会だより審議結果には掲載されていません。",
+      "content": "令和4年度越谷市介護保険特別会計の補正予算です。議会だよりでは、一般会計補正予算（第10号）とあわせて特別会計全体で110万円の追加となることが紹介されていますが、この会計単独の補正額は掲載されておらず、未確認です。\n\n本議案はすべての議員が賛成し（議長・欠席者を除く）、可決されました。\n\n出典：[越谷市議会「議会だより219号2ページから3ページ（令和5年3月定例会審議結果）」](https://www.city.koshigaya.saitama.jp/gikai/dayori/2023/219-2-3.html)（2026年12月20日確認）"
+    },
+    {
+      "id": "koshigaya-2023-03-bill-24-normal",
+      "bill_id": "koshigaya-2023-03-bill-24",
+      "difficulty_level": "normal",
+      "title": "七左第一土地区画整理事業費特別会計の補正予算案",
+      "summary": "令和4年度七左第一土地区画整理事業費特別会計の補正予算案です。会計ごとの補正額は議会だより審議結果には掲載されていません。",
+      "content": "令和4年度越谷市七左第一土地区画整理事業費特別会計の補正予算です。議会だよりでは、一般会計補正予算（第10号）とあわせて特別会計全体で110万円の追加となることが紹介されていますが、この会計単独の補正額は掲載されておらず、未確認です。\n\n本議案はすべての議員が賛成し（議長・欠席者を除く）、可決されました。\n\n出典：[越谷市議会「議会だより219号2ページから3ページ（令和5年3月定例会審議結果）」](https://www.city.koshigaya.saitama.jp/gikai/dayori/2023/219-2-3.html)（2026年12月20日確認）"
+    },
+    {
+      "id": "koshigaya-2023-03-bill-25-normal",
+      "bill_id": "koshigaya-2023-03-bill-25",
+      "difficulty_level": "normal",
+      "title": "西大袋土地区画整理事業費特別会計の補正予算案",
+      "summary": "令和4年度西大袋土地区画整理事業費特別会計の補正予算案です。会計ごとの補正額は議会だより審議結果には掲載されていません。",
+      "content": "令和4年度越谷市西大袋土地区画整理事業費特別会計の補正予算です。議会だよりでは、一般会計補正予算（第10号）とあわせて特別会計全体で110万円の追加となることが紹介されていますが、この会計単独の補正額は掲載されておらず、未確認です。\n\n本議案はすべての議員が賛成し（議長・欠席者を除く）、可決されました。\n\n出典：[越谷市議会「議会だより219号2ページから3ページ（令和5年3月定例会審議結果）」](https://www.city.koshigaya.saitama.jp/gikai/dayori/2023/219-2-3.html)（2026年12月20日確認）"
+    },
+    {
+      "id": "koshigaya-2023-03-bill-26-normal",
+      "bill_id": "koshigaya-2023-03-bill-26",
+      "difficulty_level": "normal",
+      "title": "病院事業会計の補正予算案",
+      "summary": "令和4年度病院事業会計の補正予算案です。会計ごとの補正額は議会だより審議結果には掲載されていません。",
+      "content": "令和4年度越谷市病院事業会計の補正予算です。議会だよりでは、一般会計補正予算（第10号）とあわせて特別会計全体で110万円の追加となることが紹介されていますが、この会計単独の補正額は掲載されておらず、未確認です。\n\n本議案はすべての議員が賛成し（議長・欠席者を除く）、可決されました。\n\n出典：[越谷市議会「議会だより219号2ページから3ページ（令和5年3月定例会審議結果）」](https://www.city.koshigaya.saitama.jp/gikai/dayori/2023/219-2-3.html)（2026年12月20日確認）"
+    },
+    {
+      "id": "koshigaya-2023-03-bill-27-normal",
+      "bill_id": "koshigaya-2023-03-bill-27",
+      "difficulty_level": "normal",
+      "title": "公共下水道事業会計の補正予算案",
+      "summary": "令和4年度公共下水道事業会計の補正予算案です。会計ごとの補正額は議会だより審議結果には掲載されていません。",
+      "content": "令和4年度越谷市公共下水道事業会計の補正予算です。議会だよりでは、一般会計補正予算（第10号）とあわせて特別会計全体で110万円の追加となることが紹介されていますが、この会計単独の補正額は掲載されておらず、未確認です。\n\n本議案はすべての議員が賛成し（議長・欠席者を除く）、可決されました。\n\n出典：[越谷市議会「議会だより219号2ページから3ページ（令和5年3月定例会審議結果）」](https://www.city.koshigaya.saitama.jp/gikai/dayori/2023/219-2-3.html)（2026年12月20日確認）"
+    },
+    {
+      "id": "koshigaya-2023-03-bill-28-normal",
+      "bill_id": "koshigaya-2023-03-bill-28",
+      "difficulty_level": "normal",
+      "title": "令和5年度一般会計予算（1,118億円）案",
+      "summary": "令和5年度一般会計当初予算は1,118億円で、前年度比5.5％増です。全会計の予算総額は1,946億9,930万円です。",
+      "content": "令和5年度越谷市一般会計予算です。当初予算の概要では、一般会計は1,118億円（前年度比5.5％増）、特別会計は593億5,400万円、病院事業会計は133億5,140万円、公共下水道事業会計は101億9,390万円で、全会計の総額は1,946億9,930万円（前年度比3.3％増）です。\n\n第5次越谷市総合振興計画の着実な推進と、「いのちと暮らしを守る」「子どもが輝く社会に」「越谷の未来を創る」の政策の三本柱の実現に向けて編成されたと説明されています。\n\n本議案は賛成多数で可決されました（賛成23人、反対6人）。\n\n出典：[越谷市議会「議会だより219号2ページから3ページ（令和5年3月定例会審議結果）」](https://www.city.koshigaya.saitama.jp/gikai/dayori/2023/219-2-3.html)（2026年12月20日確認）"
+    },
+    {
+      "id": "koshigaya-2023-03-bill-29-normal",
+      "bill_id": "koshigaya-2023-03-bill-29",
+      "difficulty_level": "normal",
+      "title": "令和5年度国民健康保険特別会計予算案",
+      "summary": "令和5年度国民健康保険特別会計の当初予算案です。特別会計全体の予算額は593億5,400万円で、この会計単独の額は議会だよりには掲載されていません。",
+      "content": "令和5年度国民健康保険特別会計の当初予算です。議会だよりの当初予算概要では、特別会計全体で593億5,400万円（前年度比1.3％増）とされていますが、この会計単独の予算額は掲載されておらず、未確認です。\n\n本議案はすべての議員が賛成し（議長・欠席者を除く）、可決されました。\n\n出典：[越谷市議会「議会だより219号2ページから3ページ（令和5年3月定例会審議結果）」](https://www.city.koshigaya.saitama.jp/gikai/dayori/2023/219-2-3.html)（2026年12月20日確認）"
+    },
+    {
+      "id": "koshigaya-2023-03-bill-30-normal",
+      "bill_id": "koshigaya-2023-03-bill-30",
+      "difficulty_level": "normal",
+      "title": "令和5年度後期高齢者医療特別会計予算案",
+      "summary": "令和5年度後期高齢者医療特別会計の当初予算案です。特別会計全体の予算額は593億5,400万円で、この会計単独の額は議会だよりには掲載されていません。",
+      "content": "令和5年度後期高齢者医療特別会計の当初予算です。議会だよりの当初予算概要では、特別会計全体で593億5,400万円（前年度比1.3％増）とされていますが、この会計単独の予算額は掲載されておらず、未確認です。\n\n本議案はすべての議員が賛成し（議長・欠席者を除く）、可決されました。\n\n出典：[越谷市議会「議会だより219号2ページから3ページ（令和5年3月定例会審議結果）」](https://www.city.koshigaya.saitama.jp/gikai/dayori/2023/219-2-3.html)（2026年12月20日確認）"
+    },
+    {
+      "id": "koshigaya-2023-03-bill-31-normal",
+      "bill_id": "koshigaya-2023-03-bill-31",
+      "difficulty_level": "normal",
+      "title": "令和5年度介護保険特別会計予算案",
+      "summary": "令和5年度介護保険特別会計の当初予算案です。特別会計全体の予算額は593億5,400万円で、この会計単独の額は議会だよりには掲載されていません。",
+      "content": "令和5年度介護保険特別会計の当初予算です。議会だよりの当初予算概要では、特別会計全体で593億5,400万円（前年度比1.3％増）とされていますが、この会計単独の予算額は掲載されておらず、未確認です。\n\n本議案はすべての議員が賛成し（議長・欠席者を除く）、可決されました。\n\n出典：[越谷市議会「議会だより219号2ページから3ページ（令和5年3月定例会審議結果）」](https://www.city.koshigaya.saitama.jp/gikai/dayori/2023/219-2-3.html)（2026年12月20日確認）"
+    },
+    {
+      "id": "koshigaya-2023-03-bill-32-normal",
+      "bill_id": "koshigaya-2023-03-bill-32",
+      "difficulty_level": "normal",
+      "title": "令和5年度母子父子寡婦福祉資金貸付金特別会計予算案",
+      "summary": "令和5年度母子父子寡婦福祉資金貸付金特別会計の当初予算案です。特別会計全体の予算額は593億5,400万円で、この会計単独の額は議会だよりには掲載されていません。",
+      "content": "令和5年度母子父子寡婦福祉資金貸付金特別会計の当初予算です。議会だよりの当初予算概要では、特別会計全体で593億5,400万円（前年度比1.3％増）とされていますが、この会計単独の予算額は掲載されておらず、未確認です。\n\n本議案はすべての議員が賛成し（議長・欠席者を除く）、可決されました。\n\n出典：[越谷市議会「議会だより219号2ページから3ページ（令和5年3月定例会審議結果）」](https://www.city.koshigaya.saitama.jp/gikai/dayori/2023/219-2-3.html)（2026年12月20日確認）"
+    },
+    {
+      "id": "koshigaya-2023-03-bill-33-normal",
+      "bill_id": "koshigaya-2023-03-bill-33",
+      "difficulty_level": "normal",
+      "title": "令和5年度東越谷土地区画整理事業費特別会計予算案",
+      "summary": "令和5年度東越谷土地区画整理事業費特別会計の当初予算案です。特別会計全体の予算額は593億5,400万円で、この会計単独の額は議会だよりには掲載されていません。",
+      "content": "令和5年度東越谷土地区画整理事業費特別会計の当初予算です。議会だよりの当初予算概要では、特別会計全体で593億5,400万円（前年度比1.3％増）とされていますが、この会計単独の予算額は掲載されておらず、未確認です。\n\n本議案はすべての議員が賛成し（議長・欠席者を除く）、可決されました。\n\n出典：[越谷市議会「議会だより219号2ページから3ページ（令和5年3月定例会審議結果）」](https://www.city.koshigaya.saitama.jp/gikai/dayori/2023/219-2-3.html)（2026年12月20日確認）"
+    },
+    {
+      "id": "koshigaya-2023-03-bill-34-normal",
+      "bill_id": "koshigaya-2023-03-bill-34",
+      "difficulty_level": "normal",
+      "title": "令和5年度西大袋土地区画整理事業費特別会計予算案",
+      "summary": "令和5年度西大袋土地区画整理事業費特別会計の当初予算案です。特別会計全体の予算額は593億5,400万円で、この会計単独の額は議会だよりには掲載されていません。",
+      "content": "令和5年度西大袋土地区画整理事業費特別会計の当初予算です。議会だよりの当初予算概要では、特別会計全体で593億5,400万円（前年度比1.3％増）とされていますが、この会計単独の予算額は掲載されておらず、未確認です。\n\n本議案はすべての議員が賛成し（議長・欠席者を除く）、可決されました。\n\n出典：[越谷市議会「議会だより219号2ページから3ページ（令和5年3月定例会審議結果）」](https://www.city.koshigaya.saitama.jp/gikai/dayori/2023/219-2-3.html)（2026年12月20日確認）"
+    },
+    {
+      "id": "koshigaya-2023-03-bill-35-normal",
+      "bill_id": "koshigaya-2023-03-bill-35",
+      "difficulty_level": "normal",
+      "title": "令和5年度公共用地先行取得事業費特別会計予算案",
+      "summary": "令和5年度公共用地先行取得事業費特別会計の当初予算案です。特別会計全体の予算額は593億5,400万円で、この会計単独の額は議会だよりには掲載されていません。",
+      "content": "令和5年度公共用地先行取得事業費特別会計の当初予算です。議会だよりの当初予算概要では、特別会計全体で593億5,400万円（前年度比1.3％増）とされていますが、この会計単独の予算額は掲載されておらず、未確認です。\n\n本議案はすべての議員が賛成し（議長・欠席者を除く）、可決されました。\n\n出典：[越谷市議会「議会だより219号2ページから3ページ（令和5年3月定例会審議結果）」](https://www.city.koshigaya.saitama.jp/gikai/dayori/2023/219-2-3.html)（2026年12月20日確認）"
+    },
+    {
+      "id": "koshigaya-2023-03-bill-36-normal",
+      "bill_id": "koshigaya-2023-03-bill-36",
+      "difficulty_level": "normal",
+      "title": "令和5年度病院事業会計予算（133億5,140万円）案",
+      "summary": "令和5年度病院事業会計の当初予算は133億5,140万円で、前年度比0.1％減です。",
+      "content": "令和5年度越谷市病院事業会計予算です。議会だよりの当初予算概要では、病院事業会計は133億5,140万円（前年度比0.1％減）とされています。\n\n本議案はすべての議員が賛成し（議長・欠席者を除く）、可決されました。\n\n出典：[越谷市議会「議会だより219号2ページから3ページ（令和5年3月定例会審議結果）」](https://www.city.koshigaya.saitama.jp/gikai/dayori/2023/219-2-3.html)（2026年12月20日確認）"
+    },
+    {
+      "id": "koshigaya-2023-03-bill-37-normal",
+      "bill_id": "koshigaya-2023-03-bill-37",
+      "difficulty_level": "normal",
+      "title": "令和5年度公共下水道事業会計予算（101億9,390万円）案",
+      "summary": "令和5年度公共下水道事業会計の当初予算は101億9,390万円で、前年度比3.2％減です。",
+      "content": "令和5年度越谷市公共下水道事業会計予算です。議会だよりの当初予算概要では、公共下水道事業会計は101億9,390万円（前年度比3.2％減）とされています。\n\n本議案はすべての議員が賛成し（議長・欠席者を除く）、可決されました。\n\n出典：[越谷市議会「議会だより219号2ページから3ページ（令和5年3月定例会審議結果）」](https://www.city.koshigaya.saitama.jp/gikai/dayori/2023/219-2-3.html)（2026年12月20日確認）"
+    },
+    {
+      "id": "koshigaya-2023-03-bill-iin1-normal",
+      "bill_id": "koshigaya-2023-03-bill-iin1",
+      "difficulty_level": "normal",
+      "title": "議会報専門協議会と図書室協議会を統合する会議規則改正案",
+      "summary": "議会運営委員会から提案され、議会報専門協議会と図書室協議会を統合して「広報・図書室協議会」とする規則改正案です。令和5年5月14日から施行されます。",
+      "content": "議会運営委員会から提案されたものです。議会報専門協議会と図書室協議会を統合し、名称を「広報・図書室協議会」とするほか、目的を「議会広報及び図書室に関する事項の協議を行う」に改めます。令和5年（2023年）5月14日から施行されます。\n\n本議案は全員一致により可決されました。\n\n出典：[越谷市議会「議会だより219号2ページから3ページ（令和5年3月定例会審議結果）」](https://www.city.koshigaya.saitama.jp/gikai/dayori/2023/219-2-3.html)（2026年12月20日確認）"
+    }
+  ]
+}

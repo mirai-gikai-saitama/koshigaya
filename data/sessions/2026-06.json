@@ -1,0 +1,390 @@
+{
+  "session": {
+    "id": "koshigaya-2026-06",
+    "slug": "koshigaya-2026-06",
+    "name": "令和8年6月定例会",
+    "start_date": "2026-06-01",
+    "end_date": "2026-06-18",
+    "scheduleUrl": "https://www.city.koshigaya.saitama.jp/gikai/singi/kaiki/kaiki/kaikinittei806.html",
+    "schedule": [
+      {
+        "start": "2026-06-01",
+        "label": "開会・市長提出議案の上程"
+      },
+      {
+        "start": "2026-06-05",
+        "label": "一般質問"
+      },
+      {
+        "start": "2026-06-08",
+        "end": "2026-06-10",
+        "label": "一般質問"
+      },
+      {
+        "start": "2026-06-11",
+        "label": "議案質疑・予算決算常任委員会（全体会）"
+      },
+      {
+        "start": "2026-06-12",
+        "label": "常任委員会・予算決算常任委員会（分科会）"
+      },
+      {
+        "start": "2026-06-15",
+        "label": "常任委員会・予算決算常任委員会（分科会）"
+      },
+      {
+        "start": "2026-06-16",
+        "label": "常任委員会（予備日）"
+      },
+      {
+        "start": "2026-06-18",
+        "label": "審査結果報告・質疑・討論・採決、閉会"
+      }
+    ],
+    "council_url": "https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian806.html"
+  },
+  "bills": [
+    {
+      "id": "koshigaya-2026-06-bill-38",
+      "council_session_id": "koshigaya-2026-06",
+      "bill_number": "第38号議案",
+      "name": "越谷市税条例の一部を改正する条例制定について",
+      "status": "approved",
+      "publish_status": "published",
+      "pdf_url": "https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/files/shichougian806.pdf"
+    },
+    {
+      "id": "koshigaya-2026-06-bill-39",
+      "council_session_id": "koshigaya-2026-06",
+      "bill_number": "第39号議案",
+      "name": "財産の取得について（救急自動車）",
+      "status": "approved",
+      "publish_status": "published",
+      "pdf_url": "https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/files/shichougian806.pdf"
+    },
+    {
+      "id": "koshigaya-2026-06-bill-40",
+      "council_session_id": "koshigaya-2026-06",
+      "bill_number": "第40号議案",
+      "name": "財産の取得について（高度救命処置用資機材）",
+      "status": "approved",
+      "publish_status": "published",
+      "pdf_url": "https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/files/shichougian806.pdf"
+    },
+    {
+      "id": "koshigaya-2026-06-bill-41",
+      "council_session_id": "koshigaya-2026-06",
+      "bill_number": "第41号議案",
+      "name": "越谷市印鑑条例の一部を改正する条例制定について",
+      "status": "approved",
+      "publish_status": "published",
+      "pdf_url": "https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/files/shichougian806.pdf"
+    },
+    {
+      "id": "koshigaya-2026-06-bill-42",
+      "council_session_id": "koshigaya-2026-06",
+      "bill_number": "第42号議案",
+      "name": "越谷市行政手続における特定の個人を識別するための番号の利用等に関する法律に基づく個人番号の利用に関する条例の一部を改正する条例制定について",
+      "status": "approved",
+      "publish_status": "published",
+      "pdf_url": "https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/files/shichougian806.pdf"
+    },
+    {
+      "id": "koshigaya-2026-06-bill-43",
+      "council_session_id": "koshigaya-2026-06",
+      "bill_number": "第43号議案",
+      "name": "越谷市国民健康保険条例の一部を改正する条例制定について",
+      "status": "approved",
+      "publish_status": "published",
+      "pdf_url": "https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/files/shichougian806.pdf"
+    },
+    {
+      "id": "koshigaya-2026-06-bill-44",
+      "council_session_id": "koshigaya-2026-06",
+      "bill_number": "第44号議案",
+      "name": "越谷市病院事業の設置等に関する条例の一部を改正する条例制定について",
+      "status": "approved",
+      "publish_status": "published",
+      "pdf_url": "https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/files/shichougian806.pdf"
+    },
+    {
+      "id": "koshigaya-2026-06-bill-45",
+      "council_session_id": "koshigaya-2026-06",
+      "bill_number": "第45号議案",
+      "name": "裁判上の和解について",
+      "status": "approved",
+      "publish_status": "published",
+      "pdf_url": "https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/files/shichougian806.pdf"
+    },
+    {
+      "id": "koshigaya-2026-06-bill-46",
+      "council_session_id": "koshigaya-2026-06",
+      "bill_number": "第46号議案",
+      "name": "越谷市公共下水道事業の設置等に関する条例の一部を改正する条例制定について",
+      "status": "approved",
+      "publish_status": "published",
+      "pdf_url": "https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/files/shichougian806.pdf"
+    },
+    {
+      "id": "koshigaya-2026-06-bill-47",
+      "council_session_id": "koshigaya-2026-06",
+      "bill_number": "第47号議案",
+      "name": "財産の取得について（吸引作業車）",
+      "status": "approved",
+      "publish_status": "published",
+      "pdf_url": "https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/files/shichougian806.pdf"
+    },
+    {
+      "id": "koshigaya-2026-06-bill-48",
+      "council_session_id": "koshigaya-2026-06",
+      "bill_number": "第48号議案",
+      "name": "越谷市児童福祉施設の設備及び運営に関する基準を定める条例等の一部を改正する条例制定について",
+      "status": "approved",
+      "publish_status": "published",
+      "pdf_url": "https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/files/shichougian806.pdf"
+    },
+    {
+      "id": "koshigaya-2026-06-bill-49",
+      "council_session_id": "koshigaya-2026-06",
+      "bill_number": "第49号議案",
+      "name": "令和8年度越谷市一般会計補正予算（第1号）について",
+      "status": "approved",
+      "publish_status": "published",
+      "pdf_url": "https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/files/shichougian806.pdf"
+    },
+    {
+      "id": "koshigaya-2026-06-bill-50",
+      "council_session_id": "koshigaya-2026-06",
+      "bill_number": "第50号議案",
+      "name": "令和8年度越谷市病院事業会計補正予算（第1号）について",
+      "status": "approved",
+      "publish_status": "published",
+      "pdf_url": "https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/files/shichougian806.pdf"
+    },
+    {
+      "id": "koshigaya-2026-06-bill-51",
+      "council_session_id": "koshigaya-2026-06",
+      "bill_number": "第51号議案",
+      "name": "財産の取得について（バルーン投光器）",
+      "status": "approved",
+      "publish_status": "published",
+      "pdf_url": "https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/files/shichougian8062.pdf"
+    },
+    {
+      "id": "koshigaya-2026-06-bill-52",
+      "council_session_id": "koshigaya-2026-06",
+      "bill_number": "第52号議案",
+      "name": "財産の取得について（簡易間仕切り）",
+      "status": "approved",
+      "publish_status": "published",
+      "pdf_url": "https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/files/shichougian8062.pdf"
+    },
+    {
+      "id": "koshigaya-2026-06-bill-53",
+      "council_session_id": "koshigaya-2026-06",
+      "bill_number": "第53号議案",
+      "name": "橋梁整備工事（6625橋）請負契約の締結について",
+      "status": "approved",
+      "publish_status": "published",
+      "pdf_url": "https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/files/shichougian8062.pdf"
+    },
+    {
+      "id": "koshigaya-2026-06-bill-54",
+      "council_session_id": "koshigaya-2026-06",
+      "bill_number": "第54号議案",
+      "name": "電線共同溝整備工事（市道1020号線）請負契約の締結について",
+      "status": "approved",
+      "publish_status": "published",
+      "pdf_url": "https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/files/shichougian8062.pdf"
+    },
+    {
+      "id": "koshigaya-2026-06-bill-55",
+      "council_session_id": "koshigaya-2026-06",
+      "bill_number": "第55号議案",
+      "name": "越谷市監査委員の選任につき同意を求めることについて",
+      "status": "consented",
+      "publish_status": "published",
+      "pdf_url": "https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/files/sityogian806_tuika.pdf"
+    },
+    {
+      "id": "koshigaya-2026-06-bill-gi1",
+      "council_session_id": "koshigaya-2026-06",
+      "bill_number": "議第1号議案",
+      "name": "イラン戦争の終結に向けさらなる働きかけを求める意見書について",
+      "status": "approved",
+      "publish_status": "published",
+      "pdf_url": "https://www.city.koshigaya.saitama.jp/gikai/singi/gian/giin/files/giingian806.pdf"
+    },
+    {
+      "id": "koshigaya-2026-06-bill-iin2",
+      "council_session_id": "koshigaya-2026-06",
+      "bill_number": "委第2号議案",
+      "name": "市長の専決処分事項の指定の一部改正について",
+      "status": "approved",
+      "publish_status": "published",
+      "pdf_url": "https://www.city.koshigaya.saitama.jp/gikai/singi/gian/iinkai/files/iinkaigian806.pdf"
+    }
+  ],
+  "bill_contents": [
+    {
+      "id": "koshigaya-2026-06-bill-38-normal",
+      "bill_id": "koshigaya-2026-06-bill-38",
+      "difficulty_level": "normal",
+      "title": "地方税法改正に伴う市税条例の改正案（6月定例会）",
+      "summary": "令和8年6月定例会に提出された、地方税法の一部改正に伴う市税条例の所要の改正案です。",
+      "content": "地方税法の一部改正に伴い、越谷市税条例について所要の改正を行うものです。具体的な改正内容は公式の議案概要には掲載されていません。\n\n議決結果は原案可決（全員一致）でした。\n\n出典：[越谷市議会「令和8年6月定例会 市長提出議案」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian806.html)／[同「令和8年6月定例会 会議の結果」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/giketsu/gikaikekka0806.html)（2026年12月20日確認）"
+    },
+    {
+      "id": "koshigaya-2026-06-bill-39-normal",
+      "bill_id": "koshigaya-2026-06-bill-39",
+      "difficulty_level": "normal",
+      "title": "救急自動車2台を取得する案",
+      "summary": "救急自動車2台を日産プリンス埼玉販売株式会社法人営業部から取得する議案です。取得価格は公式概要に「3,861万」と掲載されています。",
+      "content": "救急自動車2台を取得するものです。取得価格は公式の議案概要に「3,861万」と掲載されており、契約の相手方は日産プリンス埼玉販売株式会社法人営業部です。\n\n議決結果は原案可決（全員一致）でした。\n\n出典：[越谷市議会「令和8年6月定例会 市長提出議案」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian806.html)／[同「令和8年6月定例会 会議の結果」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/giketsu/gikaikekka0806.html)（2026年12月20日確認）"
+    },
+    {
+      "id": "koshigaya-2026-06-bill-40-normal",
+      "bill_id": "koshigaya-2026-06-bill-40",
+      "difficulty_level": "normal",
+      "title": "高度救命処置用資機材2台分を3,274万7,000円で取得する案",
+      "summary": "高度救命処置用資機材2台分を3,274万7,000円で日本船舶薬品株式会社関東営業所から取得する議案です。",
+      "content": "高度救命処置用資機材2台分を取得するものです。取得価格は3,274万7,000円、契約の相手方は日本船舶薬品株式会社関東営業所です。\n\n議決結果は原案可決（全員一致）でした。\n\n出典：[越谷市議会「令和8年6月定例会 市長提出議案」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian806.html)／[同「令和8年6月定例会 会議の結果」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/giketsu/gikaikekka0806.html)（2026年12月20日確認）"
+    },
+    {
+      "id": "koshigaya-2026-06-bill-41-normal",
+      "bill_id": "koshigaya-2026-06-bill-41",
+      "difficulty_level": "normal",
+      "title": "印鑑登録証明書の交付に特定在留カード等の利用を追加する案",
+      "summary": "民間端末機による印鑑登録証明書の交付について、個人番号カードに加えて特定在留カード又は特定特別永住者証明書を利用する方法を追加する条例改正案です。",
+      "content": "出入国管理及び難民認定法等の一部改正に伴い、民間端末機による印鑑登録証明書の交付について、個人番号カードを利用する方法に加えて、特定在留カード又は特定特別永住者証明書を利用する方法を追加するものです。\n\n議決結果は原案可決（全員一致）でした。\n\n出典：[越谷市議会「令和8年6月定例会 市長提出議案」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian806.html)／[同「令和8年6月定例会 会議の結果」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/giketsu/gikaikekka0806.html)（2026年12月20日確認）"
+    },
+    {
+      "id": "koshigaya-2026-06-bill-42-normal",
+      "bill_id": "koshigaya-2026-06-bill-42",
+      "difficulty_level": "normal",
+      "title": "個人番号を利用できる事務の定めに伴う条例改正案",
+      "summary": "個人番号を利用することができる事務を定めること等に伴い、個人番号の利用に関する条例の所要の改正を行う議案です。",
+      "content": "個人番号を利用することができる事務を定めること等に伴い、越谷市行政手続における特定の個人を識別するための番号の利用等に関する法律に基づく個人番号の利用に関する条例について所要の改正を行うものです。対象事務の具体的な内容は公式の議案概要には掲載されていません。\n\n議決結果は原案可決（賛成多数（賛成27・反対3））でした。\n\n出典：[越谷市議会「令和8年6月定例会 市長提出議案」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian806.html)／[同「令和8年6月定例会 会議の結果」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/giketsu/gikaikekka0806.html)（2026年12月20日確認）"
+    },
+    {
+      "id": "koshigaya-2026-06-bill-43-normal",
+      "bill_id": "koshigaya-2026-06-bill-43",
+      "difficulty_level": "normal",
+      "title": "診療報酬の算定方法の改正に伴う国民健康保険条例の引用条項改正案",
+      "summary": "診療報酬の算定方法（厚生労働省告示）の改正に伴い、国民健康保険条例中で引用する条項を改正する議案です。",
+      "content": "診療報酬の算定方法（厚生労働省告示）の一部改正に伴い、越谷市国民健康保険条例中で引用する条項について改正を行うものです。\n\n議決結果は原案可決（全員一致）でした。\n\n出典：[越谷市議会「令和8年6月定例会 市長提出議案」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian806.html)／[同「令和8年6月定例会 会議の結果」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/giketsu/gikaikekka0806.html)（2026年12月20日確認）"
+    },
+    {
+      "id": "koshigaya-2026-06-bill-44-normal",
+      "bill_id": "koshigaya-2026-06-bill-44",
+      "difficulty_level": "normal",
+      "title": "地方自治法改正に伴う病院事業条例の引用条項改正案",
+      "summary": "地方自治法の一部改正に伴い、病院事業の設置等に関する条例中で引用する条項を改正する議案です。",
+      "content": "地方自治法の一部改正に伴い、越谷市病院事業の設置等に関する条例中で引用する条項について改正を行うものです。\n\n議決結果は原案可決（全員一致）でした。\n\n出典：[越谷市議会「令和8年6月定例会 市長提出議案」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian806.html)／[同「令和8年6月定例会 会議の結果」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/giketsu/gikaikekka0806.html)（2026年12月20日確認）"
+    },
+    {
+      "id": "koshigaya-2026-06-bill-45-normal",
+      "bill_id": "koshigaya-2026-06-bill-45",
+      "difficulty_level": "normal",
+      "title": "市立病院の投薬をめぐる損害賠償請求について裁判上の和解をする案",
+      "summary": "越谷市立病院でベージニオの投薬を継続したことにより患者が死亡したとして損害賠償を求められた件について、裁判上の和解を行う議案です。",
+      "content": "乳がんの肺転移及び肝転移等の治療のため越谷市立病院に通院していたＡさんに対し、越谷市はベージニオの投薬を中止する注意義務等があったにもかかわらず投薬を継続したことによりＡさんが死亡したものとして、相手方が越谷市に対して損害賠償を求めた件です。これについて裁判上の和解を行うものです。和解の条件や金額は公式の議案概要には掲載されていません。\n\n議決結果は原案可決（全員一致）でした。\n\n出典：[越谷市議会「令和8年6月定例会 市長提出議案」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian806.html)／[同「令和8年6月定例会 会議の結果」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/giketsu/gikaikekka0806.html)（2026年12月20日確認）"
+    },
+    {
+      "id": "koshigaya-2026-06-bill-46-normal",
+      "bill_id": "koshigaya-2026-06-bill-46",
+      "difficulty_level": "normal",
+      "title": "地方自治法改正に伴う公共下水道事業条例の引用条項改正案",
+      "summary": "地方自治法の一部改正に伴い、公共下水道事業の設置等に関する条例中で引用する条項を改正する議案です。",
+      "content": "地方自治法の一部改正に伴い、越谷市公共下水道事業の設置等に関する条例中で引用する条項について改正を行うものです。\n\n議決結果は原案可決（全員一致）でした。\n\n出典：[越谷市議会「令和8年6月定例会 市長提出議案」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian806.html)／[同「令和8年6月定例会 会議の結果」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/giketsu/gikaikekka0806.html)（2026年12月20日確認）"
+    },
+    {
+      "id": "koshigaya-2026-06-bill-47-normal",
+      "bill_id": "koshigaya-2026-06-bill-47",
+      "difficulty_level": "normal",
+      "title": "吸引作業車1台を取得する案",
+      "summary": "吸引作業車1台を株式会社カーズシンエイから取得する議案です。取得価格は公式概要に「2,233万」と掲載されています。",
+      "content": "吸引作業車1台を取得するものです。取得価格は公式の議案概要に「2,233万」と掲載されており、契約の相手方は株式会社カーズシンエイです。\n\n議決結果は原案可決（全員一致）でした。\n\n出典：[越谷市議会「令和8年6月定例会 市長提出議案」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian806.html)／[同「令和8年6月定例会 会議の結果」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/giketsu/gikaikekka0806.html)（2026年12月20日確認）"
+    },
+    {
+      "id": "koshigaya-2026-06-bill-48-normal",
+      "bill_id": "koshigaya-2026-06-bill-48",
+      "difficulty_level": "normal",
+      "title": "児童福祉施設の基準に関する省令改正に伴う関係6条例の改正案",
+      "summary": "児童福祉施設の設備及び運営に関する基準等（省令等）の改正に伴い、関係6条例について同様の改正を行う議案です。",
+      "content": "児童福祉施設の設備及び運営に関する基準等（省令等）の一部改正に伴い、省令等を参酌等して、関係条例（6条例）について同様の改正を行うものです。具体的な改正内容は公式の議案概要には掲載されていません。\n\n議決結果は原案可決（全員一致）でした。\n\n出典：[越谷市議会「令和8年6月定例会 市長提出議案」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian806.html)／[同「令和8年6月定例会 会議の結果」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/giketsu/gikaikekka0806.html)（2026年12月20日確認）"
+    },
+    {
+      "id": "koshigaya-2026-06-bill-49-normal",
+      "bill_id": "koshigaya-2026-06-bill-49",
+      "difficulty_level": "normal",
+      "title": "一般会計に5億1,800万円を追加する令和8年度補正予算（第1号）案",
+      "summary": "令和8年度一般会計補正予算（第1号）で、補正予算額は5億1,800万円です。",
+      "content": "令和8年度越谷市一般会計補正予算（第1号）です。公式の議案概要に示された補正予算額は5億1,800万円です。使途の内訳は公式の議案概要には掲載されていません。\n\n議決結果は原案可決（全員一致）でした。\n\n出典：[越谷市議会「令和8年6月定例会 市長提出議案」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian806.html)／[同「令和8年6月定例会 会議の結果」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/giketsu/gikaikekka0806.html)（2026年12月20日確認）"
+    },
+    {
+      "id": "koshigaya-2026-06-bill-50-normal",
+      "bill_id": "koshigaya-2026-06-bill-50",
+      "difficulty_level": "normal",
+      "title": "病院事業会計に1,340万円を追加する令和8年度補正予算案",
+      "summary": "令和8年度病院事業会計補正予算（第1号）で、補正予算額は1,340万円です。",
+      "content": "令和8年度越谷市病院事業会計補正予算（第1号）です。公式の議案概要に示された補正予算額は1,340万円です。\n\n議決結果は原案可決（全員一致）でした。\n\n出典：[越谷市議会「令和8年6月定例会 市長提出議案」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian806.html)／[同「令和8年6月定例会 会議の結果」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/giketsu/gikaikekka0806.html)（2026年12月20日確認）"
+    },
+    {
+      "id": "koshigaya-2026-06-bill-51-normal",
+      "bill_id": "koshigaya-2026-06-bill-51",
+      "difficulty_level": "normal",
+      "title": "バルーン投光器44台を2,153万8,000円で取得する案",
+      "summary": "バルーン投光器44台を2,153万8,000円で加賀屋産業株式会社埼玉営業所から取得する議案です。",
+      "content": "バルーン投光器44台を取得するものです。取得価格は2,153万8,000円、契約の相手方は加賀屋産業株式会社埼玉営業所です。\n\n議決結果は原案可決（全員一致）でした。\n\n出典：[越谷市議会「令和8年6月定例会 市長提出議案」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian806.html)／[同「令和8年6月定例会 会議の結果」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/giketsu/gikaikekka0806.html)（2026年12月20日確認）"
+    },
+    {
+      "id": "koshigaya-2026-06-bill-52-normal",
+      "bill_id": "koshigaya-2026-06-bill-52",
+      "difficulty_level": "normal",
+      "title": "避難所用の簡易間仕切り一式を3,372万6,880円で取得する案",
+      "summary": "簡易間仕切りのカーテンタイプ384張・屋根384個・ファミリールームタイプ152張を3,372万6,880円で株式会社サイボウから取得する議案です。",
+      "content": "簡易間仕切り（カーテンタイプ384張、カーテンタイプ用屋根384個、ファミリールームタイプ152張）を取得するものです。取得価格は3,372万6,880円、契約の相手方は株式会社サイボウです。\n\n議決結果は原案可決（全員一致）でした。\n\n出典：[越谷市議会「令和8年6月定例会 市長提出議案」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian806.html)／[同「令和8年6月定例会 会議の結果」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/giketsu/gikaikekka0806.html)（2026年12月20日確認）"
+    },
+    {
+      "id": "koshigaya-2026-06-bill-53-normal",
+      "bill_id": "koshigaya-2026-06-bill-53",
+      "difficulty_level": "normal",
+      "title": "6625橋の橋梁整備工事を2億350万円で契約する案",
+      "summary": "橋梁撤去やボックスカルバート設置等を行う6625橋の橋梁整備工事を、2億350万円で株式会社鈴木組と契約する議案です。",
+      "content": "橋梁整備工事（6625橋）の請負契約を締結するものです。契約方法は総合評価一般競争入札、契約金額は2億350万円、履行期限は令和9年（2027年）3月12日、相手方は株式会社鈴木組で、工事概要は橋梁撤去工、ボックスカルバート設置工、舗装工です。\n\n議決結果は原案可決（全員一致）でした。\n\n出典：[越谷市議会「令和8年6月定例会 市長提出議案」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian806.html)／[同「令和8年6月定例会 会議の結果」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/giketsu/gikaikekka0806.html)（2026年12月20日確認）"
+    },
+    {
+      "id": "koshigaya-2026-06-bill-54-normal",
+      "bill_id": "koshigaya-2026-06-bill-54",
+      "difficulty_level": "normal",
+      "title": "市道1020号線の電線共同溝整備工事を1億5,950万円で契約する案",
+      "summary": "市道1020号線の電線共同溝整備工事を、1億5,950万円で山﨑建設株式会社と契約する議案です。",
+      "content": "電線共同溝整備工事（市道1020号線）の請負契約を締結するものです。契約方法は総合評価一般競争入札、契約金額は1億5,950万円、履行期限は令和9年（2027年）3月19日、相手方は山﨑建設株式会社で、工事概要は管路設置工（北工区）、特殊設置工（北工区）、支障物撤去工（南工区）です。\n\n議決結果は原案可決（全員一致）でした。\n\n出典：[越谷市議会「令和8年6月定例会 市長提出議案」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian806.html)／[同「令和8年6月定例会 会議の結果」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/giketsu/gikaikekka0806.html)（2026年12月20日確認）"
+    },
+    {
+      "id": "koshigaya-2026-06-bill-55-normal",
+      "bill_id": "koshigaya-2026-06-bill-55",
+      "difficulty_level": "normal",
+      "title": "監査委員に白川秀嗣議員を選任する同意案",
+      "summary": "議員選出の監査委員・野口高明氏の退職に伴い、後任として白川秀嗣氏を選任することへの同意を求める議案です。",
+      "content": "議員選出の監査委員である野口高明氏が令和8年6月18日に退職したことに伴い、その後任委員として白川秀嗣氏を選任することについて、議会の同意を求めるものです。閉会日に追加提出された議案です。\n\n議決結果は同意可決（全員一致（賛成29・反対0、除斥1））でした。\n\n出典：[越谷市議会「令和8年6月定例会 市長提出議案」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian806.html)／[同「令和8年6月定例会 会議の結果」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/giketsu/gikaikekka0806.html)（2026年12月20日確認）"
+    },
+    {
+      "id": "koshigaya-2026-06-bill-gi1-normal",
+      "bill_id": "koshigaya-2026-06-bill-gi1",
+      "difficulty_level": "normal",
+      "title": "イラン戦争の終結に向けた外交努力を求める意見書案",
+      "summary": "ホルムズ海峡の封鎖による物資不足が市民生活等に影響しているとして、イラン戦争終結に向けたさらなる働きかけを国に求める議員提出の意見書案です。",
+      "content": "イラン戦争をきっかけとしたホルムズ海峡の封鎖によって、ナフサをはじめ原油を原料とする物資が不足し、医療現場や建設・建築現場などに行き渡らず、市民生活や市内事業所の営業に影響が出ているとしています。日本がアメリカ、イラン双方と築いてきた関係を生かし、イラン戦争終結のために両国およびイスラエルに対してあらゆる外交努力を尽くすなど、さらなる働きかけをすることを求める意見書です。地方自治法第99条の規定により、内閣総理大臣、外務大臣、防衛大臣宛てに提出されます。\n\n議決結果は原案可決（賛成多数（賛成22・反対8））でした。\n\n出典：[越谷市議会「令和8年6月定例会 議員提出議案」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/giin/giingian806.html)／[同「令和8年6月定例会 会議の結果」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/giketsu/gikaikekka0806.html)（2026年12月20日確認）"
+    },
+    {
+      "id": "koshigaya-2026-06-bill-iin2-normal",
+      "bill_id": "koshigaya-2026-06-bill-iin2",
+      "difficulty_level": "normal",
+      "title": "地方自治法改正に伴い市長の専決処分事項の指定の引用条項を改める案",
+      "summary": "地方自治法の改正に伴い、市長の専決処分事項の指定第5項の引用条項を改める委員会提出議案で、効力は令和8年9月24日から生じます。",
+      "content": "地方自治法の一部改正に伴い、所要の改正を行う委員会提出議案です。議会運営委員長の久保田茂議員が提出者で、市長の専決処分事項の指定（平成19年議決第41号）第5項中「第243条の2の8第8項」を「第243条の2の9第8項」に改めます。この議決の効力は令和8年9月24日から生じます。\n\n議決結果は原案可決（全員一致）でした。\n\n出典：[越谷市議会「令和8年6月定例会 委員会提出議案」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/iinkai/iinkaigian806.html)／[同「令和8年6月定例会 会議の結果」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/giketsu/gikaikekka0806.html)（2026年12月20日確認）"
+    }
+  ]
+}

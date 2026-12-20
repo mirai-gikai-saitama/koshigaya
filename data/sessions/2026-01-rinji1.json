@@ -1,0 +1,55 @@
+{
+  "session": {
+    "id": "koshigaya-2026-01-rinji1",
+    "slug": "koshigaya-2026-01-rinji1",
+    "name": "令和8年1月臨時会",
+    "start_date": "2026-01-30",
+    "end_date": "2026-01-30",
+    "scheduleUrl": "https://www.city.koshigaya.saitama.jp/gikai/singi/kaiki/kaiki/kaikinittei801.html",
+    "schedule": [
+      {
+        "start": "2026-01-30",
+        "label": "開会・市長提出議案の上程・質疑・討論・採決、閉会"
+      }
+    ],
+    "council_url": "https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian801.html"
+  },
+  "bills": [
+    {
+      "id": "koshigaya-2026-01-rinji1-bill-1",
+      "council_session_id": "koshigaya-2026-01-rinji1",
+      "bill_number": "第1号議案",
+      "name": "専決処分事項の承認を求めることについて（令和7年度越谷市一般会計補正予算（第7号））",
+      "status": "ratified",
+      "publish_status": "published",
+      "pdf_url": "https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/files/sityogian801.pdf"
+    },
+    {
+      "id": "koshigaya-2026-01-rinji1-bill-2",
+      "council_session_id": "koshigaya-2026-01-rinji1",
+      "bill_number": "第2号議案",
+      "name": "令和7年度越谷市一般会計補正予算（第8号）について",
+      "status": "approved",
+      "publish_status": "published",
+      "pdf_url": "https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/files/sityogian801.pdf"
+    }
+  ],
+  "bill_contents": [
+    {
+      "id": "koshigaya-2026-01-rinji1-bill-1-normal",
+      "bill_id": "koshigaya-2026-01-rinji1-bill-1",
+      "difficulty_level": "normal",
+      "title": "衆議院議員総選挙等の経費を専決処分した補正予算の承認案",
+      "summary": "衆議院議員総選挙等の執行経費1億2,500万円を、議会招集の時間的余裕がないとして専決処分したことへの承認を求める議案です。",
+      "content": "衆議院議員総選挙等の執行に要する経費について予算を補正する必要が生じたものの、特に緊急を要し議会を招集する時間的余裕がなかったため、市長が専決処分したものです。補正予算額は1億2,500万円で、その承認を議会に求めました。公式の審議結果では「原案可決」とされています。\n\n議決結果は原案可決（賛成29・反対0）でした。\n\n出典：[越谷市議会「令和8年1月臨時会 市長提出議案」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian801.html)／[同「令和8年1月臨時会 会議の結果」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/giketsu/gikaikekka0801.html)（2026年12月20日確認）"
+    },
+    {
+      "id": "koshigaya-2026-01-rinji1-bill-2-normal",
+      "bill_id": "koshigaya-2026-01-rinji1-bill-2",
+      "difficulty_level": "normal",
+      "title": "一般会計に18億6,000万円を追加する補正予算案",
+      "summary": "令和7年度一般会計の補正予算（第8号）で、補正予算額は18億6,000万円です。",
+      "content": "令和7年度越谷市一般会計補正予算（第8号）です。公式の議案概要に示された補正予算額は18億6,000万円です。使途の内訳は公式の議案概要には掲載されていません。\n\n議決結果は原案可決（賛成29・反対0）でした。\n\n出典：[越谷市議会「令和8年1月臨時会 市長提出議案」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian801.html)／[同「令和8年1月臨時会 会議の結果」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/giketsu/gikaikekka0801.html)（2026年12月20日確認）"
+    }
+  ]
+}
