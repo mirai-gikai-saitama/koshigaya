@@ -48,7 +48,7 @@
 
 - 予算: https://www.city.koshigaya.saitama.jp/kurashi_shisei/shisei/yosankessan/yosan/index.html
 - 決算: https://www.city.koshigaya.saitama.jp/kurashi_shisei/shisei/yosankessan/kessan/jikobetumeisai/index.html
-- 予算推移（`data/budgets.json`）を作る場合は、一般会計当初予算の費目別内訳を公式資料で照合してください。初回は未収録です。
+- 予算推移（`data/budgets.json`、2023〜2026年度収録済み）: 各年度の「当初予算の概要」ページ（総額と目的別内訳）で照合し、千円単位の款別金額は各年度の「当初予算 査定状況」ページの「一般会計 款別査定状況（歳入・歳出）」表（表示単位：千円）で確認する。費目は民生費・教育費・衛生費・総務費・土木費・公債費・消防費・商工費＋「その他」（議会費・労働費・農林水産業費・災害復旧費・諸支出金・予備費の合計）で、合計が総額と一致すること。年度は新しい順に並べる。令和6年度の概要ページはファイル名がr5だが内容は令和6年度（yosan/R06/koshigaya_contents_r5toushogaiyo.html）。
 
 ## 未確認項目（2026年12月15日時点）
 
