@@ -1,0 +1,88 @@
+{
+  "session": {
+    "id": "koshigaya-2023-05-rinji2",
+    "slug": "koshigaya-2023-05-rinji2",
+    "name": "令和5年5月臨時会",
+    "start_date": "2023-05-22",
+    "end_date": "2023-05-22",
+    "schedule": [
+      {
+        "start": "2023-05-22",
+        "label": "開会・議長・副議長の選挙、市長提出議案の審議・採決、閉会"
+      }
+    ],
+    "council_url": "https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian505.html"
+  },
+  "bills": [
+    {
+      "id": "koshigaya-2023-05-rinji2-bill-38",
+      "council_session_id": "koshigaya-2023-05-rinji2",
+      "bill_number": "第38号議案",
+      "name": "専決処分事項の承認を求めることについて（令和5年度越谷市一般会計補正予算（第1号））",
+      "status": "ratified",
+      "publish_status": "published",
+      "pdf_url": "https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian505.html"
+    },
+    {
+      "id": "koshigaya-2023-05-rinji2-bill-39",
+      "council_session_id": "koshigaya-2023-05-rinji2",
+      "bill_number": "第39号議案",
+      "name": "越谷市税条例の一部を改正する条例制定について",
+      "status": "approved",
+      "publish_status": "published",
+      "pdf_url": "https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian505.html"
+    },
+    {
+      "id": "koshigaya-2023-05-rinji2-bill-40",
+      "council_session_id": "koshigaya-2023-05-rinji2",
+      "bill_number": "第40号議案",
+      "name": "越谷市都市計画税条例の一部を改正する条例制定について",
+      "status": "approved",
+      "publish_status": "published",
+      "pdf_url": "https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian505.html"
+    },
+    {
+      "id": "koshigaya-2023-05-rinji2-bill-41",
+      "council_session_id": "koshigaya-2023-05-rinji2",
+      "bill_number": "第41号議案",
+      "name": "越谷市国民健康保険税条例の一部を改正する条例制定について",
+      "status": "approved",
+      "publish_status": "published",
+      "pdf_url": "https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian505.html"
+    }
+  ],
+  "bill_contents": [
+    {
+      "id": "koshigaya-2023-05-rinji2-bill-38-normal",
+      "bill_id": "koshigaya-2023-05-rinji2-bill-38",
+      "difficulty_level": "normal",
+      "title": "価格高騰重点支援給付金などの専決補正予算（17億2,500万円）の承認案",
+      "summary": "住民税非課税世帯等への価格高騰重点支援給付金と子育て世帯生活支援特別給付金の執行に伴い専決処分した一般会計補正予算（第1号、17億2,500万円）の承認を求める案です。",
+      "content": "住民税非課税世帯等に対する電力・ガス・食料品等価格高騰重点支援給付金給付事業及び子育て世帯生活支援特別給付金給付事業の執行に伴い、令和5年度一般会計補正予算（第1号）を専決処分したので、これを報告し、承認を求めるものです。補正額は17億2,500万円、専決処分日は令和5年（2023年）4月14日です。\n\n本議案は全員一致で原案のとおり可決されました。\n\n出典：[越谷市議会「令和5年5月臨時会 市長提出議案」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian505.html)、[「令和5年5月臨時会 会議の結果」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/giketsu/gikaikekka505.html)（2026年12月20日確認）"
+    },
+    {
+      "id": "koshigaya-2023-05-rinji2-bill-39-normal",
+      "bill_id": "koshigaya-2023-05-rinji2-bill-39",
+      "difficulty_level": "normal",
+      "title": "固定資産税のわがまち特例などを定める市税条例改正案",
+      "summary": "地方税法の一部改正に伴い、固定資産税のわがまち特例による減額措置の創設に伴う減額割合の制定や手続規定の追加などを行う案です。公布の日から施行されます。",
+      "content": "地方税法の一部が改正されたことに伴い、所要の改正を行うものです。固定資産税については、わがまち特例による減額措置の創設に伴う減額割合の制定及び手続規定の追加等の条文整備を行い、固定資産税・都市計画税については課税標準特例措置の見直しに伴う条文整備を行います。公布の日から施行されます。\n\n本議案は全員一致で原案のとおり可決されました。\n\n出典：[越谷市議会「令和5年5月臨時会 市長提出議案」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian505.html)、[「令和5年5月臨時会 会議の結果」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/giketsu/gikaikekka505.html)（2026年12月20日確認）"
+    },
+    {
+      "id": "koshigaya-2023-05-rinji2-bill-40-normal",
+      "bill_id": "koshigaya-2023-05-rinji2-bill-40",
+      "difficulty_level": "normal",
+      "title": "都市計画税条例を改正する案",
+      "summary": "越谷市都市計画税条例の一部を改正する議案です。公式の議案概要には改正内容の説明は掲載されていません。",
+      "content": "越谷市都市計画税条例の一部を改正するものです。公式の市長提出議案ページの概要欄には説明が掲載されておらず、改正内容や施行日の詳細は未確認です。\n\n本議案は全員一致で原案のとおり可決されました。\n\n出典：[越谷市議会「令和5年5月臨時会 市長提出議案」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian505.html)、[「令和5年5月臨時会 会議の結果」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/giketsu/gikaikekka505.html)（2026年12月20日確認）"
+    },
+    {
+      "id": "koshigaya-2023-05-rinji2-bill-41-normal",
+      "bill_id": "koshigaya-2023-05-rinji2-bill-41",
+      "difficulty_level": "normal",
+      "title": "国民健康保険税の軽減判定所得を引き上げる案",
+      "summary": "国民健康保険税の均等割額の軽減判定所得が令和5年4月1日から引き上げられたことに伴い、本市でも軽減判定所得を引き上げる案です。公布の日から施行されます。",
+      "content": "地方税法施行令に定める国民健康保険税の均等割額の軽減判定所得が令和5年（2023年）4月1日から引き上げられたことから、低所得者層の保険税負担の軽減を図るため、本市においても軽減判定所得の引き上げを行うものです。公布の日から施行されます。\n\n本議案は全員一致で原案のとおり可決されました。\n\n出典：[越谷市議会「令和5年5月臨時会 市長提出議案」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian505.html)、[「令和5年5月臨時会 会議の結果」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/giketsu/gikaikekka505.html)（2026年12月20日確認）"
+    }
+  ]
+}
