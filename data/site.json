@@ -12,6 +12,6 @@
   "operatorDisclosure": "越谷市議会や政党の公式サイトではありません。越谷市議会の公式資料をもとに、みらい議会Liteの仕組みで有志が運営しています。",
   "dataSourceUrl": "https://github.com/mirai-gikai-saitama/koshigaya",
   "usesAI": true,
-  "updated": "2026-12-20",
+  "updated": "2026-12-21",
   "sourceCodeUrl": "https://github.com/mirai-gikai-lite/local-mirai-gikai/tree/3e4b751d5342513f54f035d9137c3fded98de580"
 }
