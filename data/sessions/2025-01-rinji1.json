@@ -5,14 +5,13 @@
     "name": "令和7年1月臨時会",
     "start_date": "2025-01-24",
     "end_date": "2025-01-24",
-    "scheduleUrl": "https://www.city.koshigaya.saitama.jp/gikai/singi/kaiki/kaiki/kaikinittei701.html",
     "schedule": [
       {
         "start": "2025-01-24",
         "label": "開会・市長提出議案の上程・質疑・討論・採決、閉会"
       }
     ],
-    "council_url": "https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian701.html"
+    "council_url": "https://www.city.koshigaya.saitama.jp/gikai/dayori/2025/227-8.html"
   },
   "bills": [
     {
@@ -22,7 +21,7 @@
       "name": "令和6年度越谷市一般会計補正予算（第8号）について",
       "status": "approved",
       "publish_status": "published",
-      "pdf_url": "https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian701.html"
+      "pdf_url": "https://www.city.koshigaya.saitama.jp/gikai/dayori/2025/227-8.html"
     }
   ],
   "bill_contents": [
@@ -32,7 +31,7 @@
       "difficulty_level": "normal",
       "title": "一般会計に15億1,000万円を追加する補正予算案",
       "summary": "令和6年度一般会計補正予算（第8号）で、補正予算額は15億1,000万円です。",
-      "content": "令和6年度越谷市一般会計補正予算（第8号）です。公式の議案概要に示された補正予算額は15億1,000万円です。議会だより227号によると、歳出の主な内容は財政調整基金への積立金や、物価高騰対応重点支援地方創生臨時交付金を活用した事業費等の追加です。\n\n議決結果は、可決です。\n\n出典：[越谷市議会「令和7年1月臨時会 市長提出議案」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian701.html)、[令和7年1月臨時会について（議会だより227号）](https://www.city.koshigaya.saitama.jp/gikai/dayori/2025/227-8.html)（2026年12月20日確認）"
+      "content": "令和6年度越谷市一般会計補正予算（第8号）です。公式の議案概要に示された補正予算額は15億1,000万円です。議会だより227号によると、歳出の主な内容は財政調整基金への積立金や、物価高騰対応重点支援地方創生臨時交付金を活用した事業費等の追加です。\n\n議決結果は、可決です。\n\n出典：[越谷市議会「令和7年1月臨時会」議会だより](https://www.city.koshigaya.saitama.jp/gikai/dayori/2025/227-8.html)、越谷市議会「令和7年1月臨時会」会議録 発言23 福田晃市長"
     }
   ]
 }

@@ -5,14 +5,13 @@
     "name": "令和6年1月臨時会",
     "start_date": "2024-01-31",
     "end_date": "2024-01-31",
-    "scheduleUrl": "https://www.city.koshigaya.saitama.jp/gikai/singi/kaiki/kaiki/kaikinittei601.html",
     "schedule": [
       {
         "start": "2024-01-31",
         "label": "開会・市長提出議案の上程・質疑・討論・採決、閉会"
       }
     ],
-    "council_url": "https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian601.html"
+    "council_url": "https://koshigaya.gijiroku.com/g07_Video_Search.asp?kaigi=41&Sflg=1&smode=1"
   },
   "bills": [
     {
@@ -22,7 +21,7 @@
       "name": "専決処分事項の承認を求めることについて(令和5年度越谷市一般会計補正予算(第8号))",
       "status": "ratified",
       "publish_status": "published",
-      "pdf_url": "https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian601.html"
+      "pdf_url": "https://koshigaya.gijiroku.com/g07_Video_Search.asp?kaigi=41&Sflg=1&smode=1"
     },
     {
       "id": "koshigaya-2024-01-rinji1-bill-2",
@@ -31,7 +30,7 @@
       "name": "仮称共同消防指令センター建設工事(建築)請負契約の締結について",
       "status": "approved",
       "publish_status": "published",
-      "pdf_url": "https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian601.html"
+      "pdf_url": "https://koshigaya.gijiroku.com/g07_Video_Search.asp?kaigi=41&Sflg=1&smode=1"
     }
   ],
   "bill_contents": [
@@ -41,7 +40,7 @@
       "difficulty_level": "normal",
       "title": "一般会計補正予算（第8号）の専決処分を承認する案",
       "summary": "令和5年度一般会計補正予算（第8号）を専決処分したことについて、議会の承認を求める議案です。",
-      "content": "補正予算額は7億5,400万円です。市長が専決処分した補正予算について、議会に報告し承認を求めるものです。専決処分の理由など詳細は、公式の議案概要には掲載されていません。\n\n本会議では全員一致により承認可決されました。\n\n出典：[越谷市議会「令和6年1月臨時会 市長提出議案」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian601.html)、[同「令和6年1月臨時会 会議の結果」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/giketsu/gikaikekka601.html)（2026年12月20日確認）"
+      "content": "補正予算額は7億5,400万円です。市長が専決処分した補正予算について、議会に報告し承認を求めるものです。物価高騰対応生活支援等給付金の支給に必要な経費について、議会を招集する時間がなかったため、市長が専決処分しました。\n\n本会議では賛成31人、反対0人で承認されました。\n\n出典：[越谷市議会「令和6年1月臨時会」本会議の録画一覧・議事日程](https://koshigaya.gijiroku.com/g07_Video_Search.asp?kaigi=41&Sflg=1&smode=1)、越谷市議会「令和6年1月臨時会」会議録 発言25 福田晃市長"
     },
     {
       "id": "koshigaya-2024-01-rinji1-bill-2-normal",
@@ -49,7 +48,7 @@
       "difficulty_level": "normal",
       "title": "共同消防指令センター建設工事（建築）の契約案",
       "summary": "仮称共同消防指令センター建設工事（建築）を8億5,800万円で契約する議案です。",
-      "content": "契約方法は総合評価一般競争入札で、契約金額は8億5,800万円、履行期限は令和8年（2026年）1月30日、契約の相手方は髙元・猪又経常建設共同企業体です。\n\n本会議では全員一致により可決されました。\n\n出典：[越谷市議会「令和6年1月臨時会 市長提出議案」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian601.html)、[同「令和6年1月臨時会 会議の結果」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/giketsu/gikaikekka601.html)（2026年12月20日確認）"
+      "content": "契約方法は総合評価一般競争入札で、契約金額は8億5,800万円、履行期限は令和8年（2026年）1月30日、契約の相手方は髙元・猪又経常建設共同企業体です。\n\n本会議では賛成31人、反対0人で原案どおり可決されました。\n\n出典：[越谷市議会「令和6年1月臨時会」本会議の録画一覧・議事日程](https://koshigaya.gijiroku.com/g07_Video_Search.asp?kaigi=41&Sflg=1&smode=1)、越谷市議会「令和6年1月臨時会」会議録 発言25 福田晃市長"
     }
   ]
 }
