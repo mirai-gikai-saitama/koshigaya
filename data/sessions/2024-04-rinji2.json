@@ -5,14 +5,13 @@
     "name": "令和6年4月臨時会",
     "start_date": "2024-04-26",
     "end_date": "2024-04-26",
-    "scheduleUrl": "https://www.city.koshigaya.saitama.jp/gikai/singi/kaiki/kaiki/kaikinittei604.html",
     "schedule": [
       {
         "start": "2024-04-26",
         "label": "開会・市長提出議案の上程・質疑・討論・採決、閉会"
       }
     ],
-    "council_url": "https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian604.html"
+    "council_url": "https://koshigaya.gijiroku.com/g07_Video_Search.asp?kaigi=43&Sflg=1&smode=1"
   },
   "bills": [
     {
@@ -22,7 +21,7 @@
       "name": "越谷市税条例の一部を改正する条例制定について",
       "status": "approved",
       "publish_status": "published",
-      "pdf_url": "https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian604.html"
+      "pdf_url": "https://koshigaya.gijiroku.com/g07_Video_Search.asp?kaigi=43&Sflg=1&smode=1"
     },
     {
       "id": "koshigaya-2024-04-rinji2-bill-58",
@@ -31,7 +30,7 @@
       "name": "越谷市都市計画税条例の一部を改正する条例制定について",
       "status": "approved",
       "publish_status": "published",
-      "pdf_url": "https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian604.html"
+      "pdf_url": "https://koshigaya.gijiroku.com/g07_Video_Search.asp?kaigi=43&Sflg=1&smode=1"
     },
     {
       "id": "koshigaya-2024-04-rinji2-bill-59",
@@ -40,7 +39,7 @@
       "name": "越谷市国民健康保険税条例の一部を改正する条例制定について",
       "status": "approved",
       "publish_status": "published",
-      "pdf_url": "https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian604.html"
+      "pdf_url": "https://koshigaya.gijiroku.com/g07_Video_Search.asp?kaigi=43&Sflg=1&smode=1"
     },
     {
       "id": "koshigaya-2024-04-rinji2-bill-60",
@@ -49,7 +48,7 @@
       "name": "令和6年度越谷市一般会計補正予算（第1号）について",
       "status": "approved",
       "publish_status": "published",
-      "pdf_url": "https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian604.html"
+      "pdf_url": "https://www.city.koshigaya.saitama.jp/kurashi_shisei/shisei/yosankessan/yosan/R06/files/hosei-gaiyou0426.pdf"
     }
   ],
   "bill_contents": [
@@ -59,15 +58,15 @@
       "difficulty_level": "normal",
       "title": "定額減税などを盛り込む市税条例の改正",
       "summary": "地方税法の改正に伴い、個人市民税の定額減税や能登半島地震に係る雑損控除の特例などを定める市税条例の改正です。",
-      "content": "地方税法の一部改正に伴い所要の改正を行うものです。個人市民税については定額減税（特別税額控除）の実施と令和6年能登半島地震災害に係る雑損控除の特例、固定資産税についてはわがまち特例による課税標準特例措置の創設に伴う特例割合の制定と新築認定長期優良住宅特例に係る申告の見直し、固定資産税・都市計画税についてはわがまち特例の特例割合の制定と土地に係る負担調整措置の延長が含まれます。公布の日から施行します。\n\n議決結果は可決です（会議の結果ページのURLを確認できなかったため、賛否の内訳は未確認です）。\n\n出典：[越谷市議会「令和6年4月臨時会 市長提出議案」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian604.html)、[越谷市議会「議会だより224号8ページ」](https://www.city.koshigaya.saitama.jp/gikai/dayori/2024/224-8.html)（2026年12月20日確認）"
+      "content": "地方税法の一部改正に伴い所要の改正を行うものです。個人市民税については定額減税（特別税額控除）の実施と令和6年能登半島地震災害に係る雑損控除の特例、固定資産税についてはわがまち特例による課税標準特例措置の創設に伴う特例割合の制定と新築認定長期優良住宅特例に係る申告の見直し、固定資産税・都市計画税についてはわがまち特例の特例割合の制定と土地に係る負担調整措置の延長が含まれます。公布の日から施行します。\n\n本会議では賛成31人、反対0人で原案どおり可決されました。\n\n出典：[越谷市議会「議会だより224号8ページ」](https://www.city.koshigaya.saitama.jp/gikai/dayori/2024/224-8.html)、[越谷市議会「令和6年4月臨時会」本会議の録画一覧・議事日程](https://koshigaya.gijiroku.com/g07_Video_Search.asp?kaigi=43&Sflg=1&smode=1)、越谷市議会「令和6年4月臨時会」会議録 発言25 福田晃市長"
     },
     {
       "id": "koshigaya-2024-04-rinji2-bill-58-normal",
       "bill_id": "koshigaya-2024-04-rinji2-bill-58",
       "difficulty_level": "normal",
       "title": "都市計画税条例の改正",
-      "summary": "地方税法の改正に伴う都市計画税条例の改正で、土地に係る負担調整措置の延長などが関係します。",
-      "content": "越谷市都市計画税条例の一部を改正するものです。この議案単独の概要は公式の議案概要表では空欄で、詳細は掲載されていません。第57号議案の概要では、固定資産税・都市計画税についてわがまち特例による課税標準特例措置の創設に伴う特例割合の制定と土地に係る負担調整措置の延長が挙げられています。\n\n議決結果は可決です（会議の結果ページのURLを確認できなかったため、賛否の内訳は未確認です）。\n\n出典：[越谷市議会「令和6年4月臨時会 市長提出議案」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian604.html)、[越谷市議会「議会だより224号8ページ」](https://www.city.koshigaya.saitama.jp/gikai/dayori/2024/224-8.html)（2026年12月20日確認）"
+      "summary": "都市計画税の課税標準の特例割合を定め、土地の負担調整措置を3年間延長する案です。",
+      "content": "一体型滞在快適性等向上事業に使う固定資産について、都市計画税の課税標準の特例割合を2分の1とします。土地の負担調整措置は令和8年度まで従来の仕組みを継続します。公布の日から施行します。\n\n本会議では賛成31人、反対0人で原案どおり可決されました。\n\n出典：[越谷市議会「議会だより224号8ページ」](https://www.city.koshigaya.saitama.jp/gikai/dayori/2024/224-8.html)、[越谷市議会「令和6年4月臨時会」本会議の録画一覧・議事日程](https://koshigaya.gijiroku.com/g07_Video_Search.asp?kaigi=43&Sflg=1&smode=1)、越谷市議会「令和6年4月臨時会」会議録 発言25 福田晃市長"
     },
     {
       "id": "koshigaya-2024-04-rinji2-bill-59-normal",
@@ -75,7 +74,7 @@
       "difficulty_level": "normal",
       "title": "国民健康保険税の均等割軽減判定所得を引き上げる条例改正",
       "summary": "低所得者層の保険税負担を軽減するため、国民健康保険税の均等割額の軽減判定所得を引き上げる条例改正です。",
-      "content": "地方税法施行令に定める国民健康保険税の均等割額の軽減判定所得が令和6年4月1日から引き上げられたことから、低所得者層の保険税負担（均等割額）の軽減を図るため、本市においても軽減判定所得の引き上げを行うものです。公布の日から施行します。\n\n議決結果は可決です（会議の結果ページのURLを確認できなかったため、賛否の内訳は未確認です）。\n\n出典：[越谷市議会「令和6年4月臨時会 市長提出議案」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian604.html)、[越谷市議会「議会だより224号8ページ」](https://www.city.koshigaya.saitama.jp/gikai/dayori/2024/224-8.html)（2026年12月20日確認）"
+      "content": "地方税法施行令に定める国民健康保険税の均等割額の軽減判定所得が引き上げられたことから、低所得者層の保険税負担（均等割額）の軽減を図るため、本市においても軽減判定所得の引き上げを行うものです。公布の日から施行します。\n\n本会議では賛成31人、反対0人で原案どおり可決されました。\n\n出典：[越谷市議会「議会だより224号8ページ」](https://www.city.koshigaya.saitama.jp/gikai/dayori/2024/224-8.html)、[越谷市議会「令和6年4月臨時会」本会議の録画一覧・議事日程](https://koshigaya.gijiroku.com/g07_Video_Search.asp?kaigi=43&Sflg=1&smode=1)、越谷市議会「令和6年4月臨時会」会議録 発言25 福田晃市長"
     },
     {
       "id": "koshigaya-2024-04-rinji2-bill-60-normal",
@@ -83,7 +82,7 @@
       "difficulty_level": "normal",
       "title": "令和6年度一般会計補正予算（第1号）30億5,200万円",
       "summary": "令和6年度一般会計に30億5,200万円を追加する補正予算です。",
-      "content": "補正予算額は30億5,200万円です。使途の詳細は公式の議案概要には掲載されていません。\n\n議決結果は可決です（会議の結果ページのURLを確認できなかったため、賛否の内訳は未確認です）。\n\n出典：[越谷市議会「令和6年4月臨時会 市長提出議案」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian604.html)、[越谷市議会「議会だより224号8ページ」](https://www.city.koshigaya.saitama.jp/gikai/dayori/2024/224-8.html)（2026年12月20日確認）"
+      "content": "一般会計に30億5,200万円を追加し、補正後の予算総額を1,187億5,200万円とします。\n\n本会議では賛成31人、反対0人で原案どおり可決されました。\n\n出典：[越谷市「一般会計補正予算（第1号）」](https://www.city.koshigaya.saitama.jp/kurashi_shisei/shisei/yosankessan/yosan/R06/files/hosei-gaiyou0426.pdf)、[越谷市議会「議会だより224号8ページ」](https://www.city.koshigaya.saitama.jp/gikai/dayori/2024/224-8.html)、[越谷市議会「令和6年4月臨時会」本会議の録画一覧・議事日程](https://koshigaya.gijiroku.com/g07_Video_Search.asp?kaigi=43&Sflg=1&smode=1)、越谷市議会「令和6年4月臨時会」会議録 発言25 福田晃市長"
     }
   ]
 }

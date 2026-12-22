@@ -5,7 +5,6 @@
     "name": "令和7年6月定例会",
     "start_date": "2025-06-02",
     "end_date": "2025-06-19",
-    "scheduleUrl": "https://www.city.koshigaya.saitama.jp/gikai/singi/kaiki/kaiki/kaikinittei706.html",
     "schedule": [
       {
         "start": "2025-06-02",
@@ -41,7 +40,7 @@
         "label": "審査結果報告・質疑・討論・採決、閉会"
       }
     ],
-    "council_url": "https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian706.html"
+    "council_url": "https://www.city.koshigaya.saitama.jp/gikai/dayori/2025/229-2-3.html"
   },
   "bills": [
     {
@@ -51,7 +50,7 @@
       "name": "越谷市教育委員会委員の任命につき同意を求めることについて",
       "status": "consented",
       "publish_status": "published",
-      "pdf_url": "https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian706.html"
+      "pdf_url": "https://www.city.koshigaya.saitama.jp/kurashi_shisei/shisei/koho/kisyakaiken/2025/files/gianngaiyou.pdf"
     },
     {
       "id": "koshigaya-2025-06-bill-51",
@@ -60,7 +59,7 @@
       "name": "人権擁護委員候補者の推薦につき意見を求めることについて",
       "status": "consented",
       "publish_status": "published",
-      "pdf_url": "https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian706.html"
+      "pdf_url": "https://www.city.koshigaya.saitama.jp/kurashi_shisei/shisei/koho/kisyakaiken/2025/files/gianngaiyou.pdf"
     },
     {
       "id": "koshigaya-2025-06-bill-52",
@@ -69,7 +68,7 @@
       "name": "越谷サンシティのあり方に関する審議会委員の委嘱につき同意を求めることについて",
       "status": "consented",
       "publish_status": "published",
-      "pdf_url": "https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian706.html"
+      "pdf_url": "https://www.city.koshigaya.saitama.jp/kurashi_shisei/shisei/koho/kisyakaiken/2025/files/gianngaiyou.pdf"
     },
     {
       "id": "koshigaya-2025-06-bill-53",
@@ -78,7 +77,7 @@
       "name": "越谷市職員の育児休業等に関する条例の一部を改正する条例制定について",
       "status": "approved",
       "publish_status": "published",
-      "pdf_url": "https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian706.html"
+      "pdf_url": "https://www.city.koshigaya.saitama.jp/kurashi_shisei/shisei/koho/kisyakaiken/2025/files/gianngaiyou.pdf"
     },
     {
       "id": "koshigaya-2025-06-bill-54",
@@ -87,7 +86,7 @@
       "name": "越谷市税条例の一部を改正する条例制定について",
       "status": "approved",
       "publish_status": "published",
-      "pdf_url": "https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian706.html"
+      "pdf_url": "https://www.city.koshigaya.saitama.jp/kurashi_shisei/shisei/koho/kisyakaiken/2025/files/gianngaiyou.pdf"
     },
     {
       "id": "koshigaya-2025-06-bill-55",
@@ -96,7 +95,7 @@
       "name": "越谷市都市計画税条例の一部を改正する条例制定について",
       "status": "approved",
       "publish_status": "published",
-      "pdf_url": "https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian706.html"
+      "pdf_url": "https://www.city.koshigaya.saitama.jp/kurashi_shisei/shisei/koho/kisyakaiken/2025/files/gianngaiyou.pdf"
     },
     {
       "id": "koshigaya-2025-06-bill-56",
@@ -105,7 +104,7 @@
       "name": "仮称越谷市消防署桜井分署建設工事（建築）請負契約の締結について",
       "status": "approved",
       "publish_status": "published",
-      "pdf_url": "https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian706.html"
+      "pdf_url": "https://www.city.koshigaya.saitama.jp/kurashi_shisei/shisei/koho/kisyakaiken/2025/files/gianngaiyou.pdf"
     },
     {
       "id": "koshigaya-2025-06-bill-57",
@@ -114,7 +113,7 @@
       "name": "仮称越谷市消防署桜井分署建設工事（電気設備）請負契約の締結について",
       "status": "approved",
       "publish_status": "published",
-      "pdf_url": "https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian706.html"
+      "pdf_url": "https://www.city.koshigaya.saitama.jp/kurashi_shisei/shisei/koho/kisyakaiken/2025/files/gianngaiyou.pdf"
     },
     {
       "id": "koshigaya-2025-06-bill-58",
@@ -123,7 +122,7 @@
       "name": "仮称越谷市消防署桜井分署建設工事（機械設備）請負契約の締結について",
       "status": "approved",
       "publish_status": "published",
-      "pdf_url": "https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian706.html"
+      "pdf_url": "https://www.city.koshigaya.saitama.jp/kurashi_shisei/shisei/koho/kisyakaiken/2025/files/gianngaiyou.pdf"
     },
     {
       "id": "koshigaya-2025-06-bill-59",
@@ -132,7 +131,7 @@
       "name": "財産の取得について（避難所用器具）",
       "status": "approved",
       "publish_status": "published",
-      "pdf_url": "https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian706.html"
+      "pdf_url": "https://www.city.koshigaya.saitama.jp/kurashi_shisei/shisei/koho/kisyakaiken/2025/files/gianngaiyou.pdf"
     },
     {
       "id": "koshigaya-2025-06-bill-60",
@@ -141,7 +140,7 @@
       "name": "財産の取得について（高規格救急自動車）",
       "status": "approved",
       "publish_status": "published",
-      "pdf_url": "https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian706.html"
+      "pdf_url": "https://www.city.koshigaya.saitama.jp/kurashi_shisei/shisei/koho/kisyakaiken/2025/files/gianngaiyou.pdf"
     },
     {
       "id": "koshigaya-2025-06-bill-61",
@@ -150,7 +149,7 @@
       "name": "財産の取得について（高度救命処置用資機材）",
       "status": "approved",
       "publish_status": "published",
-      "pdf_url": "https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian706.html"
+      "pdf_url": "https://www.city.koshigaya.saitama.jp/kurashi_shisei/shisei/koho/kisyakaiken/2025/files/gianngaiyou.pdf"
     },
     {
       "id": "koshigaya-2025-06-bill-62",
@@ -159,7 +158,7 @@
       "name": "越谷市障害者就労訓練施設設置及び管理条例の一部を改正する条例制定について",
       "status": "approved",
       "publish_status": "published",
-      "pdf_url": "https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian706.html"
+      "pdf_url": "https://www.city.koshigaya.saitama.jp/kurashi_shisei/shisei/koho/kisyakaiken/2025/files/gianngaiyou.pdf"
     },
     {
       "id": "koshigaya-2025-06-bill-63",
@@ -168,7 +167,7 @@
       "name": "防犯カメラ設置工事請負契約の締結について",
       "status": "approved",
       "publish_status": "published",
-      "pdf_url": "https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian706.html"
+      "pdf_url": "https://www.city.koshigaya.saitama.jp/kurashi_shisei/shisei/koho/kisyakaiken/2025/files/gianngaiyou.pdf"
     },
     {
       "id": "koshigaya-2025-06-bill-64",
@@ -177,7 +176,7 @@
       "name": "損害賠償額を定め和解することについて",
       "status": "approved",
       "publish_status": "published",
-      "pdf_url": "https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian706.html"
+      "pdf_url": "https://www.city.koshigaya.saitama.jp/kurashi_shisei/shisei/koho/kisyakaiken/2025/files/gianngaiyou.pdf"
     },
     {
       "id": "koshigaya-2025-06-bill-65",
@@ -186,7 +185,7 @@
       "name": "越谷市道路占用料徴収条例の一部を改正する条例制定について",
       "status": "approved",
       "publish_status": "published",
-      "pdf_url": "https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian706.html"
+      "pdf_url": "https://www.city.koshigaya.saitama.jp/kurashi_shisei/shisei/koho/kisyakaiken/2025/files/gianngaiyou.pdf"
     },
     {
       "id": "koshigaya-2025-06-bill-66",
@@ -195,7 +194,7 @@
       "name": "越谷市法定外公共物管理条例制定について",
       "status": "approved",
       "publish_status": "published",
-      "pdf_url": "https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian706.html"
+      "pdf_url": "https://www.city.koshigaya.saitama.jp/kurashi_shisei/shisei/koho/kisyakaiken/2025/files/gianngaiyou.pdf"
     },
     {
       "id": "koshigaya-2025-06-bill-67",
@@ -204,7 +203,7 @@
       "name": "旧保育所解体工事（旧大沢第一保育所外1か所）請負契約の締結について",
       "status": "approved",
       "publish_status": "published",
-      "pdf_url": "https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian706.html"
+      "pdf_url": "https://www.city.koshigaya.saitama.jp/kurashi_shisei/shisei/koho/kisyakaiken/2025/files/gianngaiyou.pdf"
     },
     {
       "id": "koshigaya-2025-06-bill-68",
@@ -213,7 +212,7 @@
       "name": "越谷市立千間台小学校校舎外壁改修工事請負契約の締結について",
       "status": "approved",
       "publish_status": "published",
-      "pdf_url": "https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian706.html"
+      "pdf_url": "https://www.city.koshigaya.saitama.jp/kurashi_shisei/shisei/koho/kisyakaiken/2025/files/gianngaiyou.pdf"
     },
     {
       "id": "koshigaya-2025-06-bill-69",
@@ -222,7 +221,7 @@
       "name": "越谷市立平方中学校校舎外壁改修工事請負契約の締結について",
       "status": "approved",
       "publish_status": "published",
-      "pdf_url": "https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian706.html"
+      "pdf_url": "https://www.city.koshigaya.saitama.jp/kurashi_shisei/shisei/koho/kisyakaiken/2025/files/gianngaiyou.pdf"
     },
     {
       "id": "koshigaya-2025-06-bill-70",
@@ -231,7 +230,7 @@
       "name": "越谷市立平方小学校校舎外壁改修工事請負契約の締結について",
       "status": "approved",
       "publish_status": "published",
-      "pdf_url": "https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian706.html"
+      "pdf_url": "https://www.city.koshigaya.saitama.jp/kurashi_shisei/shisei/koho/kisyakaiken/2025/files/gianngaiyou.pdf"
     },
     {
       "id": "koshigaya-2025-06-bill-71",
@@ -240,7 +239,7 @@
       "name": "越谷市立中学校屋内運動場等空調設備設置工事（北中学校外1校）請負契約の締結について",
       "status": "approved",
       "publish_status": "published",
-      "pdf_url": "https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian706.html"
+      "pdf_url": "https://www.city.koshigaya.saitama.jp/kurashi_shisei/shisei/koho/kisyakaiken/2025/files/gianngaiyou.pdf"
     },
     {
       "id": "koshigaya-2025-06-bill-72",
@@ -249,7 +248,7 @@
       "name": "越谷市立中学校屋内運動場等空調設備設置工事（平方中学校外1校）請負契約の締結について",
       "status": "approved",
       "publish_status": "published",
-      "pdf_url": "https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian706.html"
+      "pdf_url": "https://www.city.koshigaya.saitama.jp/kurashi_shisei/shisei/koho/kisyakaiken/2025/files/gianngaiyou.pdf"
     },
     {
       "id": "koshigaya-2025-06-bill-73",
@@ -258,7 +257,7 @@
       "name": "越谷市立中学校屋内運動場等空調設備設置工事（南中学校外1校）請負契約の締結について",
       "status": "approved",
       "publish_status": "published",
-      "pdf_url": "https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian706.html"
+      "pdf_url": "https://www.city.koshigaya.saitama.jp/kurashi_shisei/shisei/koho/kisyakaiken/2025/files/gianngaiyou.pdf"
     },
     {
       "id": "koshigaya-2025-06-bill-74",
@@ -267,7 +266,7 @@
       "name": "越谷市立西中学校屋内運動場等空調設備設置工事請負契約の締結について",
       "status": "approved",
       "publish_status": "published",
-      "pdf_url": "https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian706.html"
+      "pdf_url": "https://www.city.koshigaya.saitama.jp/kurashi_shisei/shisei/koho/kisyakaiken/2025/files/gianngaiyou.pdf"
     },
     {
       "id": "koshigaya-2025-06-bill-75",
@@ -276,7 +275,7 @@
       "name": "越谷市立小学校屋内運動場空調設備設置工事（大袋小学校外2校）請負契約の締結について",
       "status": "approved",
       "publish_status": "published",
-      "pdf_url": "https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian706.html"
+      "pdf_url": "https://www.city.koshigaya.saitama.jp/kurashi_shisei/shisei/koho/kisyakaiken/2025/files/gianngaiyou.pdf"
     },
     {
       "id": "koshigaya-2025-06-bill-76",
@@ -285,7 +284,7 @@
       "name": "越谷市立小学校屋内運動場空調設備設置工事（越ケ谷小学校外2校）請負契約の締結について",
       "status": "approved",
       "publish_status": "published",
-      "pdf_url": "https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian706.html"
+      "pdf_url": "https://www.city.koshigaya.saitama.jp/kurashi_shisei/shisei/koho/kisyakaiken/2025/files/gianngaiyou.pdf"
     },
     {
       "id": "koshigaya-2025-06-bill-77",
@@ -294,7 +293,7 @@
       "name": "越谷市立小学校屋内運動場空調設備設置工事（東越谷小学校外1校）請負契約の締結について",
       "status": "approved",
       "publish_status": "published",
-      "pdf_url": "https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian706.html"
+      "pdf_url": "https://www.city.koshigaya.saitama.jp/kurashi_shisei/shisei/koho/kisyakaiken/2025/files/gianngaiyou.pdf"
     },
     {
       "id": "koshigaya-2025-06-bill-78",
@@ -303,7 +302,7 @@
       "name": "越谷市立小学校屋内運動場空調設備設置工事（弥栄小学校外1校）請負契約の締結について",
       "status": "approved",
       "publish_status": "published",
-      "pdf_url": "https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian706.html"
+      "pdf_url": "https://www.city.koshigaya.saitama.jp/kurashi_shisei/shisei/koho/kisyakaiken/2025/files/gianngaiyou.pdf"
     },
     {
       "id": "koshigaya-2025-06-bill-79",
@@ -312,7 +311,7 @@
       "name": "議決事項の一部変更について（越谷市立小中一貫校整備PFI事業に係る特定事業契約の締結）",
       "status": "approved",
       "publish_status": "published",
-      "pdf_url": "https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian706.html"
+      "pdf_url": "https://www.city.koshigaya.saitama.jp/kurashi_shisei/shisei/koho/kisyakaiken/2025/files/gianngaiyou.pdf"
     },
     {
       "id": "koshigaya-2025-06-bill-80",
@@ -321,7 +320,7 @@
       "name": "令和7年度越谷市一般会計補正予算（第1号）について",
       "status": "approved",
       "publish_status": "published",
-      "pdf_url": "https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian706.html"
+      "pdf_url": "https://www.city.koshigaya.saitama.jp/kurashi_shisei/shisei/koho/kisyakaiken/2025/files/gianngaiyou.pdf"
     },
     {
       "id": "koshigaya-2025-06-bill-81",
@@ -330,7 +329,7 @@
       "name": "越谷市議会議員及び越谷市長の選挙における選挙運動用自動車の使用等の公営に関する条例の一部を改正する条例制定について",
       "status": "approved",
       "publish_status": "published",
-      "pdf_url": "https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian706.html"
+      "pdf_url": "https://www.city.koshigaya.saitama.jp/gikai/dayori/2025/229-2-3.html"
     },
     {
       "id": "koshigaya-2025-06-bill-82",
@@ -339,7 +338,7 @@
       "name": "越谷市監査委員の選任につき同意を求めることについて",
       "status": "consented",
       "publish_status": "published",
-      "pdf_url": "https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian706.html"
+      "pdf_url": "https://www.city.koshigaya.saitama.jp/gikai/dayori/2025/229-2-3.html"
     },
     {
       "id": "koshigaya-2025-06-bill-83",
@@ -348,7 +347,7 @@
       "name": "越谷市監査委員の選任につき同意を求めることについて",
       "status": "consented",
       "publish_status": "published",
-      "pdf_url": "https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian706.html"
+      "pdf_url": "https://www.city.koshigaya.saitama.jp/gikai/dayori/2025/229-2-3.html"
     },
     {
       "id": "koshigaya-2025-06-bill-gi4",
@@ -376,7 +375,7 @@
       "difficulty_level": "normal",
       "title": "教育委員会委員に五十畑勝己氏を任命する同意案",
       "summary": "欠員となっている教育委員会委員に、元城ノ上小学校長の五十畑勝己氏を新たに任命することへの同意を求める案です。",
-      "content": "越谷市教育委員会委員に欠員を生じているので、新たに五十畑勝己氏（元越谷市教育委員会学校教育部副参事、元越谷市立城ノ上小学校長）を委員に任命することについて、議会の同意を求めるものです。\n\n議決結果は、全員一致により同意可決です。\n\n出典：[越谷市議会「令和7年6月定例会 市長提出議案」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian706.html)、[令和7年6月定例会 会議の結果](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/giketsu/gikaikekka706.html)（2026年12月20日確認）"
+      "content": "越谷市教育委員会委員に欠員を生じているので、新たに五十畑勝己氏（元越谷市教育委員会学校教育部副参事、元越谷市立城ノ上小学校長）を委員に任命することについて、議会の同意を求めるものです。\n\n議決結果は、全員一致により同意可決です。\n\n出典：[越谷市「市長記者会見・議案概要」](https://www.city.koshigaya.saitama.jp/kurashi_shisei/shisei/koho/kisyakaiken/2025/files/gianngaiyou.pdf)、[令和7年6月定例会 会議の結果](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/giketsu/gikaikekka706.html)、[越谷市議会「令和7年6月定例会」議会だより](https://www.city.koshigaya.saitama.jp/gikai/dayori/2025/229-2-3.html)、越谷市議会「令和7年6月定例会」会議録 発言42 福田晃市長"
     },
     {
       "id": "koshigaya-2025-06-bill-51-normal",
@@ -384,7 +383,7 @@
       "difficulty_level": "normal",
       "title": "人権擁護委員候補者に大友みどり氏を推薦する意見案",
       "summary": "任期満了となる大友みどり氏を人権擁護委員候補者として推薦することへの意見を求める議案です。",
-      "content": "人権擁護委員大友みどり氏の任期が令和7年（2025年）9月30日に満了することに伴い、同氏（元越谷市立大袋小学校長）を後任委員候補者として推薦することについて、議会の意見を求めるものです。審議結果では同意可決とされています。\n\n議決結果は、全員一致により同意可決です。\n\n出典：[越谷市議会「令和7年6月定例会 市長提出議案」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian706.html)、[令和7年6月定例会 会議の結果](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/giketsu/gikaikekka706.html)（2026年12月20日確認）"
+      "content": "人権擁護委員大友みどり氏の任期が令和7年（2025年）9月30日に満了することに伴い、同氏（元越谷市立大袋小学校長）を後任委員候補者として推薦することについて、議会の意見を求めるものです。審議結果では同意可決とされています。\n\n議決結果は、全員一致により同意可決です。\n\n出典：[越谷市「市長記者会見・議案概要」](https://www.city.koshigaya.saitama.jp/kurashi_shisei/shisei/koho/kisyakaiken/2025/files/gianngaiyou.pdf)、[令和7年6月定例会 会議の結果](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/giketsu/gikaikekka706.html)、[越谷市議会「令和7年6月定例会」議会だより](https://www.city.koshigaya.saitama.jp/gikai/dayori/2025/229-2-3.html)、越谷市議会「令和7年6月定例会」会議録 発言42 福田晃市長"
     },
     {
       "id": "koshigaya-2025-06-bill-52-normal",
@@ -392,7 +391,7 @@
       "difficulty_level": "normal",
       "title": "サンシティ審議会委員に青山琢人氏を委嘱する同意案",
       "summary": "欠員となっているサンシティのあり方審議会委員に、国土交通省関東地方整備局の青山琢人氏を委嘱することへの同意案です。",
-      "content": "越谷サンシティのあり方に関する審議会委員に欠員を生じているので、新たに青山琢人氏（国土交通省関東地方整備局建政部都市整備課長、関係行政機関の職員・国の職員区分）を委員に委嘱することについて、議会の同意を求めるものです。\n\n議決結果は、全員一致により同意可決です。\n\n出典：[越谷市議会「令和7年6月定例会 市長提出議案」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian706.html)、[令和7年6月定例会 会議の結果](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/giketsu/gikaikekka706.html)（2026年12月20日確認）"
+      "content": "越谷サンシティのあり方に関する審議会委員に欠員を生じているので、新たに青山琢人氏（国土交通省関東地方整備局建政部都市整備課長、関係行政機関の職員・国の職員区分）を委員に委嘱することについて、議会の同意を求めるものです。\n\n議決結果は、全員一致により同意可決です。\n\n出典：[越谷市「市長記者会見・議案概要」](https://www.city.koshigaya.saitama.jp/kurashi_shisei/shisei/koho/kisyakaiken/2025/files/gianngaiyou.pdf)、[令和7年6月定例会 会議の結果](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/giketsu/gikaikekka706.html)、[越谷市議会「令和7年6月定例会」議会だより](https://www.city.koshigaya.saitama.jp/gikai/dayori/2025/229-2-3.html)、越谷市議会「令和7年6月定例会」会議録 発言42 福田晃市長"
     },
     {
       "id": "koshigaya-2025-06-bill-53-normal",
@@ -400,7 +399,7 @@
       "difficulty_level": "normal",
       "title": "職員の育児休業等条例を法改正に合わせて改める案",
       "summary": "地方公務員の育児休業等に関する法律の一部改正に伴い、職員の育児休業等に関する条例を改正する案です。",
-      "content": "地方公務員の育児休業等に関する法律の一部が改正されることに伴い、越谷市職員の育児休業等に関する条例について所要の改正を行うものです。公式の議案概要には改正の具体的内容や施行日は掲載されていません。\n\n議決結果は、全員一致により可決です。\n\n出典：[越谷市議会「令和7年6月定例会 市長提出議案」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian706.html)、[令和7年6月定例会 会議の結果](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/giketsu/gikaikekka706.html)（2026年12月20日確認）"
+      "content": "地方公務員の育児休業等に関する法律の一部が改正されることに伴い、越谷市職員の育児休業等に関する条例について所要の改正を行うものです。公式の議案概要には改正の具体的内容や施行日は掲載されていません。\n\n議決結果は、全員一致により可決です。\n\n出典：[越谷市「市長記者会見・議案概要」](https://www.city.koshigaya.saitama.jp/kurashi_shisei/shisei/koho/kisyakaiken/2025/files/gianngaiyou.pdf)、[令和7年6月定例会 会議の結果](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/giketsu/gikaikekka706.html)、[越谷市議会「令和7年6月定例会」議会だより](https://www.city.koshigaya.saitama.jp/gikai/dayori/2025/229-2-3.html)、越谷市議会「令和7年6月定例会」会議録 発言42 福田晃市長"
     },
     {
       "id": "koshigaya-2025-06-bill-54-normal",
@@ -408,7 +407,7 @@
       "difficulty_level": "normal",
       "title": "地方税法改正に伴う市税条例改正案",
       "summary": "地方税法の一部改正に伴い、市税条例について所要の改正を行う案です。",
-      "content": "地方税法の一部改正に伴い、越谷市税条例について所要の改正を行うものです。公式の議案概要には改正の具体的内容や施行日は掲載されていません。\n\n議決結果は、全員一致により可決です。\n\n出典：[越谷市議会「令和7年6月定例会 市長提出議案」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian706.html)、[令和7年6月定例会 会議の結果](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/giketsu/gikaikekka706.html)（2026年12月20日確認）"
+      "content": "地方税法の一部改正に伴い、越谷市税条例について所要の改正を行うものです。公式の議案概要には改正の具体的内容や施行日は掲載されていません。\n\n議決結果は、全員一致により可決です。\n\n出典：[越谷市「市長記者会見・議案概要」](https://www.city.koshigaya.saitama.jp/kurashi_shisei/shisei/koho/kisyakaiken/2025/files/gianngaiyou.pdf)、[令和7年6月定例会 会議の結果](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/giketsu/gikaikekka706.html)、[越谷市議会「令和7年6月定例会」議会だより](https://www.city.koshigaya.saitama.jp/gikai/dayori/2025/229-2-3.html)、越谷市議会「令和7年6月定例会」会議録 発言42 福田晃市長"
     },
     {
       "id": "koshigaya-2025-06-bill-55-normal",
@@ -416,7 +415,7 @@
       "difficulty_level": "normal",
       "title": "都市計画税の課税標準特例見直しに伴う条文整備案",
       "summary": "地方税法改正に伴い、都市計画税の課税標準特例措置の見直しに係る条文整備を行う案です。",
-      "content": "地方税法の一部が改正されたことに伴い、都市計画税の課税標準特例措置の見直しに係る条文整備を行うものです。公布の日から施行されます。\n\n議決結果は、全員一致により可決です。\n\n出典：[越谷市議会「令和7年6月定例会 市長提出議案」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian706.html)、[令和7年6月定例会 会議の結果](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/giketsu/gikaikekka706.html)（2026年12月20日確認）"
+      "content": "地方税法の一部が改正されたことに伴い、都市計画税の課税標準特例措置の見直しに係る条文整備を行うものです。公布の日から施行されます。\n\n議決結果は、全員一致により可決です。\n\n出典：[越谷市「市長記者会見・議案概要」](https://www.city.koshigaya.saitama.jp/kurashi_shisei/shisei/koho/kisyakaiken/2025/files/gianngaiyou.pdf)、[令和7年6月定例会 会議の結果](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/giketsu/gikaikekka706.html)、[越谷市議会「令和7年6月定例会」議会だより](https://www.city.koshigaya.saitama.jp/gikai/dayori/2025/229-2-3.html)、越谷市議会「令和7年6月定例会」会議録 発言42 福田晃市長"
     },
     {
       "id": "koshigaya-2025-06-bill-56-normal",
@@ -424,7 +423,7 @@
       "difficulty_level": "normal",
       "title": "消防署桜井分署建設工事（建築）を11億5,500万円で契約する案",
       "summary": "仮称消防署桜井分署建設工事（建築）を、髙元・猪又経常建設共同企業体と11億5,500万円で契約する案です。",
-      "content": "仮称越谷市消防署桜井分署建設工事（建築）の請負契約を締結するものです。契約の方法は総合評価一般競争入札、契約金額は11億5,500万円、履行期限は令和9年（2027年）2月26日、相手方は髙元・猪又経常建設共同企業体です。\n\n議決結果は、全員一致により可決です。\n\n出典：[越谷市議会「令和7年6月定例会 市長提出議案」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian706.html)、[令和7年6月定例会 会議の結果](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/giketsu/gikaikekka706.html)（2026年12月20日確認）"
+      "content": "仮称越谷市消防署桜井分署建設工事（建築）の請負契約を締結するものです。契約の方法は総合評価一般競争入札、契約金額は11億5,500万円、履行期限は令和9年（2027年）2月26日、相手方は髙元・猪又経常建設共同企業体です。\n\n議決結果は、全員一致により可決です。\n\n出典：[越谷市「市長記者会見・議案概要」](https://www.city.koshigaya.saitama.jp/kurashi_shisei/shisei/koho/kisyakaiken/2025/files/gianngaiyou.pdf)、[令和7年6月定例会 会議の結果](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/giketsu/gikaikekka706.html)、[越谷市議会「令和7年6月定例会」議会だより](https://www.city.koshigaya.saitama.jp/gikai/dayori/2025/229-2-3.html)、越谷市議会「令和7年6月定例会」会議録 発言42 福田晃市長"
     },
     {
       "id": "koshigaya-2025-06-bill-57-normal",
@@ -432,7 +431,7 @@
       "difficulty_level": "normal",
       "title": "消防署桜井分署建設工事（電気設備）を2億240万円で契約する案",
       "summary": "仮称消防署桜井分署建設工事（電気設備）を、村川電気工業株式会社と2億240万円で契約する案です。",
-      "content": "仮称越谷市消防署桜井分署建設工事（電気設備）の請負契約を締結するものです。契約の方法は総合評価一般競争入札、契約金額は2億240万円、履行期限は令和9年（2027年）2月26日、相手方は村川電気工業株式会社です。\n\n議決結果は、全員一致により可決です。\n\n出典：[越谷市議会「令和7年6月定例会 市長提出議案」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian706.html)、[令和7年6月定例会 会議の結果](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/giketsu/gikaikekka706.html)（2026年12月20日確認）"
+      "content": "仮称越谷市消防署桜井分署建設工事（電気設備）の請負契約を締結するものです。契約の方法は総合評価一般競争入札、契約金額は2億240万円、履行期限は令和9年（2027年）2月26日、相手方は村川電気工業株式会社です。\n\n議決結果は、全員一致により可決です。\n\n出典：[越谷市「市長記者会見・議案概要」](https://www.city.koshigaya.saitama.jp/kurashi_shisei/shisei/koho/kisyakaiken/2025/files/gianngaiyou.pdf)、[令和7年6月定例会 会議の結果](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/giketsu/gikaikekka706.html)、[越谷市議会「令和7年6月定例会」議会だより](https://www.city.koshigaya.saitama.jp/gikai/dayori/2025/229-2-3.html)、越谷市議会「令和7年6月定例会」会議録 発言42 福田晃市長"
     },
     {
       "id": "koshigaya-2025-06-bill-58-normal",
@@ -440,7 +439,7 @@
       "difficulty_level": "normal",
       "title": "消防署桜井分署建設工事（機械設備）を1億7,655万円で契約する案",
       "summary": "仮称消防署桜井分署建設工事（機械設備）を、株式会社ナカノヤと1億7,655万円で契約する案です。",
-      "content": "仮称越谷市消防署桜井分署建設工事（機械設備）の請負契約を締結するものです。契約の方法は総合評価一般競争入札、契約金額は1億7,655万円、履行期限は令和9年（2027年）2月26日、相手方は株式会社ナカノヤです。\n\n議決結果は、全員一致により可決です。\n\n出典：[越谷市議会「令和7年6月定例会 市長提出議案」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian706.html)、[令和7年6月定例会 会議の結果](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/giketsu/gikaikekka706.html)（2026年12月20日確認）"
+      "content": "仮称越谷市消防署桜井分署建設工事（機械設備）の請負契約を締結するものです。契約の方法は総合評価一般競争入札、契約金額は1億7,655万円、履行期限は令和9年（2027年）2月26日、相手方は株式会社ナカノヤです。\n\n議決結果は、全員一致により可決です。\n\n出典：[越谷市「市長記者会見・議案概要」](https://www.city.koshigaya.saitama.jp/kurashi_shisei/shisei/koho/kisyakaiken/2025/files/gianngaiyou.pdf)、[令和7年6月定例会 会議の結果](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/giketsu/gikaikekka706.html)、[越谷市議会「令和7年6月定例会」議会だより](https://www.city.koshigaya.saitama.jp/gikai/dayori/2025/229-2-3.html)、越谷市議会「令和7年6月定例会」会議録 発言42 福田晃市長"
     },
     {
       "id": "koshigaya-2025-06-bill-59-normal",
@@ -448,7 +447,7 @@
       "difficulty_level": "normal",
       "title": "避難所用器具を4,844万5,485円で取得する案",
       "summary": "避難所用器具を、株式会社サイボウから4,844万5,485円で取得する議案です。",
-      "content": "避難所用器具を取得するものです。取得価格は4,844万5,485円、契約の相手方は株式会社サイボウです。公式の議案概要には器具の内訳は掲載されていません。\n\n議決結果は、全員一致により可決です。\n\n出典：[越谷市議会「令和7年6月定例会 市長提出議案」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian706.html)、[令和7年6月定例会 会議の結果](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/giketsu/gikaikekka706.html)（2026年12月20日確認）"
+      "content": "避難所用器具を取得するものです。取得価格は4,844万5,485円、契約の相手方は株式会社サイボウです。公式の議案概要には器具の内訳は掲載されていません。\n\n議決結果は、全員一致により可決です。\n\n出典：[越谷市「市長記者会見・議案概要」](https://www.city.koshigaya.saitama.jp/kurashi_shisei/shisei/koho/kisyakaiken/2025/files/gianngaiyou.pdf)、[令和7年6月定例会 会議の結果](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/giketsu/gikaikekka706.html)、[越谷市議会「令和7年6月定例会」議会だより](https://www.city.koshigaya.saitama.jp/gikai/dayori/2025/229-2-3.html)、越谷市議会「令和7年6月定例会」会議録 発言42 福田晃市長"
     },
     {
       "id": "koshigaya-2025-06-bill-60-normal",
@@ -456,7 +455,7 @@
       "difficulty_level": "normal",
       "title": "高規格救急自動車2台を3,733万4,000円で取得する案",
       "summary": "高規格救急自動車2台を、日産プリンス埼玉販売株式会社から3,733万4,000円で取得する案です。",
-      "content": "高規格救急自動車2台を取得するものです。取得価格は3,733万4,000円、契約の相手方は日産プリンス埼玉販売株式会社法人営業部です。\n\n議決結果は、全員一致により可決です。\n\n出典：[越谷市議会「令和7年6月定例会 市長提出議案」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian706.html)、[令和7年6月定例会 会議の結果](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/giketsu/gikaikekka706.html)（2026年12月20日確認）"
+      "content": "高規格救急自動車2台を取得するものです。取得価格は3,733万4,000円、契約の相手方は日産プリンス埼玉販売株式会社法人営業部です。\n\n議決結果は、全員一致により可決です。\n\n出典：[越谷市「市長記者会見・議案概要」](https://www.city.koshigaya.saitama.jp/kurashi_shisei/shisei/koho/kisyakaiken/2025/files/gianngaiyou.pdf)、[令和7年6月定例会 会議の結果](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/giketsu/gikaikekka706.html)、[越谷市議会「令和7年6月定例会」議会だより](https://www.city.koshigaya.saitama.jp/gikai/dayori/2025/229-2-3.html)、越谷市議会「令和7年6月定例会」会議録 発言42 福田晃市長"
     },
     {
       "id": "koshigaya-2025-06-bill-61-normal",
@@ -464,7 +463,7 @@
       "difficulty_level": "normal",
       "title": "高度救命処置用資機材2台分を3,076万7,000円で取得する案",
       "summary": "高度救命処置用資機材2台分を、日本船舶薬品株式会社関東営業所から3,076万7,000円で取得する案です。",
-      "content": "高度救命処置用資機材2台分を取得するものです。取得価格は3,076万7,000円、契約の相手方は日本船舶薬品株式会社関東営業所です。\n\n議決結果は、全員一致により可決です。\n\n出典：[越谷市議会「令和7年6月定例会 市長提出議案」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian706.html)、[令和7年6月定例会 会議の結果](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/giketsu/gikaikekka706.html)（2026年12月20日確認）"
+      "content": "高度救命処置用資機材2台分を取得するものです。取得価格は3,076万7,000円、契約の相手方は日本船舶薬品株式会社関東営業所です。\n\n議決結果は、全員一致により可決です。\n\n出典：[越谷市「市長記者会見・議案概要」](https://www.city.koshigaya.saitama.jp/kurashi_shisei/shisei/koho/kisyakaiken/2025/files/gianngaiyou.pdf)、[令和7年6月定例会 会議の結果](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/giketsu/gikaikekka706.html)、[越谷市議会「令和7年6月定例会」議会だより](https://www.city.koshigaya.saitama.jp/gikai/dayori/2025/229-2-3.html)、越谷市議会「令和7年6月定例会」会議録 発言42 福田晃市長"
     },
     {
       "id": "koshigaya-2025-06-bill-62-normal",
@@ -472,7 +471,7 @@
       "difficulty_level": "normal",
       "title": "障害者就労訓練施設の業務に「就労選択支援」を追加する案",
       "summary": "障害者総合支援法の改正に伴い、障害者就労訓練施設の業務に「就労選択支援」を追加する条例改正案です。",
-      "content": "障害者の日常生活及び社会生活を総合的に支援するための法律の一部が改正されることに伴い、越谷市障害者就労訓練施設の業務において「就労選択支援」を追加するものです。令和8年（2026年）4月1日から施行されます。\n\n議決結果は、全員一致により可決です。\n\n出典：[越谷市議会「令和7年6月定例会 市長提出議案」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian706.html)、[令和7年6月定例会 会議の結果](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/giketsu/gikaikekka706.html)（2026年12月20日確認）"
+      "content": "障害者の日常生活及び社会生活を総合的に支援するための法律の一部が改正されることに伴い、越谷市障害者就労訓練施設の業務において「就労選択支援」を追加するものです。令和8年（2026年）4月1日から施行されます。\n\n議決結果は、全員一致により可決です。\n\n出典：[越谷市「市長記者会見・議案概要」](https://www.city.koshigaya.saitama.jp/kurashi_shisei/shisei/koho/kisyakaiken/2025/files/gianngaiyou.pdf)、[令和7年6月定例会 会議の結果](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/giketsu/gikaikekka706.html)、[越谷市議会「令和7年6月定例会」議会だより](https://www.city.koshigaya.saitama.jp/gikai/dayori/2025/229-2-3.html)、越谷市議会「令和7年6月定例会」会議録 発言42 福田晃市長"
     },
     {
       "id": "koshigaya-2025-06-bill-63-normal",
@@ -480,7 +479,7 @@
       "difficulty_level": "normal",
       "title": "街頭防犯カメラ300か所の設置工事を1億8,378万8,000円で契約する案",
       "summary": "市内全域300か所への街頭防犯カメラ設置工事を、太洋電設工業株式会社と1億8,378万8,000円で契約する案です。",
-      "content": "防犯カメラ設置工事の請負契約を締結するものです。契約の方法は一般競争入札、契約金額は1億8,378万8,000円、履行期限は令和8年（2026年）3月13日、相手方は太洋電設工業株式会社です。工事箇所は市内全域300か所です。\n\n議決結果は、全員一致により可決です。\n\n出典：[越谷市議会「令和7年6月定例会 市長提出議案」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian706.html)、[令和7年6月定例会 会議の結果](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/giketsu/gikaikekka706.html)（2026年12月20日確認）"
+      "content": "防犯カメラ設置工事の請負契約を締結するものです。契約の方法は一般競争入札、契約金額は1億8,378万8,000円、履行期限は令和8年（2026年）3月13日、相手方は太洋電設工業株式会社です。工事箇所は市内全域300か所です。\n\n議決結果は、全員一致により可決です。\n\n出典：[越谷市「市長記者会見・議案概要」](https://www.city.koshigaya.saitama.jp/kurashi_shisei/shisei/koho/kisyakaiken/2025/files/gianngaiyou.pdf)、[令和7年6月定例会 会議の結果](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/giketsu/gikaikekka706.html)、[越谷市議会「令和7年6月定例会」議会だより](https://www.city.koshigaya.saitama.jp/gikai/dayori/2025/229-2-3.html)、越谷市議会「令和7年6月定例会」会議録 発言42 福田晃市長"
     },
     {
       "id": "koshigaya-2025-06-bill-64-normal",
@@ -488,7 +487,7 @@
       "difficulty_level": "normal",
       "title": "交通事故の損害賠償額を定めて和解する案",
       "summary": "令和7年6月定例会に提案された、交通事故に関して損害賠償額を定め、和解する議案です。",
-      "content": "交通事故に関し損害賠償額を定め、和解するものです。公式の議案概要には、事故の内容や賠償額、相手方は掲載されていません。\n\n議決結果は、全員一致により可決です。\n\n出典：[越谷市議会「令和7年6月定例会 市長提出議案」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian706.html)、[令和7年6月定例会 会議の結果](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/giketsu/gikaikekka706.html)（2026年12月20日確認）"
+      "content": "交通事故に関し損害賠償額を定め、和解するものです。公式の議案概要には、事故の内容や賠償額、相手方は掲載されていません。\n\n議決結果は、全員一致により可決です。\n\n出典：[越谷市「市長記者会見・議案概要」](https://www.city.koshigaya.saitama.jp/kurashi_shisei/shisei/koho/kisyakaiken/2025/files/gianngaiyou.pdf)、[令和7年6月定例会 会議の結果](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/giketsu/gikaikekka706.html)、[越谷市議会「令和7年6月定例会」議会だより](https://www.city.koshigaya.saitama.jp/gikai/dayori/2025/229-2-3.html)、越谷市議会「令和7年6月定例会」会議録 発言42 福田晃市長"
     },
     {
       "id": "koshigaya-2025-06-bill-65-normal",
@@ -496,7 +495,7 @@
       "difficulty_level": "normal",
       "title": "自転車等駐車器具の道路占用料を定める条例改正案",
       "summary": "自転車等駐車器具に係る道路占用料の額を定める条例改正案です。施行は令和8年4月1日です。",
-      "content": "自転車等駐車器具に係る占用料の額を定めるものです。令和8年（2026年）4月1日から施行されます。公式の議案概要には占用料の金額は掲載されていません。\n\n議決結果は、全員一致により可決です。\n\n出典：[越谷市議会「令和7年6月定例会 市長提出議案」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian706.html)、[令和7年6月定例会 会議の結果](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/giketsu/gikaikekka706.html)（2026年12月20日確認）"
+      "content": "自転車等駐車器具に係る占用料の額を定めるものです。令和8年（2026年）4月1日から施行されます。公式の議案概要には占用料の金額は掲載されていません。\n\n議決結果は、全員一致により可決です。\n\n出典：[越谷市「市長記者会見・議案概要」](https://www.city.koshigaya.saitama.jp/kurashi_shisei/shisei/koho/kisyakaiken/2025/files/gianngaiyou.pdf)、[令和7年6月定例会 会議の結果](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/giketsu/gikaikekka706.html)、[越谷市議会「令和7年6月定例会」議会だより](https://www.city.koshigaya.saitama.jp/gikai/dayori/2025/229-2-3.html)、越谷市議会「令和7年6月定例会」会議録 発言42 福田晃市長"
     },
     {
       "id": "koshigaya-2025-06-bill-66-normal",
@@ -504,7 +503,7 @@
       "difficulty_level": "normal",
       "title": "法定外公共物管理条例を新たに制定する案",
       "summary": "法定外公共物の保全と適正な管理を図るため、管理に必要な事項を定める条例を制定する案です。",
-      "content": "法定外公共物の管理に関し必要な事項を定めることにより、その保全及び適正な管理を図ることを目的として、越谷市法定外公共物管理条例を制定するものです。令和8年（2026年）4月1日から施行されます。\n\n議決結果は、全員一致により可決です。\n\n出典：[越谷市議会「令和7年6月定例会 市長提出議案」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian706.html)、[令和7年6月定例会 会議の結果](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/giketsu/gikaikekka706.html)（2026年12月20日確認）"
+      "content": "法定外公共物の管理に関し必要な事項を定めることにより、その保全及び適正な管理を図ることを目的として、越谷市法定外公共物管理条例を制定するものです。令和8年（2026年）4月1日から施行されます。\n\n議決結果は、全員一致により可決です。\n\n出典：[越谷市「市長記者会見・議案概要」](https://www.city.koshigaya.saitama.jp/kurashi_shisei/shisei/koho/kisyakaiken/2025/files/gianngaiyou.pdf)、[令和7年6月定例会 会議の結果](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/giketsu/gikaikekka706.html)、[越谷市議会「令和7年6月定例会」議会だより](https://www.city.koshigaya.saitama.jp/gikai/dayori/2025/229-2-3.html)、越谷市議会「令和7年6月定例会」会議録 発言42 福田晃市長"
     },
     {
       "id": "koshigaya-2025-06-bill-67-normal",
@@ -512,7 +511,7 @@
       "difficulty_level": "normal",
       "title": "旧大沢第一保育所外1か所の解体工事を3億3,000万円で契約する案",
       "summary": "旧保育所解体工事（旧大沢第一保育所外1か所）を、髙元建設株式会社と3億3,000万円で契約する案です。",
-      "content": "旧保育所解体工事（旧大沢第一保育所外1か所）の請負契約を締結するものです。契約の方法は総合評価一般競争入札、契約金額は3億3,000万円、履行期限は令和8年（2026年）3月13日、相手方は髙元建設株式会社です。\n\n議決結果は、全員一致により可決です。\n\n出典：[越谷市議会「令和7年6月定例会 市長提出議案」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian706.html)、[令和7年6月定例会 会議の結果](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/giketsu/gikaikekka706.html)（2026年12月20日確認）"
+      "content": "旧保育所解体工事（旧大沢第一保育所外1か所）の請負契約を締結するものです。契約の方法は総合評価一般競争入札、契約金額は3億3,000万円、履行期限は令和8年（2026年）3月13日、相手方は髙元建設株式会社です。\n\n議決結果は、全員一致により可決です。\n\n出典：[越谷市「市長記者会見・議案概要」](https://www.city.koshigaya.saitama.jp/kurashi_shisei/shisei/koho/kisyakaiken/2025/files/gianngaiyou.pdf)、[令和7年6月定例会 会議の結果](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/giketsu/gikaikekka706.html)、[越谷市議会「令和7年6月定例会」議会だより](https://www.city.koshigaya.saitama.jp/gikai/dayori/2025/229-2-3.html)、越谷市議会「令和7年6月定例会」会議録 発言42 福田晃市長"
     },
     {
       "id": "koshigaya-2025-06-bill-68-normal",
@@ -520,7 +519,7 @@
       "difficulty_level": "normal",
       "title": "千間台小学校校舎外壁改修工事を2億5,410万円で契約する案",
       "summary": "千間台小学校校舎外壁改修工事（5,241.00平方メートル）を、株式会社豊田工務店と2億5,410万円で契約する案です。",
-      "content": "越谷市立千間台小学校校舎外壁改修工事の請負契約を締結するものです。契約の方法は総合評価一般競争入札、契約金額は2億5,410万円、履行期限は令和9年（2027年）2月26日、相手方は株式会社豊田工務店です。工事内容は外壁及び軒裏改修5,241.00平方メートルです。\n\n議決結果は、全員一致により可決です。\n\n出典：[越谷市議会「令和7年6月定例会 市長提出議案」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian706.html)、[令和7年6月定例会 会議の結果](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/giketsu/gikaikekka706.html)（2026年12月20日確認）"
+      "content": "越谷市立千間台小学校校舎外壁改修工事の請負契約を締結するものです。契約の方法は総合評価一般競争入札、契約金額は2億5,410万円、履行期限は令和9年（2027年）2月26日、相手方は株式会社豊田工務店です。工事内容は外壁及び軒裏改修5,241.00平方メートルです。\n\n議決結果は、全員一致により可決です。\n\n出典：[越谷市「市長記者会見・議案概要」](https://www.city.koshigaya.saitama.jp/kurashi_shisei/shisei/koho/kisyakaiken/2025/files/gianngaiyou.pdf)、[令和7年6月定例会 会議の結果](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/giketsu/gikaikekka706.html)、[越谷市議会「令和7年6月定例会」議会だより](https://www.city.koshigaya.saitama.jp/gikai/dayori/2025/229-2-3.html)、越谷市議会「令和7年6月定例会」会議録 発言42 福田晃市長"
     },
     {
       "id": "koshigaya-2025-06-bill-69-normal",
@@ -528,7 +527,7 @@
       "difficulty_level": "normal",
       "title": "平方中学校校舎外壁改修工事を2億3,650万円で契約する案",
       "summary": "平方中学校校舎外壁改修工事（4,733.00平方メートル）を、有限会社大熊建設と2億3,650万円で契約する案です。",
-      "content": "越谷市立平方中学校校舎外壁改修工事の請負契約を締結するものです。契約の方法は総合評価一般競争入札、契約金額は2億3,650万円、履行期限は令和9年（2027年）2月26日、相手方は有限会社大熊建設です。工事内容は外壁及び軒裏改修4,733.00平方メートルです。\n\n議決結果は、全員一致により可決です。\n\n出典：[越谷市議会「令和7年6月定例会 市長提出議案」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian706.html)、[令和7年6月定例会 会議の結果](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/giketsu/gikaikekka706.html)（2026年12月20日確認）"
+      "content": "越谷市立平方中学校校舎外壁改修工事の請負契約を締結するものです。契約の方法は総合評価一般競争入札、契約金額は2億3,650万円、履行期限は令和9年（2027年）2月26日、相手方は有限会社大熊建設です。工事内容は外壁及び軒裏改修4,733.00平方メートルです。\n\n議決結果は、全員一致により可決です。\n\n出典：[越谷市「市長記者会見・議案概要」](https://www.city.koshigaya.saitama.jp/kurashi_shisei/shisei/koho/kisyakaiken/2025/files/gianngaiyou.pdf)、[令和7年6月定例会 会議の結果](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/giketsu/gikaikekka706.html)、[越谷市議会「令和7年6月定例会」議会だより](https://www.city.koshigaya.saitama.jp/gikai/dayori/2025/229-2-3.html)、越谷市議会「令和7年6月定例会」会議録 発言42 福田晃市長"
     },
     {
       "id": "koshigaya-2025-06-bill-70-normal",
@@ -536,7 +535,7 @@
       "difficulty_level": "normal",
       "title": "平方小学校校舎外壁改修工事を2億702万円で契約する案",
       "summary": "平方小学校校舎外壁改修工事（4,164.00平方メートル）を、株式会社山下工務店と2億702万円で契約する案です。",
-      "content": "越谷市立平方小学校校舎外壁改修工事の請負契約を締結するものです。契約の方法は総合評価一般競争入札、契約金額は2億702万円、履行期限は令和9年（2027年）2月26日、相手方は株式会社山下工務店です。工事内容は外壁及び軒裏改修4,164.00平方メートルです。\n\n議決結果は、全員一致により可決です。\n\n出典：[越谷市議会「令和7年6月定例会 市長提出議案」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian706.html)、[令和7年6月定例会 会議の結果](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/giketsu/gikaikekka706.html)（2026年12月20日確認）"
+      "content": "越谷市立平方小学校校舎外壁改修工事の請負契約を締結するものです。契約の方法は総合評価一般競争入札、契約金額は2億702万円、履行期限は令和9年（2027年）2月26日、相手方は株式会社山下工務店です。工事内容は外壁及び軒裏改修4,164.00平方メートルです。\n\n議決結果は、全員一致により可決です。\n\n出典：[越谷市「市長記者会見・議案概要」](https://www.city.koshigaya.saitama.jp/kurashi_shisei/shisei/koho/kisyakaiken/2025/files/gianngaiyou.pdf)、[令和7年6月定例会 会議の結果](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/giketsu/gikaikekka706.html)、[越谷市議会「令和7年6月定例会」議会だより](https://www.city.koshigaya.saitama.jp/gikai/dayori/2025/229-2-3.html)、越谷市議会「令和7年6月定例会」会議録 発言42 福田晃市長"
     },
     {
       "id": "koshigaya-2025-06-bill-71-normal",
@@ -544,7 +543,7 @@
       "difficulty_level": "normal",
       "title": "北中・千間台中の屋内運動場等空調設置工事を3億8,610万円で契約する案",
       "summary": "北中学校と千間台中学校の屋内運動場・柔剣道場への空調設備設置工事を、株式会社ナカノヤと3億8,610万円で契約する案です。",
-      "content": "越谷市立中学校屋内運動場等空調設備設置工事（北中学校外1校）の請負契約を締結するものです。契約の方法は一般競争入札、契約金額は3億8,610万円、履行期限は令和8年（2026年）3月25日、相手方は株式会社ナカノヤです。対象は北中学校・千間台中学校の屋内運動場と柔剣道場で、冷暖房設備、災害用照明設備、災害用コンセントを設置します。\n\n議決結果は、全員一致により可決です。\n\n出典：[越谷市議会「令和7年6月定例会 市長提出議案」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian706.html)、[令和7年6月定例会 会議の結果](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/giketsu/gikaikekka706.html)（2026年12月20日確認）"
+      "content": "越谷市立中学校屋内運動場等空調設備設置工事（北中学校外1校）の請負契約を締結するものです。契約の方法は一般競争入札、契約金額は3億8,610万円、履行期限は令和8年（2026年）3月25日、相手方は株式会社ナカノヤです。対象は北中学校・千間台中学校の屋内運動場と柔剣道場で、冷暖房設備、災害用照明設備、災害用コンセントを設置します。\n\n議決結果は、全員一致により可決です。\n\n出典：[越谷市「市長記者会見・議案概要」](https://www.city.koshigaya.saitama.jp/kurashi_shisei/shisei/koho/kisyakaiken/2025/files/gianngaiyou.pdf)、[令和7年6月定例会 会議の結果](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/giketsu/gikaikekka706.html)、[越谷市議会「令和7年6月定例会」議会だより](https://www.city.koshigaya.saitama.jp/gikai/dayori/2025/229-2-3.html)、越谷市議会「令和7年6月定例会」会議録 発言42 福田晃市長"
     },
     {
       "id": "koshigaya-2025-06-bill-72-normal",
@@ -552,7 +551,7 @@
       "difficulty_level": "normal",
       "title": "平方中・新栄中の屋内運動場等空調設置工事を3億7,158万円で契約する案",
       "summary": "平方中学校と新栄中学校の屋内運動場・柔剣道場への空調設備設置工事を、株式会社ナカノヤと3億7,158万円で契約する案です。",
-      "content": "越谷市立中学校屋内運動場等空調設備設置工事（平方中学校外1校）の請負契約を締結するものです。契約の方法は一般競争入札、契約金額は3億7,158万円、履行期限は令和8年（2026年）3月25日、相手方は株式会社ナカノヤです。対象は平方中学校・新栄中学校の屋内運動場と柔剣道場です。\n\n議決結果は、全員一致により可決です。\n\n出典：[越谷市議会「令和7年6月定例会 市長提出議案」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian706.html)、[令和7年6月定例会 会議の結果](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/giketsu/gikaikekka706.html)（2026年12月20日確認）"
+      "content": "越谷市立中学校屋内運動場等空調設備設置工事（平方中学校外1校）の請負契約を締結するものです。契約の方法は一般競争入札、契約金額は3億7,158万円、履行期限は令和8年（2026年）3月25日、相手方は株式会社ナカノヤです。対象は平方中学校・新栄中学校の屋内運動場と柔剣道場です。\n\n議決結果は、全員一致により可決です。\n\n出典：[越谷市「市長記者会見・議案概要」](https://www.city.koshigaya.saitama.jp/kurashi_shisei/shisei/koho/kisyakaiken/2025/files/gianngaiyou.pdf)、[令和7年6月定例会 会議の結果](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/giketsu/gikaikekka706.html)、[越谷市議会「令和7年6月定例会」議会だより](https://www.city.koshigaya.saitama.jp/gikai/dayori/2025/229-2-3.html)、越谷市議会「令和7年6月定例会」会議録 発言42 福田晃市長"
     },
     {
       "id": "koshigaya-2025-06-bill-73-normal",
@@ -560,7 +559,7 @@
       "difficulty_level": "normal",
       "title": "南中・大相模中の屋内運動場等空調設置工事を3億1,130万円で契約する案",
       "summary": "南中学校と大相模中学校の屋内運動場等への空調設備設置工事を、株式会社新興設備と3億1,130万円で契約する案です。",
-      "content": "越谷市立中学校屋内運動場等空調設備設置工事（南中学校外1校）の請負契約を締結するものです。契約の方法は一般競争入札、契約金額は3億1,130万円、履行期限は令和8年（2026年）3月25日、相手方は株式会社新興設備です。対象は南中学校屋内運動場と大相模中学校屋内運動場・柔剣道場です。\n\n議決結果は、全員一致により可決です。\n\n出典：[越谷市議会「令和7年6月定例会 市長提出議案」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian706.html)、[令和7年6月定例会 会議の結果](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/giketsu/gikaikekka706.html)（2026年12月20日確認）"
+      "content": "越谷市立中学校屋内運動場等空調設備設置工事（南中学校外1校）の請負契約を締結するものです。契約の方法は一般競争入札、契約金額は3億1,130万円、履行期限は令和8年（2026年）3月25日、相手方は株式会社新興設備です。対象は南中学校屋内運動場と大相模中学校屋内運動場・柔剣道場です。\n\n議決結果は、全員一致により可決です。\n\n出典：[越谷市「市長記者会見・議案概要」](https://www.city.koshigaya.saitama.jp/kurashi_shisei/shisei/koho/kisyakaiken/2025/files/gianngaiyou.pdf)、[令和7年6月定例会 会議の結果](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/giketsu/gikaikekka706.html)、[越谷市議会「令和7年6月定例会」議会だより](https://www.city.koshigaya.saitama.jp/gikai/dayori/2025/229-2-3.html)、越谷市議会「令和7年6月定例会」会議録 発言42 福田晃市長"
     },
     {
       "id": "koshigaya-2025-06-bill-74-normal",
@@ -568,7 +567,7 @@
       "difficulty_level": "normal",
       "title": "西中学校屋内運動場等空調設置工事を2億430万6,300円で契約する案",
       "summary": "西中学校の屋内運動場・柔剣道場への空調設備設置工事を、株式会社協和設備と2億430万6,300円で契約する案です。",
-      "content": "越谷市立西中学校屋内運動場等空調設備設置工事の請負契約を締結するものです。契約の方法は一般競争入札、契約金額は2億430万6,300円、履行期限は令和8年（2026年）3月25日、相手方は株式会社協和設備です。対象は西中学校屋内運動場・柔剣道場です。\n\n議決結果は、全員一致により可決です。\n\n出典：[越谷市議会「令和7年6月定例会 市長提出議案」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian706.html)、[令和7年6月定例会 会議の結果](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/giketsu/gikaikekka706.html)（2026年12月20日確認）"
+      "content": "越谷市立西中学校屋内運動場等空調設備設置工事の請負契約を締結するものです。契約の方法は一般競争入札、契約金額は2億430万6,300円、履行期限は令和8年（2026年）3月25日、相手方は株式会社協和設備です。対象は西中学校屋内運動場・柔剣道場です。\n\n議決結果は、全員一致により可決です。\n\n出典：[越谷市「市長記者会見・議案概要」](https://www.city.koshigaya.saitama.jp/kurashi_shisei/shisei/koho/kisyakaiken/2025/files/gianngaiyou.pdf)、[令和7年6月定例会 会議の結果](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/giketsu/gikaikekka706.html)、[越谷市議会「令和7年6月定例会」議会だより](https://www.city.koshigaya.saitama.jp/gikai/dayori/2025/229-2-3.html)、越谷市議会「令和7年6月定例会」会議録 発言42 福田晃市長"
     },
     {
       "id": "koshigaya-2025-06-bill-75-normal",
@@ -576,7 +575,7 @@
       "difficulty_level": "normal",
       "title": "大袋・南越谷・大袋東小の屋内運動場空調設置工事を3億1,460万円で契約する案",
       "summary": "大袋小学校、南越谷小学校、大袋東小学校の屋内運動場への空調設備設置工事を、株式会社ナカノヤと3億1,460万円で契約する案です。",
-      "content": "越谷市立小学校屋内運動場空調設備設置工事（大袋小学校外2校）の請負契約を締結するものです。契約の方法は一般競争入札、契約金額は3億1,460万円、履行期限は令和8年（2026年）3月25日、相手方は株式会社ナカノヤです。対象は大袋小学校、南越谷小学校、大袋東小学校の屋内運動場です。\n\n議決結果は、全員一致により可決です。\n\n出典：[越谷市議会「令和7年6月定例会 市長提出議案」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian706.html)、[令和7年6月定例会 会議の結果](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/giketsu/gikaikekka706.html)（2026年12月20日確認）"
+      "content": "越谷市立小学校屋内運動場空調設備設置工事（大袋小学校外2校）の請負契約を締結するものです。契約の方法は一般競争入札、契約金額は3億1,460万円、履行期限は令和8年（2026年）3月25日、相手方は株式会社ナカノヤです。対象は大袋小学校、南越谷小学校、大袋東小学校の屋内運動場です。\n\n議決結果は、全員一致により可決です。\n\n出典：[越谷市「市長記者会見・議案概要」](https://www.city.koshigaya.saitama.jp/kurashi_shisei/shisei/koho/kisyakaiken/2025/files/gianngaiyou.pdf)、[令和7年6月定例会 会議の結果](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/giketsu/gikaikekka706.html)、[越谷市議会「令和7年6月定例会」議会だより](https://www.city.koshigaya.saitama.jp/gikai/dayori/2025/229-2-3.html)、越谷市議会「令和7年6月定例会」会議録 発言42 福田晃市長"
     },
     {
       "id": "koshigaya-2025-06-bill-76-normal",
@@ -584,7 +583,7 @@
       "difficulty_level": "normal",
       "title": "越ケ谷・新方・増林小の屋内運動場空調設置工事を3億70万5,900円で契約する案",
       "summary": "越ケ谷小学校、新方小学校、増林小学校の屋内運動場への空調設備設置工事を、株式会社協和設備と3億70万5,900円で契約する案です。",
-      "content": "越谷市立小学校屋内運動場空調設備設置工事（越ケ谷小学校外2校）の請負契約を締結するものです。契約の方法は一般競争入札、契約金額は3億70万5,900円、履行期限は令和8年（2026年）3月25日、相手方は株式会社協和設備です。対象は越ケ谷小学校、新方小学校、増林小学校の屋内運動場です。\n\n議決結果は、全員一致により可決です。\n\n出典：[越谷市議会「令和7年6月定例会 市長提出議案」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian706.html)、[令和7年6月定例会 会議の結果](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/giketsu/gikaikekka706.html)（2026年12月20日確認）"
+      "content": "越谷市立小学校屋内運動場空調設備設置工事（越ケ谷小学校外2校）の請負契約を締結するものです。契約の方法は一般競争入札、契約金額は3億70万5,900円、履行期限は令和8年（2026年）3月25日、相手方は株式会社協和設備です。対象は越ケ谷小学校、新方小学校、増林小学校の屋内運動場です。\n\n議決結果は、全員一致により可決です。\n\n出典：[越谷市「市長記者会見・議案概要」](https://www.city.koshigaya.saitama.jp/kurashi_shisei/shisei/koho/kisyakaiken/2025/files/gianngaiyou.pdf)、[令和7年6月定例会 会議の結果](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/giketsu/gikaikekka706.html)、[越谷市議会「令和7年6月定例会」議会だより](https://www.city.koshigaya.saitama.jp/gikai/dayori/2025/229-2-3.html)、越谷市議会「令和7年6月定例会」会議録 発言42 福田晃市長"
     },
     {
       "id": "koshigaya-2025-06-bill-77-normal",
@@ -592,7 +591,7 @@
       "difficulty_level": "normal",
       "title": "東越谷・明正小の屋内運動場空調設置工事を2億6,510万円で契約する案",
       "summary": "東越谷小学校と明正小学校の屋内運動場への空調設備設置工事を、株式会社桶新設備と2億6,510万円で契約する案です。",
-      "content": "越谷市立小学校屋内運動場空調設備設置工事（東越谷小学校外1校）の請負契約を締結するものです。契約の方法は一般競争入札、契約金額は2億6,510万円、履行期限は令和8年（2026年）3月25日、相手方は株式会社桶新設備です。対象は東越谷小学校、明正小学校の屋内運動場です。\n\n議決結果は、全員一致により可決です。\n\n出典：[越谷市議会「令和7年6月定例会 市長提出議案」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian706.html)、[令和7年6月定例会 会議の結果](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/giketsu/gikaikekka706.html)（2026年12月20日確認）"
+      "content": "越谷市立小学校屋内運動場空調設備設置工事（東越谷小学校外1校）の請負契約を締結するものです。契約の方法は一般競争入札、契約金額は2億6,510万円、履行期限は令和8年（2026年）3月25日、相手方は株式会社桶新設備です。対象は東越谷小学校、明正小学校の屋内運動場です。\n\n議決結果は、全員一致により可決です。\n\n出典：[越谷市「市長記者会見・議案概要」](https://www.city.koshigaya.saitama.jp/kurashi_shisei/shisei/koho/kisyakaiken/2025/files/gianngaiyou.pdf)、[令和7年6月定例会 会議の結果](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/giketsu/gikaikekka706.html)、[越谷市議会「令和7年6月定例会」議会だより](https://www.city.koshigaya.saitama.jp/gikai/dayori/2025/229-2-3.html)、越谷市議会「令和7年6月定例会」会議録 発言42 福田晃市長"
     },
     {
       "id": "koshigaya-2025-06-bill-78-normal",
@@ -600,7 +599,7 @@
       "difficulty_level": "normal",
       "title": "弥栄・鷺後小の屋内運動場空調設置工事を2億6,400万円で契約する案",
       "summary": "弥栄小学校と鷺後小学校の屋内運動場への空調設備設置工事を、株式会社新興設備と2億6,400万円で契約する案です。",
-      "content": "越谷市立小学校屋内運動場空調設備設置工事（弥栄小学校外1校）の請負契約を締結するものです。契約の方法は一般競争入札、契約金額は2億6,400万円、履行期限は令和8年（2026年）3月25日、相手方は株式会社新興設備です。対象は弥栄小学校、鷺後小学校の屋内運動場です。\n\n議決結果は、全員一致により可決です。\n\n出典：[越谷市議会「令和7年6月定例会 市長提出議案」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian706.html)、[令和7年6月定例会 会議の結果](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/giketsu/gikaikekka706.html)（2026年12月20日確認）"
+      "content": "越谷市立小学校屋内運動場空調設備設置工事（弥栄小学校外1校）の請負契約を締結するものです。契約の方法は一般競争入札、契約金額は2億6,400万円、履行期限は令和8年（2026年）3月25日、相手方は株式会社新興設備です。対象は弥栄小学校、鷺後小学校の屋内運動場です。\n\n議決結果は、全員一致により可決です。\n\n出典：[越谷市「市長記者会見・議案概要」](https://www.city.koshigaya.saitama.jp/kurashi_shisei/shisei/koho/kisyakaiken/2025/files/gianngaiyou.pdf)、[令和7年6月定例会 会議の結果](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/giketsu/gikaikekka706.html)、[越谷市議会「令和7年6月定例会」議会だより](https://www.city.koshigaya.saitama.jp/gikai/dayori/2025/229-2-3.html)、越谷市議会「令和7年6月定例会」会議録 発言42 福田晃市長"
     },
     {
       "id": "koshigaya-2025-06-bill-79-normal",
@@ -608,7 +607,7 @@
       "difficulty_level": "normal",
       "title": "小中一貫校整備PFI事業の契約金額を変更する案",
       "summary": "令和5年9月定例会で議決した小中一貫校整備PFI事業の特定事業契約について、空調設備の仕様変更等に伴い契約金額を変更する案です。",
-      "content": "令和5年（2023年）9月定例会において議決を経た越谷市立小中一貫校整備PFI事業に係る特定事業契約の締結について、空調設備の仕様を変更する必要が生じたこと等に伴い、契約金額を変更するものです。公式の議案概要には変更前後の金額は掲載されていません。\n\n議決結果は、全員一致により可決です。\n\n出典：[越谷市議会「令和7年6月定例会 市長提出議案」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian706.html)、[令和7年6月定例会 会議の結果](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/giketsu/gikaikekka706.html)（2026年12月20日確認）"
+      "content": "令和5年（2023年）9月定例会において議決を経た越谷市立小中一貫校整備PFI事業に係る特定事業契約の締結について、空調設備の仕様を変更する必要が生じたこと等に伴い、契約金額を変更するものです。公式の議案概要には変更前後の金額は掲載されていません。\n\n議決結果は、全員一致により可決です。\n\n出典：[越谷市「市長記者会見・議案概要」](https://www.city.koshigaya.saitama.jp/kurashi_shisei/shisei/koho/kisyakaiken/2025/files/gianngaiyou.pdf)、[令和7年6月定例会 会議の結果](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/giketsu/gikaikekka706.html)、[越谷市議会「令和7年6月定例会」議会だより](https://www.city.koshigaya.saitama.jp/gikai/dayori/2025/229-2-3.html)、越谷市議会「令和7年6月定例会」会議録 発言42 福田晃市長"
     },
     {
       "id": "koshigaya-2025-06-bill-80-normal",
@@ -616,7 +615,7 @@
       "difficulty_level": "normal",
       "title": "令和7年度一般会計補正予算（第1号）2,530万円の案",
       "summary": "令和7年度一般会計補正予算（第1号）で、補正予算額は2,530万円です。",
-      "content": "令和7年度越谷市一般会計補正予算（第1号）です。公式の議案概要に示された補正予算額は2,530万円です。\n\n議決結果は、全員一致により可決です。\n\n出典：[越谷市議会「令和7年6月定例会 市長提出議案」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian706.html)、[令和7年6月定例会 会議の結果](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/giketsu/gikaikekka706.html)（2026年12月20日確認）"
+      "content": "令和7年度越谷市一般会計補正予算（第1号）です。公式の議案概要に示された補正予算額は2,530万円です。\n\n議決結果は、全員一致により可決です。\n\n出典：[越谷市「市長記者会見・議案概要」](https://www.city.koshigaya.saitama.jp/kurashi_shisei/shisei/koho/kisyakaiken/2025/files/gianngaiyou.pdf)、[令和7年6月定例会 会議の結果](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/giketsu/gikaikekka706.html)、[越谷市議会「令和7年6月定例会」議会だより](https://www.city.koshigaya.saitama.jp/gikai/dayori/2025/229-2-3.html)、越谷市議会「令和7年6月定例会」会議録 発言42 福田晃市長"
     },
     {
       "id": "koshigaya-2025-06-bill-81-normal",
@@ -624,7 +623,7 @@
       "difficulty_level": "normal",
       "title": "選挙運動用自動車等の公営条例を公職選挙法施行令改正に合わせて改める案",
       "summary": "公職選挙法施行令の一部改正等に伴い、選挙運動用自動車の使用等の公営に関する条例を改正する追加議案です。",
-      "content": "公職選挙法施行令の一部が改正されたこと等に伴い、越谷市議会議員及び越谷市長の選挙における選挙運動用自動車の使用等の公営に関する条例について所要の改正を行うものです。公式の議案概要には改正の具体的内容や施行日は掲載されていません。\n\n議決結果は、全員一致により可決です。\n\n出典：[越谷市議会「令和7年6月定例会 市長提出議案」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian706.html)、[令和7年6月定例会 会議の結果](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/giketsu/gikaikekka706.html)（2026年12月20日確認）"
+      "content": "公職選挙法施行令の一部が改正されたこと等に伴い、越谷市議会議員及び越谷市長の選挙における選挙運動用自動車の使用等の公営に関する条例について所要の改正を行うものです。公式の議案概要には改正の具体的内容や施行日は掲載されていません。\n\n議決結果は、全員一致により可決です。\n\n出典：[令和7年6月定例会 会議の結果](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/giketsu/gikaikekka706.html)、[越谷市議会「令和7年6月定例会」議会だより](https://www.city.koshigaya.saitama.jp/gikai/dayori/2025/229-2-3.html)、越谷市議会「令和7年6月定例会」会議録 発言127 福田晃市長"
     },
     {
       "id": "koshigaya-2025-06-bill-82-normal",
@@ -632,7 +631,7 @@
       "difficulty_level": "normal",
       "title": "監査委員に野口高明氏を選任する同意案",
       "summary": "退職した小林成好監査委員の後任として、野口高明氏を議員選出の監査委員に選任することへの同意を求める追加議案です。",
-      "content": "議員選出の監査委員小林成好氏が令和7年（2025年）6月2日に退職したことに伴い、後任委員として野口高明氏を選任することについて、議会の同意を求めるものです。\n\n議決結果は、全員一致により同意可決です。\n\n出典：[越谷市議会「令和7年6月定例会 市長提出議案」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian706.html)、[令和7年6月定例会 会議の結果](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/giketsu/gikaikekka706.html)（2026年12月20日確認）"
+      "content": "議員選出の監査委員小林成好氏が退職したことに伴い、後任委員として野口高明氏を選任することについて、議会の同意を求めるものです。\n\n議決結果は、全員一致により同意可決です。\n\n出典：[令和7年6月定例会 会議の結果](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/giketsu/gikaikekka706.html)、[越谷市議会「令和7年6月定例会」議会だより](https://www.city.koshigaya.saitama.jp/gikai/dayori/2025/229-2-3.html)、越谷市議会「令和7年6月定例会」会議録 発言149 福田晃市長"
     },
     {
       "id": "koshigaya-2025-06-bill-83-normal",
@@ -640,7 +639,7 @@
       "difficulty_level": "normal",
       "title": "監査委員に山田裕子氏を選任する同意案",
       "summary": "退職した浅古高志監査委員の後任として、山田裕子氏を議員選出の監査委員に選任することへの同意を求める追加議案です。",
-      "content": "議員選出の監査委員浅古高志氏が令和7年（2025年）6月19日に退職したことに伴い、後任委員として山田裕子氏を選任することについて、議会の同意を求めるものです。\n\n議決結果は、全員一致により同意可決です。\n\n出典：[越谷市議会「令和7年6月定例会 市長提出議案」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian706.html)、[令和7年6月定例会 会議の結果](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/giketsu/gikaikekka706.html)（2026年12月20日確認）"
+      "content": "議員選出の監査委員浅古高志氏が退職したことに伴い、後任委員として山田裕子氏を選任することについて、議会の同意を求めるものです。\n\n議決結果は、全員一致により同意可決です。\n\n出典：[令和7年6月定例会 会議の結果](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/giketsu/gikaikekka706.html)、[越谷市議会「令和7年6月定例会」議会だより](https://www.city.koshigaya.saitama.jp/gikai/dayori/2025/229-2-3.html)、越谷市議会「令和7年6月定例会」会議録 発言149 福田晃市長"
     },
     {
       "id": "koshigaya-2025-06-bill-gi4-normal",

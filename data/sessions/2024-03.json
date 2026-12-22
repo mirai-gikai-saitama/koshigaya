@@ -5,7 +5,6 @@
     "name": "令和6年3月定例会",
     "start_date": "2024-02-26",
     "end_date": "2024-03-18",
-    "scheduleUrl": "https://www.city.koshigaya.saitama.jp/gikai/singi/kaiki/kaiki/kaikinittei603.html",
     "schedule": [
       {
         "start": "2024-02-26",
@@ -35,7 +34,7 @@
         "label": "審査結果報告・質疑・討論・採決、閉会"
       }
     ],
-    "council_url": "https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian603.html"
+    "council_url": "https://www.city.koshigaya.saitama.jp/gikai/dayori/2024/224-2-3.html"
   },
   "bills": [
     {
@@ -45,7 +44,7 @@
       "name": "越谷市農業委員会委員の任命につき同意を求めることについて",
       "status": "consented",
       "publish_status": "published",
-      "pdf_url": "https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian603.html"
+      "pdf_url": "https://www.city.koshigaya.saitama.jp/kurashi_shisei/jigyosha/nogyotochi/nougyouiinnkai/files/nougyouiinmeibo.pdf"
     },
     {
       "id": "koshigaya-2024-03-bill-4",
@@ -54,7 +53,7 @@
       "name": "越谷市農業委員会委員の任命につき同意を求めることについて",
       "status": "consented",
       "publish_status": "published",
-      "pdf_url": "https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian603.html"
+      "pdf_url": "https://www.city.koshigaya.saitama.jp/kurashi_shisei/jigyosha/nogyotochi/nougyouiinnkai/files/nougyouiinmeibo.pdf"
     },
     {
       "id": "koshigaya-2024-03-bill-5",
@@ -63,7 +62,7 @@
       "name": "越谷市農業委員会委員の任命につき同意を求めることについて",
       "status": "consented",
       "publish_status": "published",
-      "pdf_url": "https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian603.html"
+      "pdf_url": "https://www.city.koshigaya.saitama.jp/kurashi_shisei/jigyosha/nogyotochi/nougyouiinnkai/files/nougyouiinmeibo.pdf"
     },
     {
       "id": "koshigaya-2024-03-bill-6",
@@ -72,7 +71,7 @@
       "name": "越谷市農業委員会委員の任命につき同意を求めることについて",
       "status": "consented",
       "publish_status": "published",
-      "pdf_url": "https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian603.html"
+      "pdf_url": "https://www.city.koshigaya.saitama.jp/kurashi_shisei/jigyosha/nogyotochi/nougyouiinnkai/files/nougyouiinmeibo.pdf"
     },
     {
       "id": "koshigaya-2024-03-bill-7",
@@ -81,7 +80,7 @@
       "name": "越谷市農業委員会委員の任命につき同意を求めることについて",
       "status": "consented",
       "publish_status": "published",
-      "pdf_url": "https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian603.html"
+      "pdf_url": "https://www.city.koshigaya.saitama.jp/kurashi_shisei/jigyosha/nogyotochi/nougyouiinnkai/files/nougyouiinmeibo.pdf"
     },
     {
       "id": "koshigaya-2024-03-bill-8",
@@ -90,7 +89,7 @@
       "name": "越谷市農業委員会委員の任命につき同意を求めることについて",
       "status": "consented",
       "publish_status": "published",
-      "pdf_url": "https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian603.html"
+      "pdf_url": "https://www.city.koshigaya.saitama.jp/kurashi_shisei/jigyosha/nogyotochi/nougyouiinnkai/files/nougyouiinmeibo.pdf"
     },
     {
       "id": "koshigaya-2024-03-bill-9",
@@ -99,7 +98,7 @@
       "name": "越谷市農業委員会委員の任命につき同意を求めることについて",
       "status": "consented",
       "publish_status": "published",
-      "pdf_url": "https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian603.html"
+      "pdf_url": "https://www.city.koshigaya.saitama.jp/kurashi_shisei/jigyosha/nogyotochi/nougyouiinnkai/files/nougyouiinmeibo.pdf"
     },
     {
       "id": "koshigaya-2024-03-bill-10",
@@ -108,7 +107,7 @@
       "name": "越谷市農業委員会委員の任命につき同意を求めることについて",
       "status": "consented",
       "publish_status": "published",
-      "pdf_url": "https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian603.html"
+      "pdf_url": "https://www.city.koshigaya.saitama.jp/kurashi_shisei/jigyosha/nogyotochi/nougyouiinnkai/files/nougyouiinmeibo.pdf"
     },
     {
       "id": "koshigaya-2024-03-bill-11",
@@ -117,7 +116,7 @@
       "name": "越谷市農業委員会委員の任命につき同意を求めることについて",
       "status": "consented",
       "publish_status": "published",
-      "pdf_url": "https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian603.html"
+      "pdf_url": "https://www.city.koshigaya.saitama.jp/kurashi_shisei/jigyosha/nogyotochi/nougyouiinnkai/files/nougyouiinmeibo.pdf"
     },
     {
       "id": "koshigaya-2024-03-bill-12",
@@ -126,7 +125,7 @@
       "name": "越谷市農業委員会委員の任命につき同意を求めることについて",
       "status": "consented",
       "publish_status": "published",
-      "pdf_url": "https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian603.html"
+      "pdf_url": "https://www.city.koshigaya.saitama.jp/kurashi_shisei/jigyosha/nogyotochi/nougyouiinnkai/files/nougyouiinmeibo.pdf"
     },
     {
       "id": "koshigaya-2024-03-bill-13",
@@ -135,7 +134,7 @@
       "name": "越谷市農業委員会委員の任命につき同意を求めることについて",
       "status": "consented",
       "publish_status": "published",
-      "pdf_url": "https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian603.html"
+      "pdf_url": "https://www.city.koshigaya.saitama.jp/kurashi_shisei/jigyosha/nogyotochi/nougyouiinnkai/files/nougyouiinmeibo.pdf"
     },
     {
       "id": "koshigaya-2024-03-bill-14",
@@ -144,7 +143,7 @@
       "name": "越谷市農業委員会委員の任命につき同意を求めることについて",
       "status": "consented",
       "publish_status": "published",
-      "pdf_url": "https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian603.html"
+      "pdf_url": "https://www.city.koshigaya.saitama.jp/kurashi_shisei/jigyosha/nogyotochi/nougyouiinnkai/files/nougyouiinmeibo.pdf"
     },
     {
       "id": "koshigaya-2024-03-bill-15",
@@ -153,7 +152,7 @@
       "name": "越谷市農業委員会委員の任命につき同意を求めることについて",
       "status": "consented",
       "publish_status": "published",
-      "pdf_url": "https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian603.html"
+      "pdf_url": "https://www.city.koshigaya.saitama.jp/kurashi_shisei/jigyosha/nogyotochi/nougyouiinnkai/files/nougyouiinmeibo.pdf"
     },
     {
       "id": "koshigaya-2024-03-bill-16",
@@ -162,7 +161,7 @@
       "name": "越谷市農業委員会委員の任命につき同意を求めることについて",
       "status": "consented",
       "publish_status": "published",
-      "pdf_url": "https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian603.html"
+      "pdf_url": "https://www.city.koshigaya.saitama.jp/kurashi_shisei/jigyosha/nogyotochi/nougyouiinnkai/files/nougyouiinmeibo.pdf"
     },
     {
       "id": "koshigaya-2024-03-bill-17",
@@ -171,7 +170,7 @@
       "name": "越谷市固定資産評価審査委員会委員の選任につき同意を求めることについて",
       "status": "consented",
       "publish_status": "published",
-      "pdf_url": "https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian603.html"
+      "pdf_url": "https://www.city.koshigaya.saitama.jp/gikai/dayori/2024/224-2-3.html"
     },
     {
       "id": "koshigaya-2024-03-bill-18",
@@ -180,7 +179,7 @@
       "name": "越谷市固定資産評価審査委員会委員の選任につき同意を求めることについて",
       "status": "consented",
       "publish_status": "published",
-      "pdf_url": "https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian603.html"
+      "pdf_url": "https://www.city.koshigaya.saitama.jp/gikai/dayori/2024/224-2-3.html"
     },
     {
       "id": "koshigaya-2024-03-bill-19",
@@ -189,7 +188,7 @@
       "name": "越谷市職員の育児休業等に関する条例の一部を改正する条例制定について",
       "status": "approved",
       "publish_status": "published",
-      "pdf_url": "https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian603.html"
+      "pdf_url": "https://www.city.koshigaya.saitama.jp/gikai/dayori/2024/224-2-3.html"
     },
     {
       "id": "koshigaya-2024-03-bill-20",
@@ -198,7 +197,7 @@
       "name": "越谷市職員の特殊勤務手当に関する条例の一部を改正する条例制定について",
       "status": "approved",
       "publish_status": "published",
-      "pdf_url": "https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian603.html"
+      "pdf_url": "https://www.city.koshigaya.saitama.jp/gikai/dayori/2024/224-2-3.html"
     },
     {
       "id": "koshigaya-2024-03-bill-21",
@@ -207,7 +206,7 @@
       "name": "包括外部監査契約の締結について",
       "status": "approved",
       "publish_status": "published",
-      "pdf_url": "https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian603.html"
+      "pdf_url": "https://www.city.koshigaya.saitama.jp/gikai/dayori/2024/224-2-3.html"
     },
     {
       "id": "koshigaya-2024-03-bill-22",
@@ -216,7 +215,7 @@
       "name": "越谷市介護保険条例の一部を改正する条例制定について",
       "status": "approved",
       "publish_status": "published",
-      "pdf_url": "https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian603.html"
+      "pdf_url": "https://www.city.koshigaya.saitama.jp/gikai/dayori/2024/224-2-3.html"
     },
     {
       "id": "koshigaya-2024-03-bill-23",
@@ -225,7 +224,7 @@
       "name": "越谷市軽費老人ホームの設備及び運営に関する基準を定める条例等の一部を改正する条例制定について",
       "status": "approved",
       "publish_status": "published",
-      "pdf_url": "https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian603.html"
+      "pdf_url": "https://www.city.koshigaya.saitama.jp/gikai/dayori/2024/224-2-3.html"
     },
     {
       "id": "koshigaya-2024-03-bill-24",
@@ -234,7 +233,7 @@
       "name": "越谷市指定居宅サービス等の事業の人員、設備及び運営等に関する基準を定める条例等の一部を改正する条例制定について",
       "status": "approved",
       "publish_status": "published",
-      "pdf_url": "https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian603.html"
+      "pdf_url": "https://www.city.koshigaya.saitama.jp/gikai/dayori/2024/224-2-3.html"
     },
     {
       "id": "koshigaya-2024-03-bill-25",
@@ -243,7 +242,7 @@
       "name": "越谷市指定居宅介護支援等の事業の人員及び運営等に関する基準を定める条例及び越谷市指定介護予防支援等の事業の人員及び運営並びに指定介護予防支援等に係る介護予防のための効果的な支援の方法等に関する基準を定める条例の一部を改正する条例制定について",
       "status": "approved",
       "publish_status": "published",
-      "pdf_url": "https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian603.html"
+      "pdf_url": "https://www.city.koshigaya.saitama.jp/gikai/dayori/2024/224-2-3.html"
     },
     {
       "id": "koshigaya-2024-03-bill-26",
@@ -252,7 +251,7 @@
       "name": "越谷市重度心身障害者医療費支給に関する条例の一部を改正する条例制定について",
       "status": "approved",
       "publish_status": "published",
-      "pdf_url": "https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian603.html"
+      "pdf_url": "https://www.city.koshigaya.saitama.jp/gikai/dayori/2024/224-2-3.html"
     },
     {
       "id": "koshigaya-2024-03-bill-27",
@@ -261,7 +260,7 @@
       "name": "越谷市指定障害福祉サービスの事業等の人員、設備及び運営等に関する基準を定める条例等の一部を改正する条例制定について",
       "status": "approved",
       "publish_status": "published",
-      "pdf_url": "https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian603.html"
+      "pdf_url": "https://www.city.koshigaya.saitama.jp/gikai/dayori/2024/224-2-3.html"
     },
     {
       "id": "koshigaya-2024-03-bill-28",
@@ -270,7 +269,7 @@
       "name": "越谷市病院事業の設置等に関する条例の一部を改正する条例制定について",
       "status": "approved",
       "publish_status": "published",
-      "pdf_url": "https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian603.html"
+      "pdf_url": "https://www.city.koshigaya.saitama.jp/gikai/dayori/2024/224-2-3.html"
     },
     {
       "id": "koshigaya-2024-03-bill-29",
@@ -279,7 +278,7 @@
       "name": "越谷市営住宅設置及び管理条例の一部を改正する条例制定について",
       "status": "approved",
       "publish_status": "published",
-      "pdf_url": "https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian603.html"
+      "pdf_url": "https://www.city.koshigaya.saitama.jp/gikai/dayori/2024/224-2-3.html"
     },
     {
       "id": "koshigaya-2024-03-bill-30",
@@ -288,7 +287,7 @@
       "name": "越谷市公共下水道事業の設置等に関する条例の一部を改正する条例制定について",
       "status": "approved",
       "publish_status": "published",
-      "pdf_url": "https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian603.html"
+      "pdf_url": "https://www.city.koshigaya.saitama.jp/gikai/dayori/2024/224-2-3.html"
     },
     {
       "id": "koshigaya-2024-03-bill-31",
@@ -297,7 +296,7 @@
       "name": "越谷市再生資源物の屋外保管に関する条例制定について",
       "status": "approved",
       "publish_status": "published",
-      "pdf_url": "https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian603.html"
+      "pdf_url": "https://www.city.koshigaya.saitama.jp/gikai/dayori/2024/224-2-3.html"
     },
     {
       "id": "koshigaya-2024-03-bill-32",
@@ -306,7 +305,7 @@
       "name": "市道路線の廃止について",
       "status": "approved",
       "publish_status": "published",
-      "pdf_url": "https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian603.html"
+      "pdf_url": "https://www.city.koshigaya.saitama.jp/gikai/dayori/2024/224-2-3.html"
     },
     {
       "id": "koshigaya-2024-03-bill-33",
@@ -315,7 +314,7 @@
       "name": "市道路線の認定について",
       "status": "approved",
       "publish_status": "published",
-      "pdf_url": "https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian603.html"
+      "pdf_url": "https://www.city.koshigaya.saitama.jp/gikai/dayori/2024/224-2-3.html"
     },
     {
       "id": "koshigaya-2024-03-bill-34",
@@ -324,7 +323,7 @@
       "name": "越谷市児童福祉施設の設備及び運営に関する基準を定める条例の一部を改正する条例制定について",
       "status": "approved",
       "publish_status": "published",
-      "pdf_url": "https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian603.html"
+      "pdf_url": "https://www.city.koshigaya.saitama.jp/gikai/dayori/2024/224-2-3.html"
     },
     {
       "id": "koshigaya-2024-03-bill-35",
@@ -333,7 +332,7 @@
       "name": "越谷市指定通所支援の事業等の人員、設備及び運営等に関する基準を定める条例の一部を改正する条例制定について",
       "status": "approved",
       "publish_status": "published",
-      "pdf_url": "https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian603.html"
+      "pdf_url": "https://www.city.koshigaya.saitama.jp/gikai/dayori/2024/224-2-3.html"
     },
     {
       "id": "koshigaya-2024-03-bill-36",
@@ -342,7 +341,7 @@
       "name": "越谷市特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部を改正する条例制定について",
       "status": "approved",
       "publish_status": "published",
-      "pdf_url": "https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian603.html"
+      "pdf_url": "https://www.city.koshigaya.saitama.jp/gikai/dayori/2024/224-2-3.html"
     },
     {
       "id": "koshigaya-2024-03-bill-37",
@@ -351,7 +350,7 @@
       "name": "越谷市こども医療費支給に関する条例の一部を改正する条例制定について",
       "status": "approved",
       "publish_status": "published",
-      "pdf_url": "https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian603.html"
+      "pdf_url": "https://www.city.koshigaya.saitama.jp/gikai/dayori/2024/224-2-3.html"
     },
     {
       "id": "koshigaya-2024-03-bill-38",
@@ -360,7 +359,7 @@
       "name": "越谷市女性自立支援施設の設備及び運営に関する基準を定める条例制定について",
       "status": "approved",
       "publish_status": "published",
-      "pdf_url": "https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian603.html"
+      "pdf_url": "https://www.city.koshigaya.saitama.jp/gikai/dayori/2024/224-2-3.html"
     },
     {
       "id": "koshigaya-2024-03-bill-39",
@@ -369,7 +368,7 @@
       "name": "財産の取得について（学校給食配送車)",
       "status": "approved",
       "publish_status": "published",
-      "pdf_url": "https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian603.html"
+      "pdf_url": "https://www.city.koshigaya.saitama.jp/gikai/dayori/2024/224-2-3.html"
     },
     {
       "id": "koshigaya-2024-03-bill-40",
@@ -378,7 +377,7 @@
       "name": "越谷市手数料条例の一部を改正する条例制定について",
       "status": "approved",
       "publish_status": "published",
-      "pdf_url": "https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian603.html"
+      "pdf_url": "https://www.city.koshigaya.saitama.jp/gikai/dayori/2024/224-2-3.html"
     },
     {
       "id": "koshigaya-2024-03-bill-41",
@@ -387,7 +386,7 @@
       "name": "令和5年度越谷市一般会計補正予算（第9号）について",
       "status": "approved",
       "publish_status": "published",
-      "pdf_url": "https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian603.html"
+      "pdf_url": "https://www.city.koshigaya.saitama.jp/gikai/dayori/2024/224-2-3.html"
     },
     {
       "id": "koshigaya-2024-03-bill-42",
@@ -396,7 +395,7 @@
       "name": "令和5年度越谷市国民健康保険特別会計補正予算（第3号）について",
       "status": "approved",
       "publish_status": "published",
-      "pdf_url": "https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian603.html"
+      "pdf_url": "https://www.city.koshigaya.saitama.jp/gikai/dayori/2024/224-2-3.html"
     },
     {
       "id": "koshigaya-2024-03-bill-43",
@@ -405,16 +404,16 @@
       "name": "令和5年度越谷市介護保険特別会計補正予算（第3号）について",
       "status": "approved",
       "publish_status": "published",
-      "pdf_url": "https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian603.html"
+      "pdf_url": "https://www.city.koshigaya.saitama.jp/gikai/dayori/2024/224-2-3.html"
     },
     {
       "id": "koshigaya-2024-03-bill-44",
       "council_session_id": "koshigaya-2024-03",
       "bill_number": "第44号議案",
-      "name": "令和5年度越谷市都市計画事業西大袋土地区画整理事業費特別会計補正予算（第2号）について",
+      "name": "令和5年度越谷都市計画事業西大袋土地区画整理事業費特別会計補正予算（第2号）について",
       "status": "approved",
       "publish_status": "published",
-      "pdf_url": "https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian603.html"
+      "pdf_url": "https://www.city.koshigaya.saitama.jp/gikai/dayori/2024/224-2-3.html"
     },
     {
       "id": "koshigaya-2024-03-bill-45",
@@ -423,7 +422,7 @@
       "name": "令和5年度越谷市病院事業会計補正予算（第2号）について",
       "status": "approved",
       "publish_status": "published",
-      "pdf_url": "https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian603.html"
+      "pdf_url": "https://www.city.koshigaya.saitama.jp/gikai/dayori/2024/224-2-3.html"
     },
     {
       "id": "koshigaya-2024-03-bill-46",
@@ -432,7 +431,7 @@
       "name": "令和5年度越谷市公共下水道事業会計補正予算（第1号）について",
       "status": "approved",
       "publish_status": "published",
-      "pdf_url": "https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian603.html"
+      "pdf_url": "https://www.city.koshigaya.saitama.jp/gikai/dayori/2024/224-2-3.html"
     },
     {
       "id": "koshigaya-2024-03-bill-47",
@@ -441,7 +440,7 @@
       "name": "令和6年度越谷市一般会計予算について",
       "status": "approved",
       "publish_status": "published",
-      "pdf_url": "https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian603.html"
+      "pdf_url": "https://www.city.koshigaya.saitama.jp/gikai/dayori/2024/224-2-3.html"
     },
     {
       "id": "koshigaya-2024-03-bill-48",
@@ -450,7 +449,7 @@
       "name": "令和6年度越谷市国民健康保険特別会計予算について",
       "status": "approved",
       "publish_status": "published",
-      "pdf_url": "https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian603.html"
+      "pdf_url": "https://www.city.koshigaya.saitama.jp/gikai/dayori/2024/224-2-3.html"
     },
     {
       "id": "koshigaya-2024-03-bill-49",
@@ -459,7 +458,7 @@
       "name": "令和6年度越谷市後期高齢者医療特別会計予算について",
       "status": "approved",
       "publish_status": "published",
-      "pdf_url": "https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian603.html"
+      "pdf_url": "https://www.city.koshigaya.saitama.jp/gikai/dayori/2024/224-2-3.html"
     },
     {
       "id": "koshigaya-2024-03-bill-50",
@@ -468,7 +467,7 @@
       "name": "令和6年度越谷市介護保険特別会計予算について",
       "status": "approved",
       "publish_status": "published",
-      "pdf_url": "https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian603.html"
+      "pdf_url": "https://www.city.koshigaya.saitama.jp/gikai/dayori/2024/224-2-3.html"
     },
     {
       "id": "koshigaya-2024-03-bill-51",
@@ -477,25 +476,25 @@
       "name": "令和6年度越谷市母子父子寡婦福祉資金貸付金特別会計予算について",
       "status": "approved",
       "publish_status": "published",
-      "pdf_url": "https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian603.html"
+      "pdf_url": "https://www.city.koshigaya.saitama.jp/gikai/dayori/2024/224-2-3.html"
     },
     {
       "id": "koshigaya-2024-03-bill-52",
       "council_session_id": "koshigaya-2024-03",
       "bill_number": "第52号議案",
-      "name": "令和6年度越谷市都市計画事業東越谷土地区画整理事業費特別会計予算について",
+      "name": "令和6年度越谷都市計画事業東越谷土地区画整理事業費特別会計予算について",
       "status": "approved",
       "publish_status": "published",
-      "pdf_url": "https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian603.html"
+      "pdf_url": "https://www.city.koshigaya.saitama.jp/gikai/dayori/2024/224-2-3.html"
     },
     {
       "id": "koshigaya-2024-03-bill-53",
       "council_session_id": "koshigaya-2024-03",
       "bill_number": "第53号議案",
-      "name": "令和6年度越谷市都市計画事業西大袋土地区画整理事業費特別会計予算について",
+      "name": "令和6年度越谷都市計画事業西大袋土地区画整理事業費特別会計予算について",
       "status": "approved",
       "publish_status": "published",
-      "pdf_url": "https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian603.html"
+      "pdf_url": "https://www.city.koshigaya.saitama.jp/gikai/dayori/2024/224-2-3.html"
     },
     {
       "id": "koshigaya-2024-03-bill-54",
@@ -504,7 +503,7 @@
       "name": "令和6年度越谷市公共用地先行取得事業費特別会計予算について",
       "status": "approved",
       "publish_status": "published",
-      "pdf_url": "https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian603.html"
+      "pdf_url": "https://www.city.koshigaya.saitama.jp/gikai/dayori/2024/224-2-3.html"
     },
     {
       "id": "koshigaya-2024-03-bill-55",
@@ -513,7 +512,7 @@
       "name": "令和6年度越谷市病院事業会計予算について",
       "status": "approved",
       "publish_status": "published",
-      "pdf_url": "https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian603.html"
+      "pdf_url": "https://www.city.koshigaya.saitama.jp/gikai/dayori/2024/224-2-3.html"
     },
     {
       "id": "koshigaya-2024-03-bill-56",
@@ -522,7 +521,7 @@
       "name": "令和6年度越谷市公共下水道事業会計予算について",
       "status": "approved",
       "publish_status": "published",
-      "pdf_url": "https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian603.html"
+      "pdf_url": "https://www.city.koshigaya.saitama.jp/gikai/dayori/2024/224-2-3.html"
     },
     {
       "id": "koshigaya-2024-03-bill-gi1",
@@ -531,7 +530,7 @@
       "name": "女性差別撤廃条約選択議定書の速やかな批准を求める意見書について",
       "status": "approved",
       "publish_status": "published",
-      "pdf_url": "https://www.city.koshigaya.saitama.jp/gikai/singi/gian/giin/giingian603.html"
+      "pdf_url": "https://www.city.koshigaya.saitama.jp/gikai/dayori/2024/224-2-3.html"
     },
     {
       "id": "koshigaya-2024-03-bill-gi2",
@@ -540,7 +539,7 @@
       "name": "金権腐敗政治を一掃するよう国に求める意見書について",
       "status": "approved",
       "publish_status": "published",
-      "pdf_url": "https://www.city.koshigaya.saitama.jp/gikai/singi/gian/giin/giingian603.html"
+      "pdf_url": "https://www.city.koshigaya.saitama.jp/gikai/dayori/2024/224-2-3.html"
     },
     {
       "id": "koshigaya-2024-03-bill-iin1",
@@ -549,7 +548,7 @@
       "name": "市長の専決処分事項の指定の一部改正について",
       "status": "approved",
       "publish_status": "published",
-      "pdf_url": "https://www.city.koshigaya.saitama.jp/gikai/singi/gian/iinkai/iinkaigian603.html"
+      "pdf_url": "https://www.city.koshigaya.saitama.jp/gikai/dayori/2024/224-2-3.html"
     }
   ],
   "bill_contents": [
@@ -558,112 +557,112 @@
       "bill_id": "koshigaya-2024-03-bill-3",
       "difficulty_level": "normal",
       "title": "農業委員会委員に石塚健造氏を任命する同意案",
-      "summary": "西方・相模町農地管理組合役員の石塚健造氏を農業委員会委員に任命することへの同意を求める議案です。",
-      "content": "石塚健造氏（西方・相模町農地管理組合役員）を越谷市農業委員会委員に任命することについて、議会の同意を求めるものです。任期は令和6年（2024年）4月27日から令和9年（2027年）4月26日までの3年間です。\n\n本会議では全員一致により同意可決されました。\n\n出典：[越谷市議会「令和6年3月定例会 市長提出議案」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian603.html)、[同「令和6年3月定例会 会議の結果」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/giketsu/gikaikekka603.html)（2026年12月20日確認）"
+      "summary": "石塚健造氏を農業委員会委員に任命することへの同意を求める議案です。",
+      "content": "石塚健造氏を越谷市農業委員会委員に任命することについて、議会の同意を求めるものです。任期は令和6年（2024年）4月27日から令和9年（2027年）4月26日までの3年間です。\n\n本会議では全員一致により同意可決されました。\n\n出典：[越谷市「農業委員名簿」](https://www.city.koshigaya.saitama.jp/kurashi_shisei/jigyosha/nogyotochi/nougyouiinnkai/files/nougyouiinmeibo.pdf)、[越谷市議会「令和6年3月定例会」議会だより](https://www.city.koshigaya.saitama.jp/gikai/dayori/2024/224-2-3.html)、越谷市議会「令和6年3月定例会」会議録 発言42 福田晃市長"
     },
     {
       "id": "koshigaya-2024-03-bill-4-normal",
       "bill_id": "koshigaya-2024-03-bill-4",
       "difficulty_level": "normal",
       "title": "農業委員会委員に荻島元治氏を任命する同意案",
-      "summary": "越谷市農業団体連合会副会長の荻島元治氏を農業委員会委員に任命することへの同意を求める議案です。",
-      "content": "荻島元治氏（越谷市農業団体連合会副会長）を越谷市農業委員会委員に任命することについて、議会の同意を求めるものです。任期は令和6年（2024年）4月27日から令和9年（2027年）4月26日までの3年間です。\n\n本会議では全員一致により同意可決されました。\n\n出典：[越谷市議会「令和6年3月定例会 市長提出議案」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian603.html)、[同「令和6年3月定例会 会議の結果」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/giketsu/gikaikekka603.html)（2026年12月20日確認）"
+      "summary": "荻島元治氏を農業委員会委員に任命することへの同意を求める議案です。",
+      "content": "荻島元治氏を越谷市農業委員会委員に任命することについて、議会の同意を求めるものです。任期は令和6年（2024年）4月27日から令和9年（2027年）4月26日までの3年間です。\n\n本会議では全員一致により同意可決されました。\n\n出典：[越谷市「農業委員名簿」](https://www.city.koshigaya.saitama.jp/kurashi_shisei/jigyosha/nogyotochi/nougyouiinnkai/files/nougyouiinmeibo.pdf)、[越谷市議会「令和6年3月定例会」議会だより](https://www.city.koshigaya.saitama.jp/gikai/dayori/2024/224-2-3.html)、越谷市議会「令和6年3月定例会」会議録 発言42 福田晃市長"
     },
     {
       "id": "koshigaya-2024-03-bill-5-normal",
       "bill_id": "koshigaya-2024-03-bill-5",
       "difficulty_level": "normal",
       "title": "農業委員会委員に金子繁雄氏を任命する同意案",
-      "summary": "越谷市農政審議会会長職務代理者の金子繁雄氏を農業委員会委員に任命することへの同意を求める議案です。",
-      "content": "金子繁雄氏（越谷市農政審議会会長職務代理者）を越谷市農業委員会委員に任命することについて、議会の同意を求めるものです。任期は令和6年（2024年）4月27日から令和9年（2027年）4月26日までの3年間です。\n\n本会議では全員一致により同意可決されました。\n\n出典：[越谷市議会「令和6年3月定例会 市長提出議案」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian603.html)、[同「令和6年3月定例会 会議の結果」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/giketsu/gikaikekka603.html)（2026年12月20日確認）"
+      "summary": "金子繁雄氏を農業委員会委員に任命することへの同意を求める議案です。",
+      "content": "金子繁雄氏を越谷市農業委員会委員に任命することについて、議会の同意を求めるものです。任期は令和6年（2024年）4月27日から令和9年（2027年）4月26日までの3年間です。\n\n本会議では全員一致により同意可決されました。\n\n出典：[越谷市「農業委員名簿」](https://www.city.koshigaya.saitama.jp/kurashi_shisei/jigyosha/nogyotochi/nougyouiinnkai/files/nougyouiinmeibo.pdf)、[越谷市議会「令和6年3月定例会」議会だより](https://www.city.koshigaya.saitama.jp/gikai/dayori/2024/224-2-3.html)、越谷市議会「令和6年3月定例会」会議録 発言42 福田晃市長"
     },
     {
       "id": "koshigaya-2024-03-bill-6-normal",
       "bill_id": "koshigaya-2024-03-bill-6",
       "difficulty_level": "normal",
       "title": "農業委員会委員に小林博氏を任命する同意案",
-      "summary": "越谷市農業委員会委員の小林博氏を農業委員会委員に任命することへの同意を求める議案です。",
-      "content": "小林博氏（越谷市農業委員会委員）を越谷市農業委員会委員に任命することについて、議会の同意を求めるものです。任期は令和6年（2024年）4月27日から令和9年（2027年）4月26日までの3年間です。\n\n本会議では全員一致により同意可決されました。\n\n出典：[越谷市議会「令和6年3月定例会 市長提出議案」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian603.html)、[同「令和6年3月定例会 会議の結果」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/giketsu/gikaikekka603.html)（2026年12月20日確認）"
+      "summary": "小林博氏を農業委員会委員に任命することへの同意を求める議案です。",
+      "content": "小林博氏を越谷市農業委員会委員に任命することについて、議会の同意を求めるものです。任期は令和6年（2024年）4月27日から令和9年（2027年）4月26日までの3年間です。\n\n本会議では全員一致により同意可決されました。\n\n出典：[越谷市「農業委員名簿」](https://www.city.koshigaya.saitama.jp/kurashi_shisei/jigyosha/nogyotochi/nougyouiinnkai/files/nougyouiinmeibo.pdf)、[越谷市議会「令和6年3月定例会」議会だより](https://www.city.koshigaya.saitama.jp/gikai/dayori/2024/224-2-3.html)、越谷市議会「令和6年3月定例会」会議録 発言42 福田晃市長"
     },
     {
       "id": "koshigaya-2024-03-bill-7-normal",
       "bill_id": "koshigaya-2024-03-bill-7",
       "difficulty_level": "normal",
       "title": "農業委員会委員に坂巻慎一氏を任命する同意案",
-      "summary": "元越谷市グリーンクラブ会長の坂巻慎一氏を農業委員会委員に任命することへの同意を求める議案です。",
-      "content": "坂巻慎一氏（元越谷市グリーンクラブ会長）を越谷市農業委員会委員に任命することについて、議会の同意を求めるものです。任期は令和6年（2024年）4月27日から令和9年（2027年）4月26日までの3年間です。\n\n本会議では全員一致により同意可決されました。\n\n出典：[越谷市議会「令和6年3月定例会 市長提出議案」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian603.html)、[同「令和6年3月定例会 会議の結果」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/giketsu/gikaikekka603.html)（2026年12月20日確認）"
+      "summary": "坂巻慎一氏を農業委員会委員に任命することへの同意を求める議案です。",
+      "content": "坂巻慎一氏を越谷市農業委員会委員に任命することについて、議会の同意を求めるものです。任期は令和6年（2024年）4月27日から令和9年（2027年）4月26日までの3年間です。\n\n本会議では全員一致により同意可決されました。\n\n出典：[越谷市「農業委員名簿」](https://www.city.koshigaya.saitama.jp/kurashi_shisei/jigyosha/nogyotochi/nougyouiinnkai/files/nougyouiinmeibo.pdf)、[越谷市議会「令和6年3月定例会」議会だより](https://www.city.koshigaya.saitama.jp/gikai/dayori/2024/224-2-3.html)、越谷市議会「令和6年3月定例会」会議録 発言42 福田晃市長"
     },
     {
       "id": "koshigaya-2024-03-bill-8-normal",
       "bill_id": "koshigaya-2024-03-bill-8",
       "difficulty_level": "normal",
       "title": "農業委員会委員に白鳥みどり氏を任命する同意案",
-      "summary": "農業従事者の白鳥みどり氏を農業委員会委員に任命することへの同意を求める議案です。",
-      "content": "白鳥みどり氏（農業従事者）を越谷市農業委員会委員に任命することについて、議会の同意を求めるものです。任期は令和6年（2024年）4月27日から令和9年（2027年）4月26日までの3年間です。\n\n本会議では全員一致により同意可決されました。\n\n出典：[越谷市議会「令和6年3月定例会 市長提出議案」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian603.html)、[同「令和6年3月定例会 会議の結果」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/giketsu/gikaikekka603.html)（2026年12月20日確認）"
+      "summary": "白鳥みどり氏を農業委員会委員に任命することへの同意を求める議案です。",
+      "content": "白鳥みどり氏を越谷市農業委員会委員に任命することについて、議会の同意を求めるものです。任期は令和6年（2024年）4月27日から令和9年（2027年）4月26日までの3年間です。\n\n本会議では全員一致により同意可決されました。\n\n出典：[越谷市「農業委員名簿」](https://www.city.koshigaya.saitama.jp/kurashi_shisei/jigyosha/nogyotochi/nougyouiinnkai/files/nougyouiinmeibo.pdf)、[越谷市議会「令和6年3月定例会」議会だより](https://www.city.koshigaya.saitama.jp/gikai/dayori/2024/224-2-3.html)、越谷市議会「令和6年3月定例会」会議録 発言42 福田晃市長"
     },
     {
       "id": "koshigaya-2024-03-bill-9-normal",
       "bill_id": "koshigaya-2024-03-bill-9",
       "difficulty_level": "normal",
       "title": "農業委員会委員に瀬尾守氏を任命する同意案",
-      "summary": "元越谷市農業協同組合監事の瀬尾守氏を農業委員会委員に任命することへの同意を求める議案です。",
-      "content": "瀬尾守氏（元越谷市農業協同組合監事）を越谷市農業委員会委員に任命することについて、議会の同意を求めるものです。任期は令和6年（2024年）4月27日から令和9年（2027年）4月26日までの3年間です。\n\n本会議では全員一致により同意可決されました。\n\n出典：[越谷市議会「令和6年3月定例会 市長提出議案」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian603.html)、[同「令和6年3月定例会 会議の結果」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/giketsu/gikaikekka603.html)（2026年12月20日確認）"
+      "summary": "瀬尾守氏を農業委員会委員に任命することへの同意を求める議案です。",
+      "content": "瀬尾守氏を越谷市農業委員会委員に任命することについて、議会の同意を求めるものです。任期は令和6年（2024年）4月27日から令和9年（2027年）4月26日までの3年間です。\n\n本会議では全員一致により同意可決されました。\n\n出典：[越谷市「農業委員名簿」](https://www.city.koshigaya.saitama.jp/kurashi_shisei/jigyosha/nogyotochi/nougyouiinnkai/files/nougyouiinmeibo.pdf)、[越谷市議会「令和6年3月定例会」議会だより](https://www.city.koshigaya.saitama.jp/gikai/dayori/2024/224-2-3.html)、越谷市議会「令和6年3月定例会」会議録 発言42 福田晃市長"
     },
     {
       "id": "koshigaya-2024-03-bill-10-normal",
       "bill_id": "koshigaya-2024-03-bill-10",
       "difficulty_level": "normal",
       "title": "農業委員会委員に田口勲氏を任命する同意案",
-      "summary": "民生委員・児童委員の田口勲氏を農業委員会委員に任命することへの同意を求める議案です。",
-      "content": "田口勲氏（民生委員・児童委員）を越谷市農業委員会委員に任命することについて、議会の同意を求めるものです。任期は令和6年（2024年）4月27日から令和9年（2027年）4月26日までの3年間です。\n\n本会議では全員一致により同意可決されました。\n\n出典：[越谷市議会「令和6年3月定例会 市長提出議案」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian603.html)、[同「令和6年3月定例会 会議の結果」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/giketsu/gikaikekka603.html)（2026年12月20日確認）"
+      "summary": "田口勲氏を農業委員会委員に任命することへの同意を求める議案です。",
+      "content": "田口勲氏を越谷市農業委員会委員に任命することについて、議会の同意を求めるものです。任期は令和6年（2024年）4月27日から令和9年（2027年）4月26日までの3年間です。\n\n本会議では全員一致により同意可決されました。\n\n出典：[越谷市「農業委員名簿」](https://www.city.koshigaya.saitama.jp/kurashi_shisei/jigyosha/nogyotochi/nougyouiinnkai/files/nougyouiinmeibo.pdf)、[越谷市議会「令和6年3月定例会」議会だより](https://www.city.koshigaya.saitama.jp/gikai/dayori/2024/224-2-3.html)、越谷市議会「令和6年3月定例会」会議録 発言42 福田晃市長"
     },
     {
       "id": "koshigaya-2024-03-bill-11-normal",
       "bill_id": "koshigaya-2024-03-bill-11",
       "difficulty_level": "normal",
       "title": "農業委員会委員に豊田佳樹氏を任命する同意案",
-      "summary": "越谷市農地利用最適化推進委員の豊田佳樹氏を農業委員会委員に任命することへの同意を求める議案です。",
-      "content": "豊田佳樹氏（越谷市農地利用最適化推進委員）を越谷市農業委員会委員に任命することについて、議会の同意を求めるものです。任期は令和6年（2024年）4月27日から令和9年（2027年）4月26日までの3年間です。\n\n本会議では全員一致により同意可決されました。\n\n出典：[越谷市議会「令和6年3月定例会 市長提出議案」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian603.html)、[同「令和6年3月定例会 会議の結果」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/giketsu/gikaikekka603.html)（2026年12月20日確認）"
+      "summary": "豊田佳樹氏を農業委員会委員に任命することへの同意を求める議案です。",
+      "content": "豊田佳樹氏を越谷市農業委員会委員に任命することについて、議会の同意を求めるものです。任期は令和6年（2024年）4月27日から令和9年（2027年）4月26日までの3年間です。\n\n本会議では全員一致により同意可決されました。\n\n出典：[越谷市「農業委員名簿」](https://www.city.koshigaya.saitama.jp/kurashi_shisei/jigyosha/nogyotochi/nougyouiinnkai/files/nougyouiinmeibo.pdf)、[越谷市議会「令和6年3月定例会」議会だより](https://www.city.koshigaya.saitama.jp/gikai/dayori/2024/224-2-3.html)、越谷市議会「令和6年3月定例会」会議録 発言42 福田晃市長"
     },
     {
       "id": "koshigaya-2024-03-bill-12-normal",
       "bill_id": "koshigaya-2024-03-bill-12",
       "difficulty_level": "normal",
       "title": "農業委員会委員に中島満氏を任命する同意案",
-      "summary": "増森新田出荷組合役員の中島満氏を農業委員会委員に任命することへの同意を求める議案です。",
-      "content": "中島満氏（増森新田出荷組合役員）を越谷市農業委員会委員に任命することについて、議会の同意を求めるものです。任期は令和6年（2024年）4月27日から令和9年（2027年）4月26日までの3年間です。\n\n本会議では全員一致により同意可決されました。\n\n出典：[越谷市議会「令和6年3月定例会 市長提出議案」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian603.html)、[同「令和6年3月定例会 会議の結果」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/giketsu/gikaikekka603.html)（2026年12月20日確認）"
+      "summary": "中島満氏を農業委員会委員に任命することへの同意を求める議案です。",
+      "content": "中島満氏を越谷市農業委員会委員に任命することについて、議会の同意を求めるものです。任期は令和6年（2024年）4月27日から令和9年（2027年）4月26日までの3年間です。\n\n本会議では全員一致により同意可決されました。\n\n出典：[越谷市「農業委員名簿」](https://www.city.koshigaya.saitama.jp/kurashi_shisei/jigyosha/nogyotochi/nougyouiinnkai/files/nougyouiinmeibo.pdf)、[越谷市議会「令和6年3月定例会」議会だより](https://www.city.koshigaya.saitama.jp/gikai/dayori/2024/224-2-3.html)、越谷市議会「令和6年3月定例会」会議録 発言42 福田晃市長"
     },
     {
       "id": "koshigaya-2024-03-bill-13-normal",
       "bill_id": "koshigaya-2024-03-bill-13",
       "difficulty_level": "normal",
       "title": "農業委員会委員に三ツ木宗一氏を任命する同意案",
-      "summary": "越谷市農政審議会委員の三ツ木宗一氏を農業委員会委員に任命することへの同意を求める議案です。",
-      "content": "三ツ木宗一氏（越谷市農政審議会委員）を越谷市農業委員会委員に任命することについて、議会の同意を求めるものです。任期は令和6年（2024年）4月27日から令和9年（2027年）4月26日までの3年間です。\n\n本会議では全員一致により同意可決されました。\n\n出典：[越谷市議会「令和6年3月定例会 市長提出議案」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian603.html)、[同「令和6年3月定例会 会議の結果」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/giketsu/gikaikekka603.html)（2026年12月20日確認）"
+      "summary": "三ツ木宗一氏を農業委員会委員に任命することへの同意を求める議案です。",
+      "content": "三ツ木宗一氏を越谷市農業委員会委員に任命することについて、議会の同意を求めるものです。任期は令和6年（2024年）4月27日から令和9年（2027年）4月26日までの3年間です。\n\n本会議では全員一致により同意可決されました。\n\n出典：[越谷市「農業委員名簿」](https://www.city.koshigaya.saitama.jp/kurashi_shisei/jigyosha/nogyotochi/nougyouiinnkai/files/nougyouiinmeibo.pdf)、[越谷市議会「令和6年3月定例会」議会だより](https://www.city.koshigaya.saitama.jp/gikai/dayori/2024/224-2-3.html)、越谷市議会「令和6年3月定例会」会議録 発言42 福田晃市長"
     },
     {
       "id": "koshigaya-2024-03-bill-14-normal",
       "bill_id": "koshigaya-2024-03-bill-14",
       "difficulty_level": "normal",
       "title": "農業委員会委員に山﨑明美氏を任命する同意案",
-      "summary": "農業従事者の山﨑明美氏を農業委員会委員に任命することへの同意を求める議案です。",
-      "content": "山﨑明美氏（農業従事者）を越谷市農業委員会委員に任命することについて、議会の同意を求めるものです。任期は令和6年（2024年）4月27日から令和9年（2027年）4月26日までの3年間です。\n\n本会議では全員一致により同意可決されました。\n\n出典：[越谷市議会「令和6年3月定例会 市長提出議案」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian603.html)、[同「令和6年3月定例会 会議の結果」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/giketsu/gikaikekka603.html)（2026年12月20日確認）"
+      "summary": "山﨑明美氏を農業委員会委員に任命することへの同意を求める議案です。",
+      "content": "山﨑明美氏を越谷市農業委員会委員に任命することについて、議会の同意を求めるものです。任期は令和6年（2024年）4月27日から令和9年（2027年）4月26日までの3年間です。\n\n本会議では全員一致により同意可決されました。\n\n出典：[越谷市「農業委員名簿」](https://www.city.koshigaya.saitama.jp/kurashi_shisei/jigyosha/nogyotochi/nougyouiinnkai/files/nougyouiinmeibo.pdf)、[越谷市議会「令和6年3月定例会」議会だより](https://www.city.koshigaya.saitama.jp/gikai/dayori/2024/224-2-3.html)、越谷市議会「令和6年3月定例会」会議録 発言42 福田晃市長"
     },
     {
       "id": "koshigaya-2024-03-bill-15-normal",
       "bill_id": "koshigaya-2024-03-bill-15",
       "difficulty_level": "normal",
       "title": "農業委員会委員に山﨑保夫氏を任命する同意案",
-      "summary": "元越谷市農業協同組合常勤監事の山﨑保夫氏を農業委員会委員に任命することへの同意を求める議案です。",
-      "content": "山﨑保夫氏（元越谷市農業協同組合常勤監事）を越谷市農業委員会委員に任命することについて、議会の同意を求めるものです。任期は令和6年（2024年）4月27日から令和9年（2027年）4月26日までの3年間です。\n\n本会議では全員一致により同意可決されました。\n\n出典：[越谷市議会「令和6年3月定例会 市長提出議案」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian603.html)、[同「令和6年3月定例会 会議の結果」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/giketsu/gikaikekka603.html)（2026年12月20日確認）"
+      "summary": "山﨑保夫氏を農業委員会委員に任命することへの同意を求める議案です。",
+      "content": "山﨑保夫氏を越谷市農業委員会委員に任命することについて、議会の同意を求めるものです。任期は令和6年（2024年）4月27日から令和9年（2027年）4月26日までの3年間です。\n\n本会議では全員一致により同意可決されました。\n\n出典：[越谷市「農業委員名簿」](https://www.city.koshigaya.saitama.jp/kurashi_shisei/jigyosha/nogyotochi/nougyouiinnkai/files/nougyouiinmeibo.pdf)、[越谷市議会「令和6年3月定例会」議会だより](https://www.city.koshigaya.saitama.jp/gikai/dayori/2024/224-2-3.html)、越谷市議会「令和6年3月定例会」会議録 発言42 福田晃市長"
     },
     {
       "id": "koshigaya-2024-03-bill-16-normal",
       "bill_id": "koshigaya-2024-03-bill-16",
       "difficulty_level": "normal",
       "title": "農業委員会委員に小野寺美佐子氏を任命する同意案",
-      "summary": "出羽地区大関団地自治会長の小野寺美佐子氏を農業委員会委員に任命することへの同意を求める議案です。",
-      "content": "小野寺美佐子氏（出羽地区大関団地自治会長）を越谷市農業委員会委員に任命することについて、議会の同意を求めるものです。任期は令和6年（2024年）4月27日から令和9年（2027年）4月26日までの3年間です。\n\n本会議では全員一致により同意可決されました。\n\n出典：[越谷市議会「令和6年3月定例会 市長提出議案」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian603.html)、[同「令和6年3月定例会 会議の結果」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/giketsu/gikaikekka603.html)（2026年12月20日確認）"
+      "summary": "小野寺美佐子氏を農業委員会委員に任命することへの同意を求める議案です。",
+      "content": "小野寺美佐子氏を越谷市農業委員会委員に任命することについて、議会の同意を求めるものです。任期は令和6年（2024年）4月27日から令和9年（2027年）4月26日までの3年間です。\n\n本会議では全員一致により同意可決されました。\n\n出典：[越谷市「農業委員名簿」](https://www.city.koshigaya.saitama.jp/kurashi_shisei/jigyosha/nogyotochi/nougyouiinnkai/files/nougyouiinmeibo.pdf)、[越谷市議会「令和6年3月定例会」議会だより](https://www.city.koshigaya.saitama.jp/gikai/dayori/2024/224-2-3.html)、越谷市議会「令和6年3月定例会」会議録 発言42 福田晃市長"
     },
     {
       "id": "koshigaya-2024-03-bill-17-normal",
@@ -671,7 +670,7 @@
       "difficulty_level": "normal",
       "title": "固定資産評価審査委員会委員に木村正英氏を選任する同意案",
       "summary": "任期満了となる木村正英氏を固定資産評価審査委員会委員に再び選任することへの同意案です。",
-      "content": "固定資産評価審査委員会委員の木村正英氏の任期が令和6年（2024年）3月31日に満了することに伴い、木村正英氏（土地家屋調査士）を後任委員に選任することについて、議会の同意を求めるものです。\n\n本会議では全員一致により同意可決されました。\n\n出典：[越谷市議会「令和6年3月定例会 市長提出議案」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian603.html)、[同「令和6年3月定例会 会議の結果」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/giketsu/gikaikekka603.html)（2026年12月20日確認）"
+      "content": "固定資産評価審査委員会委員の木村正英氏の任期が令和6年（2024年）3月31日に満了することに伴い、木村正英氏（土地家屋調査士）を後任委員に選任することについて、議会の同意を求めるものです。\n\n本会議では全員一致により同意可決されました。\n\n出典：[越谷市議会「令和6年3月定例会」議会だより](https://www.city.koshigaya.saitama.jp/gikai/dayori/2024/224-2-3.html)、越谷市議会「令和6年3月定例会」会議録 発言42 福田晃市長"
     },
     {
       "id": "koshigaya-2024-03-bill-18-normal",
@@ -679,7 +678,7 @@
       "difficulty_level": "normal",
       "title": "固定資産評価審査委員会委員に與喜多正人氏を選任する同意案",
       "summary": "任期満了となる與喜多正人氏を固定資産評価審査委員会委員に再び選任することへの同意案です。",
-      "content": "固定資産評価審査委員会委員の與喜多正人氏の任期が令和6年（2024年）4月2日に満了することに伴い、與喜多正人氏（税理士）を後任委員に選任することについて、議会の同意を求めるものです。\n\n本会議では全員一致により同意可決されました。\n\n出典：[越谷市議会「令和6年3月定例会 市長提出議案」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian603.html)、[同「令和6年3月定例会 会議の結果」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/giketsu/gikaikekka603.html)（2026年12月20日確認）"
+      "content": "固定資産評価審査委員会委員の與喜多正人氏の任期が令和6年（2024年）4月2日に満了することに伴い、與喜多正人氏（税理士）を後任委員に選任することについて、議会の同意を求めるものです。\n\n本会議では全員一致により同意可決されました。\n\n出典：[越谷市議会「令和6年3月定例会」議会だより](https://www.city.koshigaya.saitama.jp/gikai/dayori/2024/224-2-3.html)、越谷市議会「令和6年3月定例会」会議録 発言42 福田晃市長"
     },
     {
       "id": "koshigaya-2024-03-bill-19-normal",
@@ -687,7 +686,7 @@
       "difficulty_level": "normal",
       "title": "育児休業中の会計年度任用職員を勤勉手当の対象にする条例改正",
       "summary": "地方自治法の改正に伴い、育児休業をしている会計年度任用職員を勤勉手当の支給対象者とする条例改正です。",
-      "content": "地方自治法の一部改正に伴い、育児休業をしている会計年度任用職員を勤勉手当の支給対象者とするものです。令和6年4月1日から施行します。\n\n本会議では全員一致により可決されました。\n\n出典：[越谷市議会「令和6年3月定例会 市長提出議案」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian603.html)、[同「令和6年3月定例会 会議の結果」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/giketsu/gikaikekka603.html)（2026年12月20日確認）"
+      "content": "地方自治法の一部改正に伴い、育児休業をしている会計年度任用職員を勤勉手当の支給対象者とするものです。令和6年4月1日から施行します。\n\n本会議では全員一致により可決されました。\n\n出典：[越谷市議会「令和6年3月定例会」議会だより](https://www.city.koshigaya.saitama.jp/gikai/dayori/2024/224-2-3.html)、越谷市議会「令和6年3月定例会」会議録 発言42 福田晃市長"
     },
     {
       "id": "koshigaya-2024-03-bill-20-normal",
@@ -695,7 +694,7 @@
       "difficulty_level": "normal",
       "title": "児童発達支援センターの類型一元化に伴う特殊勤務手当条例の改正",
       "summary": "児童福祉法の改正による児童発達支援センターの類型一元化に伴い、特殊勤務手当条例を改正する議案です。",
-      "content": "児童福祉法の一部改正に伴い、児童発達支援センターの類型を一元化することに対応して条例を改正するものです。令和6年4月1日から施行します。具体的な手当額の変更は公式の議案概要には掲載されていません。\n\n本会議では全員一致により可決されました。\n\n出典：[越谷市議会「令和6年3月定例会 市長提出議案」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian603.html)、[同「令和6年3月定例会 会議の結果」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/giketsu/gikaikekka603.html)（2026年12月20日確認）"
+      "content": "児童福祉法の一部改正に伴い、児童発達支援センターの類型を一元化することに対応して条例を改正するものです。令和6年4月1日から施行します。具体的な手当額の変更は公式の議案概要には掲載されていません。\n\n本会議では全員一致により可決されました。\n\n出典：[越谷市議会「令和6年3月定例会」議会だより](https://www.city.koshigaya.saitama.jp/gikai/dayori/2024/224-2-3.html)、越谷市議会「令和6年3月定例会」会議録 発言42 福田晃市長"
     },
     {
       "id": "koshigaya-2024-03-bill-21-normal",
@@ -703,7 +702,7 @@
       "difficulty_level": "normal",
       "title": "公認会計士・小林正和氏との包括外部監査契約案",
       "summary": "令和6年4月1日から上限1,200万円で公認会計士の小林正和氏と包括外部監査契約を結ぶ議案です。",
-      "content": "包括外部監査契約に基づく監査と監査結果の報告を目的とする契約です。契約の始期は令和6年（2024年）4月1日、契約金額は1,200万円を上限とする額、相手方は公認会計士の小林正和氏です。\n\n本会議では全員一致により可決されました。\n\n出典：[越谷市議会「令和6年3月定例会 市長提出議案」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian603.html)、[同「令和6年3月定例会 会議の結果」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/giketsu/gikaikekka603.html)（2026年12月20日確認）"
+      "content": "包括外部監査契約に基づく監査と監査結果の報告を目的とする契約です。契約の始期は令和6年（2024年）4月1日、契約金額は1,200万円を上限とする額、相手方は公認会計士の小林正和氏です。\n\n本会議では全員一致により可決されました。\n\n出典：[越谷市議会「令和6年3月定例会」議会だより](https://www.city.koshigaya.saitama.jp/gikai/dayori/2024/224-2-3.html)、越谷市議会「令和6年3月定例会」会議録 発言42 福田晃市長"
     },
     {
       "id": "koshigaya-2024-03-bill-22-normal",
@@ -711,7 +710,7 @@
       "difficulty_level": "normal",
       "title": "65歳以上の介護保険料を見直す条例改正",
       "summary": "第1号被保険者（65歳以上）の介護保険料を見直す条例改正で、基準額は月6,000円とされました。",
-      "content": "第1号被保険者（65歳以上）に係る介護保険料の見直しを行うものです。議会だよりによると、令和6年度からの保険料の基準額は月6,000円、年額7万2,000円とし、階層ごとの保険料率を改定します。令和6年4月1日から施行します。\n\n本会議では賛成多数により可決されました。\n\n出典：[越谷市議会「令和6年3月定例会 市長提出議案」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian603.html)、[同「令和6年3月定例会 会議の結果」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/giketsu/gikaikekka603.html)（2026年12月20日確認）"
+      "content": "第1号被保険者（65歳以上）に係る介護保険料の見直しを行うものです。議会だよりによると、令和6年度からの保険料の基準額は月6,000円、年額7万2,000円とし、階層ごとの保険料率を改定します。令和6年4月1日から施行します。\n\n本会議では賛成多数により可決されました。\n\n出典：[越谷市議会「令和6年3月定例会」議会だより](https://www.city.koshigaya.saitama.jp/gikai/dayori/2024/224-2-3.html)、越谷市議会「令和6年3月定例会」会議録 発言42 福田晃市長"
     },
     {
       "id": "koshigaya-2024-03-bill-23-normal",
@@ -719,7 +718,7 @@
       "difficulty_level": "normal",
       "title": "軽費老人ホーム等の基準に関する関係6条例の改正",
       "summary": "厚生労働省令の改正に伴い、軽費老人ホームの設備・運営基準など関係6条例を改正する議案です。",
-      "content": "軽費老人ホームの設備及び運営に関する基準等（厚生労働省令）の一部改正に伴い、省令を参酌等して関係条例（6条例）について同様の改正を行うものです。令和6年4月1日から施行します。\n\n本会議では全員一致により可決されました。\n\n出典：[越谷市議会「令和6年3月定例会 市長提出議案」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian603.html)、[同「令和6年3月定例会 会議の結果」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/giketsu/gikaikekka603.html)（2026年12月20日確認）"
+      "content": "軽費老人ホームの設備及び運営に関する基準等（厚生労働省令）の一部改正に伴い、省令を参酌等して関係条例（6条例）について同様の改正を行うものです。令和6年4月1日から施行します。\n\n本会議では全員一致により可決されました。\n\n出典：[越谷市議会「令和6年3月定例会」議会だより](https://www.city.koshigaya.saitama.jp/gikai/dayori/2024/224-2-3.html)、越谷市議会「令和6年3月定例会」会議録 発言42 福田晃市長"
     },
     {
       "id": "koshigaya-2024-03-bill-24-normal",
@@ -727,7 +726,7 @@
       "difficulty_level": "normal",
       "title": "指定居宅サービス等の基準に関する関係5条例の改正",
       "summary": "厚生労働省令の改正に伴い、指定居宅サービス等の人員・設備・運営基準など関係5条例を改正する議案です。",
-      "content": "指定居宅サービス等の事業の人員、設備及び運営に関する基準等（厚生労働省令）の一部改正に伴い、省令を参酌等して関係条例（5条例）について同様の改正を行うものです。令和6年4月1日等から施行します。\n\n本会議では全員一致により可決されました。\n\n出典：[越谷市議会「令和6年3月定例会 市長提出議案」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian603.html)、[同「令和6年3月定例会 会議の結果」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/giketsu/gikaikekka603.html)（2026年12月20日確認）"
+      "content": "指定居宅サービス等の事業の人員、設備及び運営に関する基準等（厚生労働省令）の一部改正に伴い、省令を参酌等して関係条例（5条例）について同様の改正を行うものです。令和6年4月1日等から施行します。\n\n本会議では全員一致により可決されました。\n\n出典：[越谷市議会「令和6年3月定例会」議会だより](https://www.city.koshigaya.saitama.jp/gikai/dayori/2024/224-2-3.html)、越谷市議会「令和6年3月定例会」会議録 発言42 福田晃市長"
     },
     {
       "id": "koshigaya-2024-03-bill-25-normal",
@@ -735,7 +734,7 @@
       "difficulty_level": "normal",
       "title": "指定居宅介護支援等の基準に関する関係2条例の改正",
       "summary": "厚生労働省令の改正に伴い、指定居宅介護支援・指定介護予防支援の基準に関する関係2条例を改正する議案です。",
-      "content": "指定居宅介護支援等の事業の人員及び運営に関する基準等（厚生労働省令）の一部改正に伴い、省令を参酌等して関係条例（2条例）について同様の改正を行うものです。令和6年4月1日から施行します。\n\n本会議では全員一致により可決されました。\n\n出典：[越谷市議会「令和6年3月定例会 市長提出議案」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian603.html)、[同「令和6年3月定例会 会議の結果」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/giketsu/gikaikekka603.html)（2026年12月20日確認）"
+      "content": "指定居宅介護支援等の事業の人員及び運営に関する基準等（厚生労働省令）の一部改正に伴い、省令を参酌等して関係条例（2条例）について同様の改正を行うものです。令和6年4月1日から施行します。\n\n本会議では全員一致により可決されました。\n\n出典：[越谷市議会「令和6年3月定例会」議会だより](https://www.city.koshigaya.saitama.jp/gikai/dayori/2024/224-2-3.html)、越谷市議会「令和6年3月定例会」会議録 発言42 福田晃市長"
     },
     {
       "id": "koshigaya-2024-03-bill-26-normal",
@@ -743,7 +742,7 @@
       "difficulty_level": "normal",
       "title": "重度心身障害者医療費の支給対象者を明確化する条例改正",
       "summary": "重度心身障害者医療費の支給対象者について明確化を図る条例改正です。",
-      "content": "重度心身障害者医療費の支給対象者について、明確化を図るものです。公布の日から施行します。対象者の具体的な範囲は公式の議案概要には掲載されていません。\n\n本会議では全員一致により可決されました。\n\n出典：[越谷市議会「令和6年3月定例会 市長提出議案」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian603.html)、[同「令和6年3月定例会 会議の結果」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/giketsu/gikaikekka603.html)（2026年12月20日確認）"
+      "content": "重度心身障害者医療費の支給対象者について、明確化を図るものです。公布の日から施行します。対象者の具体的な範囲は公式の議案概要には掲載されていません。\n\n本会議では全員一致により可決されました。\n\n出典：[越谷市議会「令和6年3月定例会」議会だより](https://www.city.koshigaya.saitama.jp/gikai/dayori/2024/224-2-3.html)、越谷市議会「令和6年3月定例会」会議録 発言42 福田晃市長"
     },
     {
       "id": "koshigaya-2024-03-bill-27-normal",
@@ -751,7 +750,7 @@
       "difficulty_level": "normal",
       "title": "指定障害福祉サービス等の基準に関する関係4条例の改正",
       "summary": "厚生労働省令の改正に伴い、指定障害福祉サービス等の人員・設備・運営基準など関係4条例を改正する議案です。",
-      "content": "障害者の日常生活及び社会生活を総合的に支援するための法律に基づく指定障害福祉サービスの事業等の人員、設備及び運営に関する基準等（厚生労働省令）の一部改正に伴い、省令を参酌等して関係条例（4条例）について同様の改正を行うものです。令和6年4月1日等から施行します。\n\n本会議では全員一致により可決されました。\n\n出典：[越谷市議会「令和6年3月定例会 市長提出議案」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian603.html)、[同「令和6年3月定例会 会議の結果」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/giketsu/gikaikekka603.html)（2026年12月20日確認）"
+      "content": "障害者の日常生活及び社会生活を総合的に支援するための法律に基づく指定障害福祉サービスの事業等の人員、設備及び運営に関する基準等（厚生労働省令）の一部改正に伴い、省令を参酌等して関係条例（4条例）について同様の改正を行うものです。令和6年4月1日等から施行します。\n\n本会議では全員一致により可決されました。\n\n出典：[越谷市議会「令和6年3月定例会」議会だより](https://www.city.koshigaya.saitama.jp/gikai/dayori/2024/224-2-3.html)、越谷市議会「令和6年3月定例会」会議録 発言42 福田晃市長"
     },
     {
       "id": "koshigaya-2024-03-bill-28-normal",
@@ -759,7 +758,7 @@
       "difficulty_level": "normal",
       "title": "市立病院の診療科目等を見直す条例改正",
       "summary": "越谷市立病院の診療科目等について所要の改正を行う条例改正です。",
-      "content": "越谷市立病院の診療科目等について、所要の改正を行うものです。令和6年4月1日から施行します。診療科目の具体的な変更内容は公式の議案概要には掲載されていません。\n\n本会議では全員一致により可決されました。\n\n出典：[越谷市議会「令和6年3月定例会 市長提出議案」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian603.html)、[同「令和6年3月定例会 会議の結果」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/giketsu/gikaikekka603.html)（2026年12月20日確認）"
+      "content": "越谷市立病院の診療科目等について、所要の改正を行うものです。令和6年4月1日から施行します。診療科目の具体的な変更内容は公式の議案概要には掲載されていません。\n\n本会議では全員一致により可決されました。\n\n出典：[越谷市議会「令和6年3月定例会」議会だより](https://www.city.koshigaya.saitama.jp/gikai/dayori/2024/224-2-3.html)、越谷市議会「令和6年3月定例会」会議録 発言42 福田晃市長"
     },
     {
       "id": "koshigaya-2024-03-bill-29-normal",
@@ -767,7 +766,7 @@
       "difficulty_level": "normal",
       "title": "DV防止法の改正に伴う市営住宅条例の引用条項の改正",
       "summary": "配偶者からの暴力の防止及び被害者の保護等に関する法律の改正に伴い、市営住宅条例の引用条項を改正する議案です。",
-      "content": "配偶者からの暴力の防止及び被害者の保護等に関する法律の一部改正に伴い、条例中で引用する条項について改正を行うものです。令和6年4月1日から施行します。\n\n本会議では全員一致により可決されました。\n\n出典：[越谷市議会「令和6年3月定例会 市長提出議案」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian603.html)、[同「令和6年3月定例会 会議の結果」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/giketsu/gikaikekka603.html)（2026年12月20日確認）"
+      "content": "配偶者からの暴力の防止及び被害者の保護等に関する法律の一部改正に伴い、条例中で引用する条項について改正を行うものです。令和6年4月1日から施行します。\n\n本会議では全員一致により可決されました。\n\n出典：[越谷市議会「令和6年3月定例会」議会だより](https://www.city.koshigaya.saitama.jp/gikai/dayori/2024/224-2-3.html)、越谷市議会「令和6年3月定例会」会議録 発言42 福田晃市長"
     },
     {
       "id": "koshigaya-2024-03-bill-30-normal",
@@ -775,7 +774,7 @@
       "difficulty_level": "normal",
       "title": "地方自治法の改正に伴う公共下水道事業条例の引用条項の改正",
       "summary": "地方自治法の改正に伴い、公共下水道事業の設置等に関する条例の引用条項を改正する議案です。",
-      "content": "地方自治法の一部改正に伴い、条例中で引用する条項について改正を行うものです。令和6年4月1日から施行します。\n\n本会議では全員一致により可決されました。\n\n出典：[越谷市議会「令和6年3月定例会 市長提出議案」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian603.html)、[同「令和6年3月定例会 会議の結果」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/giketsu/gikaikekka603.html)（2026年12月20日確認）"
+      "content": "地方自治法の一部改正に伴い、条例中で引用する条項について改正を行うものです。令和6年4月1日から施行します。\n\n本会議では全員一致により可決されました。\n\n出典：[越谷市議会「令和6年3月定例会」議会だより](https://www.city.koshigaya.saitama.jp/gikai/dayori/2024/224-2-3.html)、越谷市議会「令和6年3月定例会」会議録 発言42 福田晃市長"
     },
     {
       "id": "koshigaya-2024-03-bill-31-normal",
@@ -783,7 +782,7 @@
       "difficulty_level": "normal",
       "title": "再生資源物の屋外保管を許可制にする新条例",
       "summary": "再生資源物の屋外保管による火災・崩落・騒音などを防ぐため、保管の適正化を定める新しい条例です。",
-      "content": "再生資源物の屋外における適正な保管について必要な事項を定め、火災・延焼、崩落、飛散その他の事故等を防止するとともに、騒音、振動、悪臭、水質の汚濁等の発生を防止・軽減し、市民生活の安全と生活環境の保全に寄与することを目的として制定するものです。議会だよりによると、屋外保管事業場の設置を許可制とし、市との事前協議や周辺住民等への説明会を経て許可申請を行うことを義務付け、立入検査や勧告・命令、罰則なども定めます。令和6年7月1日等から施行します（罰則規定は令和7年1月1日から）。\n\n本会議では全員一致により可決されました。\n\n出典：[越谷市議会「令和6年3月定例会 市長提出議案」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian603.html)、[同「令和6年3月定例会 会議の結果」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/giketsu/gikaikekka603.html)（2026年12月20日確認）"
+      "content": "再生資源物の屋外における適正な保管について必要な事項を定め、火災・延焼、崩落、飛散その他の事故等を防止するとともに、騒音、振動、悪臭、水質の汚濁等の発生を防止・軽減し、市民生活の安全と生活環境の保全に寄与することを目的として制定するものです。議会だよりによると、屋外保管事業場の設置を許可制とし、市との事前協議や周辺住民等への説明会を経て許可申請を行うことを義務付け、立入検査や勧告・命令、罰則なども定めます。令和6年7月1日等から施行します（罰則規定は令和7年1月1日から）。\n\n本会議では全員一致により可決されました。\n\n出典：[越谷市議会「令和6年3月定例会」議会だより](https://www.city.koshigaya.saitama.jp/gikai/dayori/2024/224-2-3.html)、越谷市議会「令和6年3月定例会」会議録 発言42 福田晃市長"
     },
     {
       "id": "koshigaya-2024-03-bill-32-normal",
@@ -791,7 +790,7 @@
       "difficulty_level": "normal",
       "title": "越谷流山線の整備に伴う市道10路線の廃止",
       "summary": "主要地方道越谷流山線の整備に伴い、市道10路線・延長3,247.31mを廃止する議案です。",
-      "content": "主要地方道越谷流山線の整備に伴うもの10路線、延長3,247.31mを廃止するものです。\n\n本会議では全員一致により可決されました。\n\n出典：[越谷市議会「令和6年3月定例会 市長提出議案」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian603.html)、[同「令和6年3月定例会 会議の結果」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/giketsu/gikaikekka603.html)（2026年12月20日確認）"
+      "content": "主要地方道越谷流山線の整備に伴うもの10路線、延長3,247.31mを廃止するものです。\n\n本会議では全員一致により可決されました。\n\n出典：[越谷市議会「令和6年3月定例会」議会だより](https://www.city.koshigaya.saitama.jp/gikai/dayori/2024/224-2-3.html)、越谷市議会「令和6年3月定例会」会議録 発言42 福田晃市長"
     },
     {
       "id": "koshigaya-2024-03-bill-33-normal",
@@ -799,7 +798,7 @@
       "difficulty_level": "normal",
       "title": "越谷流山線の整備に伴う市道12路線の認定",
       "summary": "主要地方道越谷流山線の整備に伴い、市道12路線・延長3,102.50mを認定する議案です。",
-      "content": "主要地方道越谷流山線の整備に伴うもの12路線、延長3,102.50mを認定するものです。\n\n本会議では全員一致により可決されました。\n\n出典：[越谷市議会「令和6年3月定例会 市長提出議案」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian603.html)、[同「令和6年3月定例会 会議の結果」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/giketsu/gikaikekka603.html)（2026年12月20日確認）"
+      "content": "主要地方道越谷流山線の整備に伴うもの12路線、延長3,102.50mを認定するものです。\n\n本会議では全員一致により可決されました。\n\n出典：[越谷市議会「令和6年3月定例会」議会だより](https://www.city.koshigaya.saitama.jp/gikai/dayori/2024/224-2-3.html)、越谷市議会「令和6年3月定例会」会議録 発言42 福田晃市長"
     },
     {
       "id": "koshigaya-2024-03-bill-34-normal",
@@ -807,7 +806,7 @@
       "difficulty_level": "normal",
       "title": "児童福祉施設の設備・運営基準を省令に合わせる条例改正",
       "summary": "厚生労働省令の改正に伴い、児童福祉施設の設備及び運営に関する基準を改正する議案です。",
-      "content": "児童福祉施設の設備及び運営に関する基準（厚生労働省令）の一部改正に伴い、省令を参酌して同様の改正を行うものです。令和6年4月1日から施行します。\n\n本会議では全員一致により可決されました。\n\n出典：[越谷市議会「令和6年3月定例会 市長提出議案」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian603.html)、[同「令和6年3月定例会 会議の結果」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/giketsu/gikaikekka603.html)（2026年12月20日確認）"
+      "content": "児童福祉施設の設備及び運営に関する基準（厚生労働省令）の一部改正に伴い、省令を参酌して同様の改正を行うものです。令和6年4月1日から施行します。\n\n本会議では全員一致により可決されました。\n\n出典：[越谷市議会「令和6年3月定例会」議会だより](https://www.city.koshigaya.saitama.jp/gikai/dayori/2024/224-2-3.html)、越谷市議会「令和6年3月定例会」会議録 発言42 福田晃市長"
     },
     {
       "id": "koshigaya-2024-03-bill-35-normal",
@@ -815,7 +814,7 @@
       "difficulty_level": "normal",
       "title": "指定通所支援の人員・設備・運営基準を省令に合わせる条例改正",
       "summary": "厚生労働省令の改正に伴い、指定通所支援の事業等の人員、設備及び運営等に関する基準を改正する議案です。",
-      "content": "児童福祉法に基づく指定通所支援の事業等の人員、設備及び運営に関する基準（厚生労働省令）の一部改正に伴い、省令を参酌等して同様の改正を行うものです。令和6年4月1日等から施行します。\n\n本会議では全員一致により可決されました。\n\n出典：[越谷市議会「令和6年3月定例会 市長提出議案」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian603.html)、[同「令和6年3月定例会 会議の結果」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/giketsu/gikaikekka603.html)（2026年12月20日確認）"
+      "content": "児童福祉法に基づく指定通所支援の事業等の人員、設備及び運営に関する基準（厚生労働省令）の一部改正に伴い、省令を参酌等して同様の改正を行うものです。令和6年4月1日等から施行します。\n\n本会議では全員一致により可決されました。\n\n出典：[越谷市議会「令和6年3月定例会」議会だより](https://www.city.koshigaya.saitama.jp/gikai/dayori/2024/224-2-3.html)、越谷市議会「令和6年3月定例会」会議録 発言42 福田晃市長"
     },
     {
       "id": "koshigaya-2024-03-bill-36-normal",
@@ -823,7 +822,7 @@
       "difficulty_level": "normal",
       "title": "特定教育・保育施設等の運営基準を内閣府令に合わせる条例改正",
       "summary": "内閣府令の改正に伴い、特定教育・保育施設及び特定地域型保育事業の運営に関する基準を改正する議案です。",
-      "content": "特定教育・保育施設及び特定地域型保育事業並びに特定子ども・子育て支援施設等の運営に関する基準（内閣府令）の一部改正に伴い、府令を参酌して同様の改正を行うものです。施行日は公式の議案概要には掲載されていません。\n\n本会議では全員一致により可決されました。\n\n出典：[越谷市議会「令和6年3月定例会 市長提出議案」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian603.html)、[同「令和6年3月定例会 会議の結果」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/giketsu/gikaikekka603.html)（2026年12月20日確認）"
+      "content": "特定教育・保育施設及び特定地域型保育事業並びに特定子ども・子育て支援施設等の運営に関する基準（内閣府令）の一部改正に伴い、府令を参酌して同様の改正を行うものです。施行日は公式の議案概要には掲載されていません。\n\n本会議では全員一致により可決されました。\n\n出典：[越谷市議会「令和6年3月定例会」議会だより](https://www.city.koshigaya.saitama.jp/gikai/dayori/2024/224-2-3.html)、越谷市議会「令和6年3月定例会」会議録 発言42 福田晃市長"
     },
     {
       "id": "koshigaya-2024-03-bill-37-normal",
@@ -831,7 +830,7 @@
       "difficulty_level": "normal",
       "title": "こども医療費の支給対象者等を明確化する条例改正",
       "summary": "こども医療費の支給対象者等について明確化を図る条例改正です。",
-      "content": "こども医療費の支給対象者等について、明確化を図るものです。公布の日から施行します。対象者の具体的な範囲は公式の議案概要には掲載されていません。\n\n本会議では全員一致により可決されました。\n\n出典：[越谷市議会「令和6年3月定例会 市長提出議案」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian603.html)、[同「令和6年3月定例会 会議の結果」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/giketsu/gikaikekka603.html)（2026年12月20日確認）"
+      "content": "こども医療費の支給対象者等について、明確化を図るものです。公布の日から施行します。対象者の具体的な範囲は公式の議案概要には掲載されていません。\n\n本会議では全員一致により可決されました。\n\n出典：[越谷市議会「令和6年3月定例会」議会だより](https://www.city.koshigaya.saitama.jp/gikai/dayori/2024/224-2-3.html)、越谷市議会「令和6年3月定例会」会議録 発言42 福田晃市長"
     },
     {
       "id": "koshigaya-2024-03-bill-38-normal",
@@ -839,7 +838,7 @@
       "difficulty_level": "normal",
       "title": "女性自立支援施設の設備・運営基準を定める新条例",
       "summary": "困難な問題を抱える女性への支援に関する法律の施行に伴い、女性自立支援施設の基準を定める新しい条例です。",
-      "content": "困難な問題を抱える女性への支援に関する法律が施行されることに伴い、女性自立支援施設の設備及び運営に関する基準（厚生労働省令）を参酌等して基準を定める条例を制定するものです。附則で越谷市婦人保護施設の設備及び運営に関する基準を定める条例を廃止します。令和6年4月1日から施行します。\n\n本会議では全員一致により可決されました。\n\n出典：[越谷市議会「令和6年3月定例会 市長提出議案」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian603.html)、[同「令和6年3月定例会 会議の結果」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/giketsu/gikaikekka603.html)（2026年12月20日確認）"
+      "content": "困難な問題を抱える女性への支援に関する法律が施行されることに伴い、女性自立支援施設の設備及び運営に関する基準（厚生労働省令）を参酌等して基準を定める条例を制定するものです。附則で越谷市婦人保護施設の設備及び運営に関する基準を定める条例を廃止します。令和6年4月1日から施行します。\n\n本会議では全員一致により可決されました。\n\n出典：[越谷市議会「令和6年3月定例会」議会だより](https://www.city.koshigaya.saitama.jp/gikai/dayori/2024/224-2-3.html)、越谷市議会「令和6年3月定例会」会議録 発言42 福田晃市長"
     },
     {
       "id": "koshigaya-2024-03-bill-39-normal",
@@ -847,7 +846,7 @@
       "difficulty_level": "normal",
       "title": "学校給食配送車3台を2,550万3,360円で取得する案",
       "summary": "学校給食配送車3台を2,550万3,360円で三菱ふそうトラック・バス株式会社南関東ふそうから取得する議案です。",
-      "content": "取得財産は学校給食配送車3台、取得価格は2,550万3,360円、契約の相手方は三菱ふそうトラック・バス株式会社南関東ふそうです。\n\n本会議では全員一致により可決されました。\n\n出典：[越谷市議会「令和6年3月定例会 市長提出議案」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian603.html)、[同「令和6年3月定例会 会議の結果」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/giketsu/gikaikekka603.html)（2026年12月20日確認）"
+      "content": "取得財産は学校給食配送車3台、取得価格は2,550万3,360円、契約の相手方は三菱ふそうトラック・バス株式会社南関東ふそうです。\n\n本会議では全員一致により可決されました。\n\n出典：[越谷市議会「令和6年3月定例会」議会だより](https://www.city.koshigaya.saitama.jp/gikai/dayori/2024/224-2-3.html)、越谷市議会「令和6年3月定例会」会議録 発言42 福田晃市長"
     },
     {
       "id": "koshigaya-2024-03-bill-40-normal",
@@ -855,7 +854,7 @@
       "difficulty_level": "normal",
       "title": "土木手数料と消防手数料を見直す条例改正",
       "summary": "土木手数料と消防手数料について改正する手数料条例の改正です。",
-      "content": "土木手数料と消防手数料について改正するもので、いずれも令和6年4月1日から施行します。金額の具体的な変更内容は公式の議案概要には掲載されていません。\n\n本会議では全員一致により可決されました。\n\n出典：[越谷市議会「令和6年3月定例会 市長提出議案」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian603.html)、[同「令和6年3月定例会 会議の結果」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/giketsu/gikaikekka603.html)（2026年12月20日確認）"
+      "content": "土木手数料と消防手数料について改正するもので、いずれも令和6年4月1日から施行します。金額の具体的な変更内容は公式の議案概要には掲載されていません。\n\n本会議では全員一致により可決されました。\n\n出典：[越谷市議会「令和6年3月定例会」議会だより](https://www.city.koshigaya.saitama.jp/gikai/dayori/2024/224-2-3.html)、越谷市議会「令和6年3月定例会」会議録 発言42 福田晃市長"
     },
     {
       "id": "koshigaya-2024-03-bill-41-normal",
@@ -863,7 +862,7 @@
       "difficulty_level": "normal",
       "title": "令和5年度一般会計補正予算（第9号）5億3,000万円",
       "summary": "令和5年度一般会計に5億3,000万円を追加する補正予算で、特別会計・病院・下水道の補正とあわせて提案されました。",
-      "content": "補正予算額は一般会計5億3,000万円、特別会計（3会計）▲7,100万円、病院事業会計▲1,400万円、公共下水道事業会計▲1億6,780万円です。議会だよりによると、歳入では事業費の確定等に伴う市債の整理や普通交付税の追加、歳出では事業費の確定等による整理や国の補正予算を活用した事業費の追加、財政調整基金への積立金の追加が主な内容です。\n\n本会議では全員一致により可決されました。\n\n出典：[越谷市議会「令和6年3月定例会 市長提出議案」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian603.html)、[同「令和6年3月定例会 会議の結果」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/giketsu/gikaikekka603.html)（2026年12月20日確認）"
+      "content": "補正予算額は一般会計5億3,000万円、特別会計（3会計）▲7,100万円、病院事業会計▲1,400万円、公共下水道事業会計▲1億6,780万円です。議会だよりによると、歳入では事業費の確定等に伴う市債の整理や普通交付税の追加、歳出では事業費の確定等による整理や国の補正予算を活用した事業費の追加、財政調整基金への積立金の追加が主な内容です。\n\n本会議では全員一致により可決されました。\n\n出典：[越谷市議会「令和6年3月定例会」議会だより](https://www.city.koshigaya.saitama.jp/gikai/dayori/2024/224-2-3.html)、越谷市議会「令和6年3月定例会」会議録 発言42 福田晃市長"
     },
     {
       "id": "koshigaya-2024-03-bill-42-normal",
@@ -871,7 +870,7 @@
       "difficulty_level": "normal",
       "title": "令和5年度国民健康保険特別会計補正予算（第3号）",
       "summary": "令和5年度国民健康保険特別会計の補正予算（第3号）です。",
-      "content": "令和5年度越谷市国民健康保険特別会計補正予算（第3号）です。会計別の補正額は、第41号議案の概要にまとめて示されています（特別会計3会計で▲7,100万円、病院事業会計▲1,400万円、公共下水道事業会計▲1億6,780万円）。この会計単独の補正額は公式の議案概要には掲載されていません。\n\n本会議では全員一致により可決されました。\n\n出典：[越谷市議会「令和6年3月定例会 市長提出議案」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian603.html)、[同「令和6年3月定例会 会議の結果」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/giketsu/gikaikekka603.html)（2026年12月20日確認）"
+      "content": "令和5年度越谷市国民健康保険特別会計補正予算（第3号）です。会計別の補正額は、第41号議案の概要にまとめて示されています（特別会計3会計で▲7,100万円、病院事業会計▲1,400万円、公共下水道事業会計▲1億6,780万円）。この会計単独の補正額は公式の議案概要には掲載されていません。\n\n本会議では全員一致により可決されました。\n\n出典：[越谷市議会「令和6年3月定例会」議会だより](https://www.city.koshigaya.saitama.jp/gikai/dayori/2024/224-2-3.html)、越谷市議会「令和6年3月定例会」会議録 発言42 福田晃市長"
     },
     {
       "id": "koshigaya-2024-03-bill-43-normal",
@@ -879,7 +878,7 @@
       "difficulty_level": "normal",
       "title": "令和5年度介護保険特別会計補正予算（第3号）",
       "summary": "令和5年度介護保険特別会計の補正予算（第3号）です。",
-      "content": "令和5年度越谷市介護保険特別会計補正予算（第3号）です。会計別の補正額は、第41号議案の概要にまとめて示されています（特別会計3会計で▲7,100万円、病院事業会計▲1,400万円、公共下水道事業会計▲1億6,780万円）。この会計単独の補正額は公式の議案概要には掲載されていません。\n\n本会議では全員一致により可決されました。\n\n出典：[越谷市議会「令和6年3月定例会 市長提出議案」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian603.html)、[同「令和6年3月定例会 会議の結果」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/giketsu/gikaikekka603.html)（2026年12月20日確認）"
+      "content": "令和5年度越谷市介護保険特別会計補正予算（第3号）です。会計別の補正額は、第41号議案の概要にまとめて示されています（特別会計3会計で▲7,100万円、病院事業会計▲1,400万円、公共下水道事業会計▲1億6,780万円）。この会計単独の補正額は公式の議案概要には掲載されていません。\n\n本会議では全員一致により可決されました。\n\n出典：[越谷市議会「令和6年3月定例会」議会だより](https://www.city.koshigaya.saitama.jp/gikai/dayori/2024/224-2-3.html)、越谷市議会「令和6年3月定例会」会議録 発言42 福田晃市長"
     },
     {
       "id": "koshigaya-2024-03-bill-44-normal",
@@ -887,7 +886,7 @@
       "difficulty_level": "normal",
       "title": "令和5年度都市計画事業西大袋土地区画整理事業費特別会計補正予算（第2号）",
       "summary": "令和5年度都市計画事業西大袋土地区画整理事業費特別会計の補正予算（第2号）です。",
-      "content": "令和5年度越谷市都市計画事業西大袋土地区画整理事業費特別会計補正予算（第2号）です。会計別の補正額は、第41号議案の概要にまとめて示されています（特別会計3会計で▲7,100万円、病院事業会計▲1,400万円、公共下水道事業会計▲1億6,780万円）。この会計単独の補正額は公式の議案概要には掲載されていません。\n\n本会議では全員一致により可決されました。\n\n出典：[越谷市議会「令和6年3月定例会 市長提出議案」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian603.html)、[同「令和6年3月定例会 会議の結果」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/giketsu/gikaikekka603.html)（2026年12月20日確認）"
+      "content": "令和5年度越谷都市計画事業西大袋土地区画整理事業費特別会計補正予算（第2号）です。会計別の補正額は、第41号議案の概要にまとめて示されています（特別会計3会計で▲7,100万円、病院事業会計▲1,400万円、公共下水道事業会計▲1億6,780万円）。この会計単独の補正額は公式の議案概要には掲載されていません。\n\n本会議では全員一致により可決されました。\n\n出典：[越谷市議会「令和6年3月定例会」議会だより](https://www.city.koshigaya.saitama.jp/gikai/dayori/2024/224-2-3.html)、越谷市議会「令和6年3月定例会」会議録 発言42 福田晃市長"
     },
     {
       "id": "koshigaya-2024-03-bill-45-normal",
@@ -895,7 +894,7 @@
       "difficulty_level": "normal",
       "title": "令和5年度病院事業会計補正予算（第2号）",
       "summary": "令和5年度病院事業会計の補正予算（第2号）です。",
-      "content": "令和5年度越谷市病院事業会計補正予算（第2号）です。会計別の補正額は、第41号議案の概要にまとめて示されています（特別会計3会計で▲7,100万円、病院事業会計▲1,400万円、公共下水道事業会計▲1億6,780万円）。この会計単独の補正額は公式の議案概要には掲載されていません。\n\n本会議では全員一致により可決されました。\n\n出典：[越谷市議会「令和6年3月定例会 市長提出議案」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian603.html)、[同「令和6年3月定例会 会議の結果」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/giketsu/gikaikekka603.html)（2026年12月20日確認）"
+      "content": "令和5年度越谷市病院事業会計補正予算（第2号）です。会計別の補正額は、第41号議案の概要にまとめて示されています（特別会計3会計で▲7,100万円、病院事業会計▲1,400万円、公共下水道事業会計▲1億6,780万円）。この会計単独の補正額は公式の議案概要には掲載されていません。\n\n本会議では全員一致により可決されました。\n\n出典：[越谷市議会「令和6年3月定例会」議会だより](https://www.city.koshigaya.saitama.jp/gikai/dayori/2024/224-2-3.html)、越谷市議会「令和6年3月定例会」会議録 発言42 福田晃市長"
     },
     {
       "id": "koshigaya-2024-03-bill-46-normal",
@@ -903,7 +902,7 @@
       "difficulty_level": "normal",
       "title": "令和5年度公共下水道事業会計補正予算（第1号）",
       "summary": "令和5年度公共下水道事業会計の補正予算（第1号）です。",
-      "content": "令和5年度越谷市公共下水道事業会計補正予算（第1号）です。会計別の補正額は、第41号議案の概要にまとめて示されています（特別会計3会計で▲7,100万円、病院事業会計▲1,400万円、公共下水道事業会計▲1億6,780万円）。この会計単独の補正額は公式の議案概要には掲載されていません。\n\n本会議では全員一致により可決されました。\n\n出典：[越谷市議会「令和6年3月定例会 市長提出議案」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian603.html)、[同「令和6年3月定例会 会議の結果」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/giketsu/gikaikekka603.html)（2026年12月20日確認）"
+      "content": "令和5年度越谷市公共下水道事業会計補正予算（第1号）です。会計別の補正額は、第41号議案の概要にまとめて示されています（特別会計3会計で▲7,100万円、病院事業会計▲1,400万円、公共下水道事業会計▲1億6,780万円）。この会計単独の補正額は公式の議案概要には掲載されていません。\n\n本会議では全員一致により可決されました。\n\n出典：[越谷市議会「令和6年3月定例会」議会だより](https://www.city.koshigaya.saitama.jp/gikai/dayori/2024/224-2-3.html)、越谷市議会「令和6年3月定例会」会議録 発言42 福田晃市長"
     },
     {
       "id": "koshigaya-2024-03-bill-47-normal",
@@ -911,7 +910,7 @@
       "difficulty_level": "normal",
       "title": "令和6年度一般会計当初予算1,157億円",
       "summary": "令和6年度一般会計当初予算は1,157億円で、特別会計・病院・下水道を合わせた総額は2,020億8,920万円です。",
-      "content": "令和6年度の当初予算です。予算額は一般会計1,157億円、特別会計（7会計）613億9,200万円、病院事業会計145億2,980万円、公共下水道事業会計104億6,740万円です。\n\n本会議では全員一致により可決されました。\n\n出典：[越谷市議会「令和6年3月定例会 市長提出議案」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian603.html)、[同「令和6年3月定例会 会議の結果」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/giketsu/gikaikekka603.html)（2026年12月20日確認）"
+      "content": "令和6年度の当初予算です。予算額は一般会計1,157億円、特別会計（7会計）613億9,200万円、病院事業会計145億2,980万円、公共下水道事業会計104億6,740万円です。\n\n本会議では全員一致により可決されました。\n\n出典：[越谷市議会「令和6年3月定例会」議会だより](https://www.city.koshigaya.saitama.jp/gikai/dayori/2024/224-2-3.html)、越谷市議会「令和6年3月定例会」会議録 発言42 福田晃市長"
     },
     {
       "id": "koshigaya-2024-03-bill-48-normal",
@@ -919,7 +918,7 @@
       "difficulty_level": "normal",
       "title": "令和6年度国民健康保険特別会計当初予算",
       "summary": "令和6年度国民健康保険特別会計の当初予算です。",
-      "content": "令和6年度越谷市国民健康保険特別会計予算です。会計別の予算額は第47号議案の概要にまとめて示されています（特別会計7会計で613億9,200万円、病院事業会計145億2,980万円、公共下水道事業会計104億6,740万円）。この会計単独の予算額は公式の議案概要には掲載されていません。\n\n本会議では賛成多数により可決されました。\n\n出典：[越谷市議会「令和6年3月定例会 市長提出議案」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian603.html)、[同「令和6年3月定例会 会議の結果」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/giketsu/gikaikekka603.html)（2026年12月20日確認）"
+      "content": "令和6年度越谷市国民健康保険特別会計予算です。会計別の予算額は第47号議案の概要にまとめて示されています（特別会計7会計で613億9,200万円、病院事業会計145億2,980万円、公共下水道事業会計104億6,740万円）。この会計単独の予算額は公式の議案概要には掲載されていません。\n\n本会議では賛成多数により可決されました。\n\n出典：[越谷市議会「令和6年3月定例会」議会だより](https://www.city.koshigaya.saitama.jp/gikai/dayori/2024/224-2-3.html)、越谷市議会「令和6年3月定例会」会議録 発言42 福田晃市長"
     },
     {
       "id": "koshigaya-2024-03-bill-49-normal",
@@ -927,7 +926,7 @@
       "difficulty_level": "normal",
       "title": "令和6年度後期高齢者医療特別会計当初予算",
       "summary": "令和6年度後期高齢者医療特別会計の当初予算です。",
-      "content": "令和6年度越谷市後期高齢者医療特別会計予算です。会計別の予算額は第47号議案の概要にまとめて示されています（特別会計7会計で613億9,200万円、病院事業会計145億2,980万円、公共下水道事業会計104億6,740万円）。この会計単独の予算額は公式の議案概要には掲載されていません。\n\n本会議では全員一致により可決されました。\n\n出典：[越谷市議会「令和6年3月定例会 市長提出議案」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian603.html)、[同「令和6年3月定例会 会議の結果」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/giketsu/gikaikekka603.html)（2026年12月20日確認）"
+      "content": "令和6年度越谷市後期高齢者医療特別会計予算です。会計別の予算額は第47号議案の概要にまとめて示されています（特別会計7会計で613億9,200万円、病院事業会計145億2,980万円、公共下水道事業会計104億6,740万円）。この会計単独の予算額は公式の議案概要には掲載されていません。\n\n本会議では全員一致により可決されました。\n\n出典：[越谷市議会「令和6年3月定例会」議会だより](https://www.city.koshigaya.saitama.jp/gikai/dayori/2024/224-2-3.html)、越谷市議会「令和6年3月定例会」会議録 発言42 福田晃市長"
     },
     {
       "id": "koshigaya-2024-03-bill-50-normal",
@@ -935,7 +934,7 @@
       "difficulty_level": "normal",
       "title": "令和6年度介護保険特別会計当初予算",
       "summary": "令和6年度介護保険特別会計の当初予算です。",
-      "content": "令和6年度越谷市介護保険特別会計予算です。会計別の予算額は第47号議案の概要にまとめて示されています（特別会計7会計で613億9,200万円、病院事業会計145億2,980万円、公共下水道事業会計104億6,740万円）。この会計単独の予算額は公式の議案概要には掲載されていません。\n\n本会議では賛成多数により可決されました。\n\n出典：[越谷市議会「令和6年3月定例会 市長提出議案」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian603.html)、[同「令和6年3月定例会 会議の結果」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/giketsu/gikaikekka603.html)（2026年12月20日確認）"
+      "content": "令和6年度越谷市介護保険特別会計予算です。会計別の予算額は第47号議案の概要にまとめて示されています（特別会計7会計で613億9,200万円、病院事業会計145億2,980万円、公共下水道事業会計104億6,740万円）。この会計単独の予算額は公式の議案概要には掲載されていません。\n\n本会議では賛成多数により可決されました。\n\n出典：[越谷市議会「令和6年3月定例会」議会だより](https://www.city.koshigaya.saitama.jp/gikai/dayori/2024/224-2-3.html)、越谷市議会「令和6年3月定例会」会議録 発言42 福田晃市長"
     },
     {
       "id": "koshigaya-2024-03-bill-51-normal",
@@ -943,7 +942,7 @@
       "difficulty_level": "normal",
       "title": "令和6年度母子父子寡婦福祉資金貸付金特別会計当初予算",
       "summary": "令和6年度母子父子寡婦福祉資金貸付金特別会計の当初予算です。",
-      "content": "令和6年度越谷市母子父子寡婦福祉資金貸付金特別会計予算です。会計別の予算額は第47号議案の概要にまとめて示されています（特別会計7会計で613億9,200万円、病院事業会計145億2,980万円、公共下水道事業会計104億6,740万円）。この会計単独の予算額は公式の議案概要には掲載されていません。\n\n本会議では全員一致により可決されました。\n\n出典：[越谷市議会「令和6年3月定例会 市長提出議案」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian603.html)、[同「令和6年3月定例会 会議の結果」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/giketsu/gikaikekka603.html)（2026年12月20日確認）"
+      "content": "令和6年度越谷市母子父子寡婦福祉資金貸付金特別会計予算です。会計別の予算額は第47号議案の概要にまとめて示されています（特別会計7会計で613億9,200万円、病院事業会計145億2,980万円、公共下水道事業会計104億6,740万円）。この会計単独の予算額は公式の議案概要には掲載されていません。\n\n本会議では全員一致により可決されました。\n\n出典：[越谷市議会「令和6年3月定例会」議会だより](https://www.city.koshigaya.saitama.jp/gikai/dayori/2024/224-2-3.html)、越谷市議会「令和6年3月定例会」会議録 発言42 福田晃市長"
     },
     {
       "id": "koshigaya-2024-03-bill-52-normal",
@@ -951,7 +950,7 @@
       "difficulty_level": "normal",
       "title": "令和6年度都市計画事業東越谷土地区画整理事業費特別会計当初予算",
       "summary": "令和6年度都市計画事業東越谷土地区画整理事業費特別会計の当初予算です。",
-      "content": "令和6年度越谷市都市計画事業東越谷土地区画整理事業費特別会計予算です。会計別の予算額は第47号議案の概要にまとめて示されています（特別会計7会計で613億9,200万円、病院事業会計145億2,980万円、公共下水道事業会計104億6,740万円）。この会計単独の予算額は公式の議案概要には掲載されていません。\n\n本会議では全員一致により可決されました。\n\n出典：[越谷市議会「令和6年3月定例会 市長提出議案」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian603.html)、[同「令和6年3月定例会 会議の結果」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/giketsu/gikaikekka603.html)（2026年12月20日確認）"
+      "content": "令和6年度越谷都市計画事業東越谷土地区画整理事業費特別会計予算です。会計別の予算額は第47号議案の概要にまとめて示されています（特別会計7会計で613億9,200万円、病院事業会計145億2,980万円、公共下水道事業会計104億6,740万円）。この会計単独の予算額は公式の議案概要には掲載されていません。\n\n本会議では全員一致により可決されました。\n\n出典：[越谷市議会「令和6年3月定例会」議会だより](https://www.city.koshigaya.saitama.jp/gikai/dayori/2024/224-2-3.html)、越谷市議会「令和6年3月定例会」会議録 発言42 福田晃市長"
     },
     {
       "id": "koshigaya-2024-03-bill-53-normal",
@@ -959,7 +958,7 @@
       "difficulty_level": "normal",
       "title": "令和6年度都市計画事業西大袋土地区画整理事業費特別会計当初予算",
       "summary": "令和6年度都市計画事業西大袋土地区画整理事業費特別会計の当初予算です。",
-      "content": "令和6年度越谷市都市計画事業西大袋土地区画整理事業費特別会計予算です。会計別の予算額は第47号議案の概要にまとめて示されています（特別会計7会計で613億9,200万円、病院事業会計145億2,980万円、公共下水道事業会計104億6,740万円）。この会計単独の予算額は公式の議案概要には掲載されていません。\n\n本会議では全員一致により可決されました。\n\n出典：[越谷市議会「令和6年3月定例会 市長提出議案」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian603.html)、[同「令和6年3月定例会 会議の結果」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/giketsu/gikaikekka603.html)（2026年12月20日確認）"
+      "content": "令和6年度越谷都市計画事業西大袋土地区画整理事業費特別会計予算です。会計別の予算額は第47号議案の概要にまとめて示されています（特別会計7会計で613億9,200万円、病院事業会計145億2,980万円、公共下水道事業会計104億6,740万円）。この会計単独の予算額は公式の議案概要には掲載されていません。\n\n本会議では全員一致により可決されました。\n\n出典：[越谷市議会「令和6年3月定例会」議会だより](https://www.city.koshigaya.saitama.jp/gikai/dayori/2024/224-2-3.html)、越谷市議会「令和6年3月定例会」会議録 発言42 福田晃市長"
     },
     {
       "id": "koshigaya-2024-03-bill-54-normal",
@@ -967,7 +966,7 @@
       "difficulty_level": "normal",
       "title": "令和6年度公共用地先行取得事業費特別会計当初予算",
       "summary": "令和6年度公共用地先行取得事業費特別会計の当初予算です。",
-      "content": "令和6年度越谷市公共用地先行取得事業費特別会計予算です。会計別の予算額は第47号議案の概要にまとめて示されています（特別会計7会計で613億9,200万円、病院事業会計145億2,980万円、公共下水道事業会計104億6,740万円）。この会計単独の予算額は公式の議案概要には掲載されていません。\n\n本会議では全員一致により可決されました。\n\n出典：[越谷市議会「令和6年3月定例会 市長提出議案」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian603.html)、[同「令和6年3月定例会 会議の結果」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/giketsu/gikaikekka603.html)（2026年12月20日確認）"
+      "content": "令和6年度越谷市公共用地先行取得事業費特別会計予算です。会計別の予算額は第47号議案の概要にまとめて示されています（特別会計7会計で613億9,200万円、病院事業会計145億2,980万円、公共下水道事業会計104億6,740万円）。この会計単独の予算額は公式の議案概要には掲載されていません。\n\n本会議では全員一致により可決されました。\n\n出典：[越谷市議会「令和6年3月定例会」議会だより](https://www.city.koshigaya.saitama.jp/gikai/dayori/2024/224-2-3.html)、越谷市議会「令和6年3月定例会」会議録 発言42 福田晃市長"
     },
     {
       "id": "koshigaya-2024-03-bill-55-normal",
@@ -975,7 +974,7 @@
       "difficulty_level": "normal",
       "title": "令和6年度病院事業会計当初予算",
       "summary": "令和6年度病院事業会計の当初予算です。",
-      "content": "令和6年度越谷市病院事業会計予算です。会計別の予算額は第47号議案の概要にまとめて示されています（特別会計7会計で613億9,200万円、病院事業会計145億2,980万円、公共下水道事業会計104億6,740万円）。この会計単独の予算額は公式の議案概要には掲載されていません。\n\n本会議では全員一致により可決されました。\n\n出典：[越谷市議会「令和6年3月定例会 市長提出議案」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian603.html)、[同「令和6年3月定例会 会議の結果」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/giketsu/gikaikekka603.html)（2026年12月20日確認）"
+      "content": "令和6年度越谷市病院事業会計予算です。会計別の予算額は第47号議案の概要にまとめて示されています（特別会計7会計で613億9,200万円、病院事業会計145億2,980万円、公共下水道事業会計104億6,740万円）。この会計単独の予算額は公式の議案概要には掲載されていません。\n\n本会議では全員一致により可決されました。\n\n出典：[越谷市議会「令和6年3月定例会」議会だより](https://www.city.koshigaya.saitama.jp/gikai/dayori/2024/224-2-3.html)、越谷市議会「令和6年3月定例会」会議録 発言42 福田晃市長"
     },
     {
       "id": "koshigaya-2024-03-bill-56-normal",
@@ -983,7 +982,7 @@
       "difficulty_level": "normal",
       "title": "令和6年度公共下水道事業会計当初予算",
       "summary": "令和6年度公共下水道事業会計の当初予算です。",
-      "content": "令和6年度越谷市公共下水道事業会計予算です。会計別の予算額は第47号議案の概要にまとめて示されています（特別会計7会計で613億9,200万円、病院事業会計145億2,980万円、公共下水道事業会計104億6,740万円）。この会計単独の予算額は公式の議案概要には掲載されていません。\n\n本会議では全員一致により可決されました。\n\n出典：[越谷市議会「令和6年3月定例会 市長提出議案」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/sityo/sityogian603.html)、[同「令和6年3月定例会 会議の結果」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/giketsu/gikaikekka603.html)（2026年12月20日確認）"
+      "content": "令和6年度越谷市公共下水道事業会計予算です。会計別の予算額は第47号議案の概要にまとめて示されています（特別会計7会計で613億9,200万円、病院事業会計145億2,980万円、公共下水道事業会計104億6,740万円）。この会計単独の予算額は公式の議案概要には掲載されていません。\n\n本会議では全員一致により可決されました。\n\n出典：[越谷市議会「令和6年3月定例会」議会だより](https://www.city.koshigaya.saitama.jp/gikai/dayori/2024/224-2-3.html)、越谷市議会「令和6年3月定例会」会議録 発言42 福田晃市長"
     },
     {
       "id": "koshigaya-2024-03-bill-gi1-normal",
@@ -991,7 +990,7 @@
       "difficulty_level": "normal",
       "title": "女性差別撤廃条約選択議定書の批准を求める意見書",
       "summary": "国会と政府に女性差別撤廃条約の選択議定書の批准と国内法制の整備を求める議員提出の意見書です。",
-      "content": "山田裕子議員ほか5人の共同提案です。意見書の要旨は、国会および政府において、男女共同参画社会の実現に向けて「女性差別撤廃条約」の選択議定書を批准し、国内法制を着実に整備されることを求めるものです。提出先は衆議院議長、参議院議長、内閣総理大臣、内閣官房長官、内閣府特命担当大臣（男女共同参画）、総務大臣、法務大臣、外務大臣です（議会だより224号）。\n\n本会議では賛成多数により可決されました。\n\n出典：[越谷市議会「令和6年3月定例会 議員提出議案」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/giin/giingian603.html)、[同「令和6年3月定例会 会議の結果」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/giketsu/gikaikekka603.html)（2026年12月20日確認）"
+      "content": "山田裕子議員ほか5人の共同提案です。意見書の要旨は、国会および政府において、男女共同参画社会の実現に向けて「女性差別撤廃条約」の選択議定書を批准し、国内法制を着実に整備されることを求めるものです。提出先は衆議院議長、参議院議長、内閣総理大臣、内閣官房長官、内閣府特命担当大臣（男女共同参画）、総務大臣、法務大臣、外務大臣です（議会だより224号）。\n\n本会議では賛成多数により可決されました。\n\n出典：[越谷市議会「令和6年3月定例会」議会だより](https://www.city.koshigaya.saitama.jp/gikai/dayori/2024/224-2-3.html)、越谷市議会「令和6年3月定例会」会議録 発言1 (名簿)"
     },
     {
       "id": "koshigaya-2024-03-bill-gi2-normal",
@@ -999,7 +998,7 @@
       "difficulty_level": "normal",
       "title": "金権腐敗政治の一掃を国に求める意見書",
       "summary": "金権腐敗政治を一掃するよう国に求める議員提出の意見書です。",
-      "content": "金権腐敗政治を一掃するよう国に求める意見書を提出するものです。同じ会期に採択された請願（6請願第1号）の意見書要旨は、裏金作りに関与した政治家全員の証人喚問を行うことと、政治資金パーティー券購入を含めて企業・団体献金を全面的に禁止することでした（議会だより224号）。意見書本文の詳細は公式の議案概要には掲載されていません。\n\n本会議では賛成多数により可決されました。\n\n出典：[越谷市議会「令和6年3月定例会 議員提出議案」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/giin/giingian603.html)、[同「令和6年3月定例会 会議の結果」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/giketsu/gikaikekka603.html)（2026年12月20日確認）"
+      "content": "金権腐敗政治を一掃するよう国に求める意見書を提出するものです。同じ会期に採択された請願（6請願第1号）の意見書要旨は、裏金作りに関与した政治家全員の証人喚問を行うことと、政治資金パーティー券購入を含めて企業・団体献金を全面的に禁止することでした（議会だより224号）。意見書本文の詳細は公式の議案概要には掲載されていません。\n\n本会議では賛成多数により可決されました。\n\n出典：[越谷市議会「令和6年3月定例会」議会だより](https://www.city.koshigaya.saitama.jp/gikai/dayori/2024/224-2-3.html)、越谷市議会「令和6年3月定例会」会議録 発言1 (名簿)"
     },
     {
       "id": "koshigaya-2024-03-bill-iin1-normal",
@@ -1007,7 +1006,7 @@
       "difficulty_level": "normal",
       "title": "市長の専決処分事項の指定を一部改正する委員会提出議案",
       "summary": "地方自治法の改正に伴い、市長の専決処分事項の指定を一部改正する委員会提出議案です。",
-      "content": "地方自治法の一部が改正されることに伴い、所要の改正を行う必要があるため提案されたものです。改正の具体的な内容は公式の提案理由には掲載されていません。\n\n本会議では全員一致により可決されました。\n\n出典：[越谷市議会「令和6年3月定例会 委員会提出議案」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/iinkai/iinkaigian603.html)、[同「令和6年3月定例会 会議の結果」](https://www.city.koshigaya.saitama.jp/gikai/singi/gian/giketsu/gikaikekka603.html)（2026年12月20日確認）"
+      "content": "地方自治法の一部が改正されることに伴い、所要の改正を行う必要があるため提案されたものです。改正の具体的な内容は公式の提案理由には掲載されていません。\n\n本会議では全員一致により可決されました。\n\n出典：[越谷市議会「令和6年3月定例会」議会だより](https://www.city.koshigaya.saitama.jp/gikai/dayori/2024/224-2-3.html)、越谷市議会「令和6年3月定例会」会議録 発言1 (名簿)"
     }
   ],
   "committee_meetings": [
@@ -1017,8 +1016,8 @@
       "committee_name": "総務常任委員会",
       "title": "令和6年3月定例会 総務常任委員会",
       "meeting_date": "2024-03-07",
-      "summary": "令和6年3月定例会で総務常任委員会に付託された議案3件と請願1件を審査しました。3月7日・8日に開催予定とされた委員会日程に基づきます。審査結果は委員会審査結果ページによります。",
-      "source_url": "https://www.city.koshigaya.saitama.jp/gikai/singi/kaiki/iinkai/iinkainittei603.html"
+      "summary": "令和6年3月定例会で総務常任委員会に付託された議案3件と請願1件を審査しました。",
+      "source_url": "https://koshigaya.gijiroku.com/g07_Video2_Search.asp?Sflg=1&TITL=%91%8D%96%B1%8F%ED%94C"
     },
     {
       "id": "koshigaya-2024-03-committee-minsei",
@@ -1026,8 +1025,8 @@
       "committee_name": "民生常任委員会",
       "title": "令和6年3月定例会 民生常任委員会",
       "meeting_date": "2024-03-11",
-      "summary": "令和6年3月定例会で民生常任委員会に付託された議案7件を審査しました。3月11日・12日に開催予定とされた委員会日程に基づきます。審査結果は委員会審査結果ページによります。",
-      "source_url": "https://www.city.koshigaya.saitama.jp/gikai/singi/kaiki/iinkai/iinkainittei603.html"
+      "summary": "令和6年3月定例会で民生常任委員会に付託された議案7件を審査しました。",
+      "source_url": "https://koshigaya.gijiroku.com/g07_Video2_Search.asp?Sflg=1&TITL=%96%AF%90%B6%8F%ED%94C"
     },
     {
       "id": "koshigaya-2024-03-committee-kankyo-kensetsu",
@@ -1035,8 +1034,8 @@
       "committee_name": "環境経済・建設常任委員会",
       "title": "令和6年3月定例会 環境経済・建設常任委員会",
       "meeting_date": "2024-03-07",
-      "summary": "令和6年3月定例会で環境経済・建設常任委員会に付託された議案5件を審査しました。3月7日・8日に開催予定とされた委員会日程に基づきます。審査結果は委員会審査結果ページによります。",
-      "source_url": "https://www.city.koshigaya.saitama.jp/gikai/singi/kaiki/iinkai/iinkainittei603.html"
+      "summary": "令和6年3月定例会で環境経済・建設常任委員会に付託された議案5件を審査しました。",
+      "source_url": "https://koshigaya.gijiroku.com/g07_Video2_Search.asp?Sflg=1&TITL=%8A%C2%8B%AB%8Co%8D%CF%81E%8C%9A%90%DD%8F%ED%94C"
     },
     {
       "id": "koshigaya-2024-03-committee-kodomo-kyoiku",
@@ -1044,8 +1043,8 @@
       "committee_name": "子ども・教育常任委員会",
       "title": "令和6年3月定例会 子ども・教育常任委員会",
       "meeting_date": "2024-03-11",
-      "summary": "令和6年3月定例会で子ども・教育常任委員会に付託された議案6件を審査しました。3月11日・12日に開催予定とされた委員会日程に基づきます。審査結果は委員会審査結果ページによります。",
-      "source_url": "https://www.city.koshigaya.saitama.jp/gikai/singi/kaiki/iinkai/iinkainittei603.html"
+      "summary": "令和6年3月定例会で子ども・教育常任委員会に付託された議案6件を審査しました。",
+      "source_url": "https://koshigaya.gijiroku.com/g07_Video2_Search.asp?Sflg=1&TITL=%8Eq%82%C7%82%E0%81E%8B%B3%88%E7%8F%ED%94C&TYY=2026&TMM=3"
     },
     {
       "id": "koshigaya-2024-03-committee-yosan-kessan",
@@ -1053,8 +1052,8 @@
       "committee_name": "予算決算常任委員会",
       "title": "令和6年3月定例会 予算決算常任委員会",
       "meeting_date": "2024-03-06",
-      "summary": "令和6年3月定例会で予算決算常任委員会に付託された議案17件を審査しました。全体会は3月6日と3月18日、分科会は3月7日・8日と3月11日・12日に開催予定とされた委員会日程に基づきます。審査結果は委員会審査結果ページによります。",
-      "source_url": "https://www.city.koshigaya.saitama.jp/gikai/singi/kaiki/iinkai/iinkainittei603.html"
+      "summary": "令和6年3月定例会で予算決算常任委員会に付託された議案17件を審査しました。全体会は3月6日と3月18日に開かれました。",
+      "source_url": "https://koshigaya.gijiroku.com/g07_Video2_Search.asp?exp=&smode=0&kword1=&kword2=&giin1=&giin2=&kensu=100&vcls=0&kaigi=&Sflg=1&FGG=&FYY=&FMM=&FDD=&TGG=&TYY=&TMM=&TDD=&Kmode=0&TITL=%97%5C%8EZ%8C%88%8EZ%8F%ED%94C&NAME=&Cmode=&NitteiID=&EnqID=&iPageNum=3"
     }
   ],
   "committee_meeting_topics": [
@@ -1243,7 +1242,7 @@
     {
       "id": "koshigaya-2024-03-committee-yosan-kessan-topic-5",
       "meeting_id": "koshigaya-2024-03-committee-yosan-kessan",
-      "title": "第44号議案 令和5年度越谷市都市計画事業西大袋土地区画整理事業費特別会計補正予算（第2号）について",
+      "title": "第44号議案 令和5年度越谷都市計画事業西大袋土地区画整理事業費特別会計補正予算（第2号）について",
       "summary": "審査結果：原案可決",
       "topic_order": 5
     },
@@ -1299,14 +1298,14 @@
     {
       "id": "koshigaya-2024-03-committee-yosan-kessan-topic-13",
       "meeting_id": "koshigaya-2024-03-committee-yosan-kessan",
-      "title": "第52号議案 令和6年度越谷市都市計画事業東越谷土地区画整理事業費特別会計予算について",
+      "title": "第52号議案 令和6年度越谷都市計画事業東越谷土地区画整理事業費特別会計予算について",
       "summary": "審査結果：原案可決",
       "topic_order": 13
     },
     {
       "id": "koshigaya-2024-03-committee-yosan-kessan-topic-14",
       "meeting_id": "koshigaya-2024-03-committee-yosan-kessan",
-      "title": "第53号議案 令和6年度越谷市都市計画事業西大袋土地区画整理事業費特別会計予算について",
+      "title": "第53号議案 令和6年度越谷都市計画事業西大袋土地区画整理事業費特別会計予算について",
       "summary": "審査結果：原案可決",
       "topic_order": 14
     },

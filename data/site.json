@@ -5,13 +5,13 @@
     "region": "埼玉県",
     "caption": "元荒川とシラコバトのイメージ"
   },
-  "preparing": true,
+  "preparing": false,
   "councilUrl": "https://www.city.koshigaya.saitama.jp/gikai/index.html",
   "contactUrl": "https://github.com/mirai-gikai-saitama/koshigaya/issues",
   "operator": "mirai-gikai-saitama",
   "operatorDisclosure": "越谷市議会や政党の公式サイトではありません。越谷市議会の公式資料をもとに、みらい議会Liteの仕組みで有志が運営しています。",
   "dataSourceUrl": "https://github.com/mirai-gikai-saitama/koshigaya",
   "usesAI": true,
-  "updated": "2026-12-21",
-  "sourceCodeUrl": "https://github.com/mirai-gikai-lite/local-mirai-gikai/tree/3e4b751d5342513f54f035d9137c3fded98de580"
+  "updated": "2026-12-22",
+  "sourceCodeUrl": "https://github.com/mirai-gikai-lite/local-mirai-gikai/tree/ee4184987719346f35ee0aa89f471564ed9b8b35"
 }
